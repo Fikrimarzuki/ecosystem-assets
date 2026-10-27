@@ -1,0 +1,137 @@
+{
+  "phaser": "4.2.1",
+  "inputs": {
+    "canonical": "d3f26d290ff9f66efbc316344b8f5f10b90428cd1eeaf5bf779899c36ac2a580",
+    "neutral": "d67031ad5f02523d8fd173a0d32b67269eb71d9d58aabed22edff291d3cd1e19",
+    "closed": "8d51c529d366046ef313e55ba9768c288d3e255fac30e020d2f73f483bc82102",
+    "mask": "34923ebd1706cee09adc6ae81dc2ceea5ad8f186bc64aa318696b969cf8bdc66",
+    "metadata": "37934babd1f617ec7dc9164c9148bc54cb2e913c0504fcea2796d0f2f061ceef",
+    "room": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e"
+  },
+  "packets": {
+    "../m1.2e0-boy-neutral-blink-mask": 14,
+    "../m1.2e1-boy-closed-eye-artwork": 12,
+    "../m1.2d3-family-visual-checkpoint": 10
+  },
+  "changedNativePixels": 17850,
+  "crop": {
+    "left": 172,
+    "top": 31,
+    "width": 647,
+    "height": 1474
+  },
+  "browser": "156.0.8078.4",
+  "render": {
+    "neutral": 0,
+    "closed": 0,
+    "outsideFilteredEyes": 0,
+    "changedPerCell": [
+      381,
+      381,
+      381,
+      324,
+      324,
+      324,
+      171,
+      171,
+      171
+    ],
+    "reopen": 0,
+    "textureKeys": [
+      "427ab077-79cd-4a34-9e7e-7b164268c820",
+      "__DEFAULT",
+      "__MISSING",
+      "__WHITE",
+      "closed132",
+      "closed176",
+      "closed206",
+      "inspection-ground",
+      "neutral132",
+      "neutral176",
+      "neutral206"
+    ],
+    "addedDuring100Blinks": 0,
+    "sameTextureObjects": true,
+    "previousFrame": {
+      "mode": "manual",
+      "elapsed": 263.3333333333333,
+      "speed": 1,
+      "paused": true,
+      "frame": "closed"
+    },
+    "nextFrame": {
+      "mode": "manual",
+      "elapsed": 280,
+      "speed": 1,
+      "paused": true,
+      "frame": "neutral"
+    },
+    "pauseHolds": true
+  },
+  "normal": {
+    "events": [
+      {
+        "frame": "neutral",
+        "wallMs": 0,
+        "timelineMs": 0
+      },
+      {
+        "frame": "closed",
+        "wallMs": 1365.2000000178814,
+        "timelineMs": 1365.2000000178814
+      },
+      {
+        "frame": "neutral",
+        "wallMs": 1466.5999999940395,
+        "timelineMs": 1466.5
+      },
+      {
+        "frame": "closed",
+        "wallMs": 5265.800000011921,
+        "timelineMs": 5265.700000017881
+      },
+      {
+        "frame": "neutral",
+        "wallMs": 5366.300000011921,
+        "timelineMs": 5366.300000011921
+      }
+    ],
+    "frames": 416,
+    "wallMs": 6916.4000000059605,
+    "p50": 16.69999998807907,
+    "p95": 18.200000017881393,
+    "max": 18.69999998807907,
+    "over25": 0,
+    "fps": 60.002313342149435,
+    "textureAdds": 0,
+    "transformDrift": false
+  },
+  "slow": {
+    "events": [
+      {
+        "frame": "neutral",
+        "wallMs": 0,
+        "timelineMs": 0
+      },
+      {
+        "frame": "closed",
+        "wallMs": 616.6999999880791,
+        "timelineMs": 154.125
+      },
+      {
+        "frame": "neutral",
+        "wallMs": 1066.2999999821186,
+        "timelineMs": 266.54999999701977
+      }
+    ],
+    "frames": 233,
+    "wallMs": 3865.0999999940395,
+    "p50": 16.69999998807907,
+    "p95": 18.200000017881393,
+    "max": 18.599999994039536,
+    "over25": 0,
+    "fps": 60.02432019879376,
+    "textureAdds": 0,
+    "transformDrift": false
+  }
+}

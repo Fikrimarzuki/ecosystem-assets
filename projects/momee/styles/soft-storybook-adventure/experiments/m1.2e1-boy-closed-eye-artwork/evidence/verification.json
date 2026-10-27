@@ -1,0 +1,141 @@
+{
+  "canvas": [
+    1010,
+    1557
+  ],
+  "rgbaPixelsCompared": 1572570,
+  "changed": 17850,
+  "outsideMask": 0,
+  "alphaChanges": 0,
+  "sourceSkyOutsideMask": 0,
+  "candidatePairRGBMismatchInMask": 0,
+  "perEye": {
+    "left": {
+      "changed": 8533,
+      "closedDarkPaintPixels": 398,
+      "darkPaintCentre": [
+        641.6030150753769,
+        432.96231155778895
+      ],
+      "darkPaintBoundsInclusive": [
+        604,
+        427,
+        680,
+        437
+      ],
+      "formerWhite": 1387,
+      "brightResidue": 0,
+      "skinFineGreenRMS": 0.9087257509065241,
+      "boundaryPairs": 596,
+      "boundaryStepP95": [
+        61,
+        30
+      ]
+    },
+    "right": {
+      "changed": 9317,
+      "closedDarkPaintPixels": 470,
+      "darkPaintCentre": [
+        435.3,
+        458.0617021276596
+      ],
+      "darkPaintBoundsInclusive": [
+        394,
+        445,
+        475,
+        465
+      ],
+      "formerWhite": 1560,
+      "brightResidue": 0,
+      "skinFineGreenRMS": 0.9218936145187949,
+      "boundaryPairs": 626,
+      "boundaryStepP95": [
+        54,
+        30
+      ]
+    }
+  },
+  "display": {
+    "desktop": {
+      "standingHeight": 206,
+      "width": 90,
+      "changedSpritePixels": 545,
+      "atLeast40Levels": 276,
+      "changedBoundsInclusive": [
+        27,
+        45,
+        73,
+        67
+      ]
+    },
+    "phone-portrait": {
+      "standingHeight": 176,
+      "width": 77,
+      "changedSpritePixels": 436,
+      "atLeast40Levels": 198,
+      "changedBoundsInclusive": [
+        22,
+        38,
+        63,
+        58
+      ]
+    },
+    "landscape-dialogue": {
+      "standingHeight": 132,
+      "width": 58,
+      "changedSpritePixels": 282,
+      "atLeast40Levels": 110,
+      "changedBoundsInclusive": [
+        16,
+        28,
+        48,
+        44
+      ]
+    }
+  },
+  "closedCentreLineDegrees": -6.936670592016618,
+  "lowerRimProbes": [
+    {
+      "x": 462,
+      "y": 497,
+      "mask": 0,
+      "unchanged": true
+    },
+    {
+      "x": 453,
+      "y": 498,
+      "mask": 0,
+      "unchanged": true
+    },
+    {
+      "x": 457,
+      "y": 498,
+      "mask": 0,
+      "unchanged": true
+    },
+    {
+      "x": 605,
+      "y": 465,
+      "mask": 0,
+      "unchanged": true
+    },
+    {
+      "x": 615,
+      "y": 472,
+      "mask": 0,
+      "unchanged": true
+    },
+    {
+      "x": 622,
+      "y": 474,
+      "mask": 0,
+      "unchanged": true
+    },
+    {
+      "x": 629,
+      "y": 474,
+      "mask": 0,
+      "unchanged": true
+    }
+  ]
+}

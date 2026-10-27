@@ -1,0 +1,118 @@
+{
+  "priorMaskChanged": 7699,
+  "creaseOnlyChanged": 290,
+  "canvas": [
+    1024,
+    1576
+  ],
+  "changed": 7989,
+  "outside": 0,
+  "alphaChanges": 0,
+  "edgeChanges": 0,
+  "sourceMismatch": 0,
+  "rebuildMismatch": 0,
+  "residual": {
+    "oldWhite": 898,
+    "oldIrisOrLash": 3944,
+    "nonSkinAfter": 0
+  },
+  "featuresOrder": [
+    "adapted left",
+    "adapted right",
+    "mapped donor left",
+    "mapped donor right"
+  ],
+  "features": [
+    {
+      "pixels": 592,
+      "centre": [
+        442.70777027027026,
+        330.9341216216216
+      ],
+      "bounds": [
+        410,
+        321,
+        476,
+        339
+      ]
+    },
+    {
+      "pixels": 589,
+      "centre": [
+        597.1544991511036,
+        330.46179966044144
+      ],
+      "bounds": [
+        565,
+        321,
+        630,
+        338
+      ]
+    },
+    {
+      "pixels": 592,
+      "centre": [
+        442.70777027027026,
+        330.9341216216216
+      ],
+      "bounds": [
+        410,
+        321,
+        476,
+        339
+      ]
+    },
+    {
+      "pixels": 589,
+      "centre": [
+        597.1544991511036,
+        330.46179966044144
+      ],
+      "bounds": [
+        565,
+        321,
+        630,
+        338
+      ]
+    }
+  ],
+  "boundary": {
+    "pairs": 620,
+    "neutralP95": 11,
+    "blinkP95": 12,
+    "neutralMax": 35,
+    "blinkMax": 39
+  },
+  "skinFineLuminance": {
+    "adapted": 1.927053762346871,
+    "sourceTexture": 1.9218895282651123,
+    "untouchedBridge": 1.9331130244122112,
+    "sameCoordinatePairs": 3546
+  },
+  "temporalGameplay": [
+    {
+      "height": 299,
+      "changed": 531,
+      "outsideEyeWindows": 0
+    },
+    {
+      "height": 255,
+      "changed": 419,
+      "outsideEyeWindows": 0
+    },
+    {
+      "height": 191,
+      "changed": 279,
+      "outsideEyeWindows": 0
+    }
+  ],
+  "preview": {
+    "pages": 3,
+    "delayMs": [
+      850,
+      115,
+      2535
+    ],
+    "encodedFramePixelsIdentical": true
+  }
+}

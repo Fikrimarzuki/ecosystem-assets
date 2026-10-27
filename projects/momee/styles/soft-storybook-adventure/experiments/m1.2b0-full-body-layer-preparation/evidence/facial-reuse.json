@@ -1,0 +1,88 @@
+{
+  "mapping": {
+    "left": 170,
+    "top": 55,
+    "width": 684,
+    "height": 855
+  },
+  "alignments": {
+    "eyeL": {
+      "dx": 0,
+      "dy": 0,
+      "mae": 6.866910041463854
+    },
+    "eyeR": {
+      "dx": 0,
+      "dy": 0,
+      "mae": 6.166301869585043
+    },
+    "nose": {
+      "dx": 0,
+      "dy": 0,
+      "mae": 4.491319444444445
+    },
+    "mouth": {
+      "dx": 0,
+      "dy": 0,
+      "mae": 5.55567738791423
+    },
+    "brow": {
+      "dx": 0,
+      "dy": -1,
+      "mae": 5.621007371007371
+    }
+  },
+  "trials": {
+    "blink": {
+      "coreNeutralChannelMAE": 8.354892695412483,
+      "featherNeutralTransplantMAE": 5.577817890092258,
+      "clippedResidualChannels": 4063,
+      "clippedResidualPixels": 4005,
+      "featherHorizontalStepP95_B_direct_delta": [
+        18,
+        7,
+        19
+      ],
+      "featherSkinRMS_B_direct_delta": [
+        9.997628310370672,
+        3.8080290766198157,
+        7.397938514338735
+      ],
+      "skinSamples": 1131
+    },
+    "mouth-small": {
+      "coreNeutralChannelMAE": 9.471434443074394,
+      "featherNeutralTransplantMAE": 2.3518518518518516,
+      "clippedResidualChannels": 239,
+      "clippedResidualPixels": 239,
+      "featherHorizontalStepP95_B_direct_delta": [
+        5,
+        4,
+        7
+      ],
+      "featherSkinRMS_B_direct_delta": [
+        2.8886087616742264,
+        1.4032893962040365,
+        3.036159082700007
+      ],
+      "skinSamples": 379
+    },
+    "mouth-wide": {
+      "coreNeutralChannelMAE": 6.681168177240685,
+      "featherNeutralTransplantMAE": 2.0617477760334904,
+      "clippedResidualChannels": 231,
+      "clippedResidualPixels": 231,
+      "featherHorizontalStepP95_B_direct_delta": [
+        5,
+        4,
+        5
+      ],
+      "featherSkinRMS_B_direct_delta": [
+        2.3414895353192238,
+        1.243140959880284,
+        1.8240454740147214
+      ],
+      "skinSamples": 424
+    }
+  }
+}

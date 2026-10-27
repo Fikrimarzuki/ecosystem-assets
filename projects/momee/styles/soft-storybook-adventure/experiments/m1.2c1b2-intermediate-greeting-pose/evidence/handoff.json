@@ -1,0 +1,22 @@
+{
+  "greetingRotationDegrees": 64.46938061801035,
+  "alignedWrist": [
+    951.5415987818719,
+    736.8479164415987
+  ],
+  "diagnosticNativeCrop": [
+    905,
+    629,
+    196,
+    182
+  ],
+  "downsampled": [
+    26,
+    24
+  ],
+  "maskThreshold": 128,
+  "distalDisagreementInAdjacentPairs": [
+    63,
+    74
+  ]
+}

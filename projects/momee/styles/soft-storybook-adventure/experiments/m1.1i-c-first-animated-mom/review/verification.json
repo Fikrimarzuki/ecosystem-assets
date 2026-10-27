@@ -1,0 +1,288 @@
+{
+  "phaser": "4.2.1",
+  "browser": "156.0.8078.4",
+  "inputs": [
+    [
+      "../../m1.1h-b-distinct-painted-character-generation/originals/H2-02.png",
+      "5d0fc4212b8ce3f6e5dee5c70e7f72b9ab990c1102ae1b48be3eb29ae55cb506"
+    ],
+    [
+      "../b0/neutral/composite.png",
+      "df34154d71d20c277ed0b101a163dd9a050978fabf23022bc5d72e8425f24346"
+    ],
+    [
+      "candidates/blink.png",
+      "4ac5f158210b747acbc7e5c6f5affc04de298b8f48a84d6d06eaeb36c70165a6"
+    ],
+    [
+      "candidates/mouth-small.png",
+      "6fbbe5096813edaab76cac9abb6971e7be56c8129f110d1048a5541fab46ef4b"
+    ],
+    [
+      "candidates/mouth-wide.png",
+      "96f01d5ec6ff8e16dcb776775cc49062a7b56786cc4123ccfead46f00e37b6df"
+    ]
+  ],
+  "isolated": {
+    "againstNeutral": {
+      "blink": [
+        {
+          "size": 160,
+          "changed": 387,
+          "outside": 0,
+          "maxDifference": 180
+        },
+        {
+          "size": 128,
+          "changed": 260,
+          "outside": 0,
+          "maxDifference": 177
+        },
+        {
+          "size": 96,
+          "changed": 148,
+          "outside": 0,
+          "maxDifference": 178
+        }
+      ],
+      "mouth-small": [
+        {
+          "size": 160,
+          "changed": 59,
+          "outside": 0,
+          "maxDifference": 97
+        },
+        {
+          "size": 128,
+          "changed": 36,
+          "outside": 0,
+          "maxDifference": 81
+        },
+        {
+          "size": 96,
+          "changed": 23,
+          "outside": 0,
+          "maxDifference": 66
+        }
+      ],
+      "mouth-wide": [
+        {
+          "size": 160,
+          "changed": 98,
+          "outside": 0,
+          "maxDifference": 132
+        },
+        {
+          "size": 128,
+          "changed": 68,
+          "outside": 0,
+          "maxDifference": 123
+        },
+        {
+          "size": 96,
+          "changed": 38,
+          "outside": 0,
+          "maxDifference": 111
+        }
+      ]
+    },
+    "identicalOnReplay": {
+      "blink": true,
+      "mouth-small": true,
+      "mouth-wide": true
+    }
+  },
+  "cadence": {
+    "intervals": 192,
+    "medianMs": 16.700000002980232,
+    "p95Ms": 17.5,
+    "maxMs": 17.700000002980232
+  },
+  "liveTransitions": [
+    {
+      "t": 6,
+      "frame": "neutral"
+    },
+    {
+      "t": 906,
+      "frame": "blink"
+    },
+    {
+      "t": 1022,
+      "frame": "neutral"
+    },
+    {
+      "t": 1705,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 1822,
+      "frame": "mouth-wide"
+    },
+    {
+      "t": 1989,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 2089,
+      "frame": "neutral"
+    },
+    {
+      "t": 2256,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 2355,
+      "frame": "mouth-wide"
+    },
+    {
+      "t": 2472,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 2589,
+      "frame": "neutral"
+    },
+    {
+      "t": 2772,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 2888,
+      "frame": "mouth-wide"
+    },
+    {
+      "t": 3072,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 3172,
+      "frame": "neutral"
+    },
+    {
+      "t": 5956,
+      "frame": "blink"
+    },
+    {
+      "t": 6056,
+      "frame": "neutral"
+    },
+    {
+      "t": 7105,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 7222,
+      "frame": "mouth-wide"
+    },
+    {
+      "t": 7389,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 7488,
+      "frame": "neutral"
+    },
+    {
+      "t": 7655,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 7755,
+      "frame": "mouth-wide"
+    },
+    {
+      "t": 7872,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 7989,
+      "frame": "neutral"
+    },
+    {
+      "t": 8172,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 8289,
+      "frame": "mouth-wide"
+    },
+    {
+      "t": 8472,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 8571,
+      "frame": "neutral"
+    },
+    {
+      "t": 9871,
+      "frame": "blink"
+    },
+    {
+      "t": 10005,
+      "frame": "neutral"
+    }
+  ],
+  "playback": {
+    "presentedFrames": 359,
+    "lastTimestamp": 11.96,
+    "edgeRanges": [
+      {
+        "left": [
+          62,
+          62
+        ],
+        "right": [
+          197,
+          197
+        ],
+        "bottom": [
+          243,
+          243
+        ],
+        "top": [
+          82,
+          84
+        ]
+      },
+      {
+        "left": [
+          338,
+          338
+        ],
+        "right": [
+          445,
+          445
+        ],
+        "bottom": [
+          243,
+          243
+        ],
+        "top": [
+          114,
+          116
+        ]
+      },
+      {
+        "left": [
+          612,
+          612
+        ],
+        "right": [
+          693,
+          693
+        ],
+        "bottom": [
+          243,
+          243
+        ],
+        "top": [
+          146,
+          148
+        ]
+      }
+    ]
+  },
+  "controls": "Pause holds time, resume reaches the end, replay restarts, narrow layout fits, reduced motion starts paused."
+}

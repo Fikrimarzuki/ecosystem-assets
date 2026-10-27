@@ -1,0 +1,554 @@
+{
+  "phaser": "4.2.1",
+  "crop": {
+    "left": 172,
+    "top": 31,
+    "width": 647,
+    "height": 1474
+  },
+  "browser": "156.0.8078.4",
+  "render": {
+    "0": 0,
+    "300": 0,
+    "1350": 0,
+    "1415": 0,
+    "1780": 0,
+    "2900": 0,
+    "textureKeys": [
+      "30a1fc81-ee77-4a37-8f4b-bbda37c01543",
+      "__DEFAULT",
+      "__MISSING",
+      "__WHITE",
+      "closed-open132",
+      "closed-open176",
+      "closed-open206",
+      "closed-rest132",
+      "closed-rest176",
+      "closed-rest206",
+      "closed-small132",
+      "closed-small176",
+      "closed-small206",
+      "eyes-open132",
+      "eyes-open176",
+      "eyes-open206",
+      "eyes-rest132",
+      "eyes-rest176",
+      "eyes-rest206",
+      "eyes-small132",
+      "eyes-small176",
+      "eyes-small206",
+      "inspection-ground"
+    ],
+    "addedDuring100Sequences": 0,
+    "sameTextureObjects": true,
+    "previousFrame": {
+      "mode": "combined",
+      "elapsed": 1398.3333333333333,
+      "speed": 1,
+      "paused": true,
+      "frame": "closed-small",
+      "baseline": "closed-open"
+    },
+    "nextFrame": {
+      "mode": "combined",
+      "elapsed": 1415,
+      "speed": 1,
+      "paused": true,
+      "frame": "closed-rest",
+      "baseline": "closed-rest"
+    },
+    "pauseHolds": true
+  },
+  "short": {
+    "events": [
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 0,
+        "timelineMs": 0
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 316.7000000178814,
+        "timelineMs": 316.5
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 449.2000000178814,
+        "timelineMs": 448.90000000596046
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 633.4000000059605,
+        "timelineMs": 633.1000000238419
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 816.7000000178814,
+        "timelineMs": 816.5
+      }
+    ],
+    "frames": 88,
+    "wallMs": 1450,
+    "p50": 16.69999998807907,
+    "p95": 17.19999998807907,
+    "max": 17.599999994039536,
+    "over25": 0,
+    "fps": 60,
+    "textureAdds": 0,
+    "transformDrift": false,
+    "planned": [
+      {
+        "t": 0,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 300,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 445,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 620,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 805,
+        "frame": "eyes-rest/eyes-rest"
+      }
+    ]
+  },
+  "long": {
+    "events": [
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 0,
+        "timelineMs": 0
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 316.59999999403954,
+        "timelineMs": 316.40000000596046
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 466.5,
+        "timelineMs": 466.5
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 633.3000000119209,
+        "timelineMs": 633.0999999940395
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 749.8000000119209,
+        "timelineMs": 749.5999999940395
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 950.0999999940395,
+        "timelineMs": 949.8000000119209
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 1149.699999988079,
+        "timelineMs": 1149.5
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 1283.300000011921,
+        "timelineMs": 1283.0999999940395
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 1416.5999999940395,
+        "timelineMs": 1416.4000000059605
+      },
+      {
+        "frame": "eyes-open/eyes-open",
+        "wallMs": 1783.199999988079,
+        "timelineMs": 1783
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 1966.5999999940395,
+        "timelineMs": 1966.4000000059605
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 2150,
+        "timelineMs": 2149.800000011921
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 2283.4000000059605,
+        "timelineMs": 2283.199999988079
+      }
+    ],
+    "frames": 185,
+    "wallMs": 3066.4000000059605,
+    "p50": 16.69999998807907,
+    "p95": 17.099999994039536,
+    "max": 17.799999982118607,
+    "over25": 0,
+    "fps": 60.00521784491337,
+    "textureAdds": 0,
+    "transformDrift": false,
+    "planned": [
+      {
+        "t": 0,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 300,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 455,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 625,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 745,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 940,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 1140,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 1275,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 1415,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 1780,
+        "frame": "eyes-open/eyes-open"
+      },
+      {
+        "t": 1950,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 2145,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 2275,
+        "frame": "eyes-rest/eyes-rest"
+      }
+    ]
+  },
+  "combined": {
+    "events": [
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 0,
+        "timelineMs": 0
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 316,
+        "timelineMs": 315.90000000596046
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 466.7999999821186,
+        "timelineMs": 466.69999998807907
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 633.4000000059605,
+        "timelineMs": 633.2999999821186
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 750.1999999880791,
+        "timelineMs": 750
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 950.1999999880791,
+        "timelineMs": 950
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 1150,
+        "timelineMs": 1149.7999999821186
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 1283.4000000059605,
+        "timelineMs": 1283.2999999821186
+      },
+      {
+        "frame": "closed-open/closed-small",
+        "wallMs": 1365.9000000059605,
+        "timelineMs": 1365.699999988079
+      },
+      {
+        "frame": "closed-rest/closed-rest",
+        "wallMs": 1416.7999999821186,
+        "timelineMs": 1416.5999999940395
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 1466.9000000059605,
+        "timelineMs": 1466.699999988079
+      },
+      {
+        "frame": "eyes-open/eyes-open",
+        "wallMs": 1783.2999999821186,
+        "timelineMs": 1783.2999999821186
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 1966.699999988079,
+        "timelineMs": 1966.5
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 2149.0999999940395,
+        "timelineMs": 2149
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 2283.199999988079,
+        "timelineMs": 2283.199999988079
+      }
+    ],
+    "frames": 184,
+    "wallMs": 3050.199999988079,
+    "p50": 16.69999998807907,
+    "p95": 17.5,
+    "max": 17.600000023841858,
+    "over25": 0,
+    "fps": 59.996065831983216,
+    "textureAdds": 0,
+    "transformDrift": false,
+    "planned": [
+      {
+        "t": 0,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 300,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 455,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 625,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 745,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 940,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 1140,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 1275,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 1350,
+        "frame": "closed-open/closed-small"
+      },
+      {
+        "t": 1415,
+        "frame": "closed-rest/closed-rest"
+      },
+      {
+        "t": 1465,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 1780,
+        "frame": "eyes-open/eyes-open"
+      },
+      {
+        "t": 1950,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 2145,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 2275,
+        "frame": "eyes-rest/eyes-rest"
+      }
+    ]
+  },
+  "slow": {
+    "events": [
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 0,
+        "timelineMs": 0
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 1216.199999988079,
+        "timelineMs": 304
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 1833.3999999761581,
+        "timelineMs": 458.29999999701977
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 2516.7999999821186,
+        "timelineMs": 629.125
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 2983.2999999821186,
+        "timelineMs": 745.7999999970198
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 3766.5,
+        "timelineMs": 941.625
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 4566.5,
+        "timelineMs": 1141.625
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 5116.5999999940395,
+        "timelineMs": 1279.125
+      },
+      {
+        "frame": "closed-open/closed-small",
+        "wallMs": 5416.5999999940395,
+        "timelineMs": 1354.0999999940395
+      },
+      {
+        "frame": "closed-rest/closed-rest",
+        "wallMs": 5666.199999988079,
+        "timelineMs": 1416.5249999985099
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 5865.899999976158,
+        "timelineMs": 1466.4249999970198
+      },
+      {
+        "frame": "eyes-open/eyes-open",
+        "wallMs": 7132.699999988079,
+        "timelineMs": 1783.125
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 7816.299999982119,
+        "timelineMs": 1954.0749999955297
+      },
+      {
+        "frame": "eyes-open/eyes-small",
+        "wallMs": 8582.899999976158,
+        "timelineMs": 2145.6749999970198
+      },
+      {
+        "frame": "eyes-rest/eyes-rest",
+        "wallMs": 9116.299999982119,
+        "timelineMs": 2279.0749999955297
+      }
+    ],
+    "frames": 602,
+    "wallMs": 10015.5,
+    "p50": 16.69999998807907,
+    "p95": 17.30000001192093,
+    "max": 17.80000001192093,
+    "over25": 0,
+    "fps": 60.00698916679147,
+    "textureAdds": 0,
+    "transformDrift": false,
+    "planned": [
+      {
+        "t": 0,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 300,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 455,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 625,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 745,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 940,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 1140,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 1275,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 1350,
+        "frame": "closed-open/closed-small"
+      },
+      {
+        "t": 1415,
+        "frame": "closed-rest/closed-rest"
+      },
+      {
+        "t": 1465,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 1780,
+        "frame": "eyes-open/eyes-open"
+      },
+      {
+        "t": 1950,
+        "frame": "eyes-rest/eyes-rest"
+      },
+      {
+        "t": 2145,
+        "frame": "eyes-open/eyes-small"
+      },
+      {
+        "t": 2275,
+        "frame": "eyes-rest/eyes-rest"
+      }
+    ]
+  }
+}

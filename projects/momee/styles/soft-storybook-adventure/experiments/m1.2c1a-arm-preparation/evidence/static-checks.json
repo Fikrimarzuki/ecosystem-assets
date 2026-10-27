@@ -1,0 +1,12 @@
+{
+  "release": {
+    "differences": 63809,
+    "protectedChanges": 0,
+    "rightEdgeSamples": 0
+  },
+  "raised": {
+    "differences": 78597,
+    "protectedChanges": 0,
+    "rightEdgeSamples": 0
+  }
+}

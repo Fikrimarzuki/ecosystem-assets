@@ -1,0 +1,122 @@
+[
+  {
+    "dir": "forward",
+    "exchange": 0,
+    "seconds": 0.371
+  },
+  {
+    "dir": "forward",
+    "exchange": 0,
+    "seconds": 0.402
+  },
+  {
+    "dir": "forward",
+    "exchange": 0,
+    "seconds": 0.437
+  },
+  {
+    "dir": "forward",
+    "exchange": 0,
+    "seconds": 0.471
+  },
+  {
+    "dir": "forward",
+    "exchange": 0,
+    "seconds": 0.504
+  },
+  {
+    "dir": "forward",
+    "exchange": 0,
+    "seconds": 0.537
+  },
+  {
+    "dir": "forward",
+    "exchange": 1,
+    "seconds": 0.853
+  },
+  {
+    "dir": "forward",
+    "exchange": 1,
+    "seconds": 0.87
+  },
+  {
+    "dir": "forward",
+    "exchange": 1,
+    "seconds": 0.903
+  },
+  {
+    "dir": "forward",
+    "exchange": 1,
+    "seconds": 0.937
+  },
+  {
+    "dir": "forward",
+    "exchange": 1,
+    "seconds": 0.97
+  },
+  {
+    "dir": "forward",
+    "exchange": 1,
+    "seconds": 1.003
+  },
+  {
+    "dir": "reverse",
+    "exchange": 0,
+    "seconds": 0.358
+  },
+  {
+    "dir": "reverse",
+    "exchange": 0,
+    "seconds": 0.391
+  },
+  {
+    "dir": "reverse",
+    "exchange": 0,
+    "seconds": 0.425
+  },
+  {
+    "dir": "reverse",
+    "exchange": 0,
+    "seconds": 0.458
+  },
+  {
+    "dir": "reverse",
+    "exchange": 0,
+    "seconds": 0.491
+  },
+  {
+    "dir": "reverse",
+    "exchange": 0,
+    "seconds": 0.528
+  },
+  {
+    "dir": "reverse",
+    "exchange": 1,
+    "seconds": 0.725
+  },
+  {
+    "dir": "reverse",
+    "exchange": 1,
+    "seconds": 0.758
+  },
+  {
+    "dir": "reverse",
+    "exchange": 1,
+    "seconds": 0.791
+  },
+  {
+    "dir": "reverse",
+    "exchange": 1,
+    "seconds": 0.825
+  },
+  {
+    "dir": "reverse",
+    "exchange": 1,
+    "seconds": 0.857
+  },
+  {
+    "dir": "reverse",
+    "exchange": 1,
+    "seconds": 0.891
+  }
+]

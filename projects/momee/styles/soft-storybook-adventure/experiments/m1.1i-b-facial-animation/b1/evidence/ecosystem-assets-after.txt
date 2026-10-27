@@ -1,0 +1,4 @@
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1h-a-identity-and-art-direction/
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1h-b-distinct-painted-character-generation/
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1i-a-character-preparation/
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1i-b-facial-animation/

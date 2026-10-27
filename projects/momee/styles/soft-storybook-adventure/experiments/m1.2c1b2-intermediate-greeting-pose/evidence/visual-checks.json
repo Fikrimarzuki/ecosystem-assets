@@ -1,0 +1,37 @@
+{
+  "wristPositions": [
+    [
+      727,
+      968
+    ],
+    [
+      824.1,
+      932.48
+    ],
+    [
+      951.54,
+      736.85
+    ],
+    [
+      857,
+      516
+    ]
+  ],
+  "adjacentWristDisplacementAt191": [
+    13.66,
+    30.84,
+    31.73
+  ],
+  "isolatedHalfAlphaSamples": 31842,
+  "connectedToShoulder": 31842,
+  "handDisplayBox": {
+    "width": 16,
+    "height": 12
+  },
+  "distalFingerRunsAt191": 2,
+  "projectedWristToFarthestTipNative": {
+    "neutral": 134.1,
+    "intermediate": 133.5,
+    "raised": 137.1
+  }
+}

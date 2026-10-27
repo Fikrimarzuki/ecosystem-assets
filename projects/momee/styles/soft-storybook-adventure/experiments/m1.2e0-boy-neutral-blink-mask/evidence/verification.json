@@ -1,0 +1,18 @@
+{
+  "decoder": "Sharp/libvips; PNG preparation/readback uses pngjs",
+  "canonical": {
+    "path": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d0-first-child-shape-first-gouache/originals/B.png",
+    "sha256": "d3f26d290ff9f66efbc316344b8f5f10b90428cd1eeaf5bf779899c36ac2a580"
+  },
+  "registryPath": "../m1.2d3-family-visual-checkpoint/selection.json",
+  "registrySHA256": "7b7f89c3368321f820f32a421595c848a6a70658eb6568b6f2cdd69643df1bd2",
+  "generatorCalls": 0,
+  "provenanceFile": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d0-first-child-shape-first-gouache/provenance.json",
+  "provenanceSHA256": "0fda15789b4b46bfa55f7b183c2a741510cc86e35ab98960ba6ed5d3bb2d6582",
+  "neutralComparedPixels": 1572570,
+  "neutralMismatchesAgainstD3Key": 0,
+  "opaqueDiff": 0,
+  "faceControlDifferingPixels": 0,
+  "insideMaskDifferingPixels": 0,
+  "maskUnionOrOverlapErrors": 0
+}

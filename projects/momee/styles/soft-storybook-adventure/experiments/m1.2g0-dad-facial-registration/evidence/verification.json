@@ -1,0 +1,221 @@
+{
+  "upstream": {
+    "m1.2d2-dad-shape-first-gouache": {
+      "verifiedEntries": 18,
+      "listSHA256": "c4583e08155f8991fce7e40742cd457f98e304b96bda4926f17aaf1ea1104b04"
+    },
+    "m1.2d3-family-visual-checkpoint": {
+      "verifiedEntries": 10,
+      "listSHA256": "c55907f1c7c1b6b40097baa4af37959e931bf3420630b436ca459daa2b5113fd"
+    },
+    "m1.2e0-boy-neutral-blink-mask": {
+      "verifiedEntries": 14,
+      "listSHA256": "6f549a07cf951ce3152df6c35aa4b623c78f6e9c29f154a684df733edd5dbb98"
+    },
+    "m1.2f1-girl-facial-registration": {
+      "verifiedEntries": 18,
+      "listSHA256": "ee0422dab311c143c6738b2c0b06236b7acb9520de4b29cc642fbf636b309177"
+    },
+    "m1.2f7-girl-three-state-speaking": {
+      "verifiedEntries": 20,
+      "listSHA256": "f24bbed855d5d66b7b1b7fa73ad56f06d1464b471a3c736196c43a34fbef4ec4"
+    },
+    "m1.2f0-shared-family-facial-animation-contract": {
+      "verifiedEntries": 19,
+      "listSHA256": "828283b4af5789076b9001e30e49051b56b99b3ad9b2e251f08b78f259e65eb8"
+    }
+  },
+  "assets": [
+    {
+      "path": "evidence/registration.json",
+      "sha256": "a867753209cc71488c0fd77547477cebeb87bb85ec349b99058d1f516669c788"
+    },
+    {
+      "path": "masks/left.png",
+      "sha256": "698c18cb1f0761be705daa841448fe85fa48c040928def4dc1ddac13e9927309"
+    },
+    {
+      "path": "masks/right.png",
+      "sha256": "1e62f090bd8346c8eb68c74d1fe0df27f8f4fce6b9dc222331adc81d371d1b6a"
+    },
+    {
+      "path": "../m1.2d2-dad-shape-first-gouache/originals/B.png",
+      "sha256": "7e3b67840702e6fad17e70a5d56c18da90105b284464d2d07066e19589d0b661"
+    },
+    {
+      "path": "neutral/registered.png",
+      "sha256": "2ff649e1b1b552906e0b1126eba9690d94f0a31ed8755d7bc064bfde9474d779"
+    },
+    {
+      "path": "masks/eyes.png",
+      "sha256": "b73524dd9333b206f54f6e38546eee82e5776fedce1b0ddb3628eb9eca1235d1"
+    },
+    {
+      "path": "masks/mouth.png",
+      "sha256": "993256baeb9dce83efd0f95e1ac988e6be86936caf078180b42834c5d065fed5"
+    }
+  ],
+  "bedroom": {
+    "path": "projects/momee/review/m1.0h/bedroom-composition-study-v2.room-only.@1x.png",
+    "sha256": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e"
+  },
+  "stats": {
+    "unrelatedMaskOverlap": 0,
+    "editableFaceRGBAChanges": 0,
+    "clear": 1086703,
+    "opaque": 482993,
+    "fractional": 2874,
+    "opaqueRGBChanges": 0,
+    "alphaMismatch": 0,
+    "visibleRGBMismatchToD3": 0,
+    "hiddenRGBChanges": 0
+  },
+  "covered": {
+    "right": {
+      "samples": 1385,
+      "minMaskValue": 255,
+      "partial": 0,
+      "outside": 0
+    },
+    "left": {
+      "samples": 1082,
+      "minMaskValue": 255,
+      "partial": 0,
+      "outside": 0
+    },
+    "mouth": {
+      "samples": 226,
+      "minMaskValue": 255,
+      "partial": 0,
+      "outside": 0
+    }
+  },
+  "portraitDifferences": {
+    "Dad": 0,
+    "Mom": 0
+  },
+  "maskSupport": {
+    "left": {
+      "rect": [
+        569,
+        248,
+        624,
+        295
+      ],
+      "count": 1932
+    },
+    "right": {
+      "rect": [
+        450,
+        272,
+        519,
+        316
+      ],
+      "count": 2263
+    },
+    "eyes": {
+      "rect": [
+        450,
+        248,
+        624,
+        316
+      ],
+      "count": 4195
+    },
+    "mouth": {
+      "rect": [
+        511,
+        342,
+        589,
+        374
+      ],
+      "count": 1516
+    }
+  },
+  "protectedProbes": {
+    "near brow": {
+      "samples": 1372,
+      "maskHits": 0
+    },
+    "far brow": {
+      "samples": 581,
+      "maskHits": 0
+    },
+    "temple and sideburn": {
+      "samples": 2797,
+      "maskHits": 0
+    },
+    "hair beside far eye": {
+      "samples": 210,
+      "maskHits": 0
+    },
+    "near cheek": {
+      "samples": 1914,
+      "maskHits": 0
+    },
+    "far cheek": {
+      "samples": 1189,
+      "maskHits": 0
+    },
+    "bridge and nose tip": {
+      "samples": 1700,
+      "maskHits": 0
+    },
+    "chin": {
+      "samples": 1083,
+      "maskHits": 0
+    }
+  },
+  "renderChecks": {
+    "191": {
+      "placement": {
+        "x": 40,
+        "y": 200,
+        "w": 66,
+        "h": 191
+      },
+      "neutralPixelDifferences": {
+        "cream": 0,
+        "charcoal": 0,
+        "bedroom": 0
+      }
+    },
+    "255": {
+      "placement": {
+        "x": 29,
+        "y": 264,
+        "w": 88,
+        "h": 255
+      },
+      "neutralPixelDifferences": {
+        "cream": 0,
+        "charcoal": 0,
+        "bedroom": 0
+      }
+    },
+    "299": {
+      "placement": {
+        "x": 21,
+        "y": 308,
+        "w": 103,
+        "h": 299
+      },
+      "neutralPixelDifferences": {
+        "cream": 0,
+        "charcoal": 0,
+        "bedroom": 0
+      }
+    }
+  },
+  "supported": [
+    "open/resting"
+  ],
+  "unavailable": [
+    "closed/resting",
+    "open/ordinary",
+    "closed/ordinary",
+    "open/expressive",
+    "closed/expressive"
+  ],
+  "typeCheck": "passed"
+}

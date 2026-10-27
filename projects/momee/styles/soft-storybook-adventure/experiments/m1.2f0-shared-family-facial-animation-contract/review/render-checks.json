@@ -1,0 +1,394 @@
+{
+  "browser": "156.0.8078.4",
+  "phaser": "4.2.1",
+  "matches": 35,
+  "verifiedAgainst": "live original E6 canvas",
+  "hashes": {
+    "short@0": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "short@299": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "short@300": "09a3273f9685103542fcd9f8ae690c5e029baf98affa447b659132294ce0ec5e",
+    "short@445": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "short@620": "09a3273f9685103542fcd9f8ae690c5e029baf98affa447b659132294ce0ec5e",
+    "short@805": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "short@1400": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "long@0": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "long@625": "09a3273f9685103542fcd9f8ae690c5e029baf98affa447b659132294ce0ec5e",
+    "long@940": "09a3273f9685103542fcd9f8ae690c5e029baf98affa447b659132294ce0ec5e",
+    "long@1275": "09a3273f9685103542fcd9f8ae690c5e029baf98affa447b659132294ce0ec5e",
+    "long@1415": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "long@1780": "46e778eb56141501ed9cf29370b8da0e09d9b34d63e76a7c836956ff70e8bcb3",
+    "long@1950": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "long@2145": "09a3273f9685103542fcd9f8ae690c5e029baf98affa447b659132294ce0ec5e",
+    "long@2900": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "blink@0": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "blink@150": "2c8b3e896cd3e4041e16c874dc78360cfa952c279f58a74da6cf89ee43d057c3",
+    "blink@265": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "blink@950": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "combined@0": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "combined@300": "09a3273f9685103542fcd9f8ae690c5e029baf98affa447b659132294ce0ec5e",
+    "combined@1350": "f6ec8011d12d4231cf0ee444a9e8203f83826d7c7db55b87f96664fd0b7ca0b2",
+    "combined@1415": "2c8b3e896cd3e4041e16c874dc78360cfa952c279f58a74da6cf89ee43d057c3",
+    "combined@1465": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "combined@1780": "46e778eb56141501ed9cf29370b8da0e09d9b34d63e76a7c836956ff70e8bcb3",
+    "combined@1950": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "combined@2900": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "auto@1349": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "auto@1350": "2c8b3e896cd3e4041e16c874dc78360cfa952c279f58a74da6cf89ee43d057c3",
+    "auto@1465": "c8ccec7d575939d0d7c1f97ed21ff030843ac16c50534ead46c3ff7fc333f603",
+    "auto@5250": "2c8b3e896cd3e4041e16c874dc78360cfa952c279f58a74da6cf89ee43d057c3",
+    "auto@10400": "2c8b3e896cd3e4041e16c874dc78360cfa952c279f58a74da6cf89ee43d057c3",
+    "auto@14000": "2c8b3e896cd3e4041e16c874dc78360cfa952c279f58a74da6cf89ee43d057c3",
+    "auto@18750": "2c8b3e896cd3e4041e16c874dc78360cfa952c279f58a74da6cf89ee43d057c3"
+  },
+  "transforms": [
+    [
+      22,
+      266,
+      90,
+      206,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      135,
+      266,
+      90,
+      206,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      259,
+      266,
+      90,
+      206,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      372,
+      266,
+      90,
+      206,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      496,
+      266,
+      90,
+      206,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      609,
+      266,
+      90,
+      206,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      28,
+      485,
+      77,
+      176,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      141,
+      485,
+      77,
+      176,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      265,
+      485,
+      77,
+      176,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      378,
+      485,
+      77,
+      176,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      502,
+      485,
+      77,
+      176,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      615,
+      485,
+      77,
+      176,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      38,
+      660,
+      58,
+      132,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      151,
+      660,
+      58,
+      132,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      275,
+      660,
+      58,
+      132,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      388,
+      660,
+      58,
+      132,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      512,
+      660,
+      58,
+      132,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      625,
+      660,
+      58,
+      132,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ]
+  ],
+  "dimensions": [
+    720,
+    680
+  ],
+  "control": {
+    "previous": {
+      "mode": "combined",
+      "elapsed": 1398.3333333333333,
+      "speed": 1,
+      "paused": true,
+      "baseline": "closed/expressive",
+      "frame": "closed/ordinary"
+    },
+    "next": {
+      "mode": "combined",
+      "elapsed": 1415,
+      "speed": 1,
+      "paused": true,
+      "baseline": "closed/resting",
+      "frame": "closed/resting"
+    },
+    "replay": {
+      "mode": "combined",
+      "elapsed": 0,
+      "speed": 1,
+      "paused": false,
+      "baseline": "open/resting",
+      "frame": "open/resting"
+    },
+    "holds": true,
+    "added": 0,
+    "stable": true
+  },
+  "capture": {
+    "added": 0,
+    "events": [
+      {
+        "pair": "open/resting|open/resting",
+        "wallMs": 0,
+        "elapsed": 0
+      },
+      {
+        "pair": "open/expressive|open/ordinary",
+        "wallMs": 315.80000001192093,
+        "elapsed": 315.59999999403954
+      },
+      {
+        "pair": "open/resting|open/resting",
+        "wallMs": 466.30000001192093,
+        "elapsed": 466.19999998807907
+      },
+      {
+        "pair": "open/expressive|open/ordinary",
+        "wallMs": 633.3000000119209,
+        "elapsed": 633.1999999880791
+      },
+      {
+        "pair": "open/resting|open/resting",
+        "wallMs": 749.6999999880791,
+        "elapsed": 749.6999999880791
+      },
+      {
+        "pair": "open/expressive|open/ordinary",
+        "wallMs": 949.8000000119209,
+        "elapsed": 949.8000000119209
+      },
+      {
+        "pair": "open/resting|open/resting",
+        "wallMs": 1149.300000011921,
+        "elapsed": 1149.0999999940395
+      },
+      {
+        "pair": "open/expressive|open/ordinary",
+        "wallMs": 1283.0999999940395,
+        "elapsed": 1283.0999999940395
+      },
+      {
+        "pair": "closed/expressive|closed/ordinary",
+        "wallMs": 1366.699999988079,
+        "elapsed": 1366.5
+      },
+      {
+        "pair": "closed/resting|closed/resting",
+        "wallMs": 1416.5,
+        "elapsed": 1416.4000000059605
+      },
+      {
+        "pair": "open/resting|open/resting",
+        "wallMs": 1466.5999999940395,
+        "elapsed": 1466.4000000059605
+      },
+      {
+        "pair": "open/expressive|open/expressive",
+        "wallMs": 1782.5999999940395,
+        "elapsed": 1782.5
+      },
+      {
+        "pair": "open/resting|open/resting",
+        "wallMs": 1966.800000011921,
+        "elapsed": 1966.5
+      },
+      {
+        "pair": "open/expressive|open/ordinary",
+        "wallMs": 2149.9000000059605,
+        "elapsed": 2149.800000011921
+      },
+      {
+        "pair": "open/resting|open/resting",
+        "wallMs": 2283.300000011921,
+        "elapsed": 2283.0999999940395
+      }
+    ],
+    "frames": 188,
+    "fps": 60.00513412900858,
+    "p50": 16.69999998807907,
+    "p95": 17.30000001192093,
+    "max": 17.700000017881393,
+    "over25": 0
+  },
+  "momPreview": {
+    "available": [
+      "open/resting299",
+      "open/ordinary299",
+      "open/expressive299",
+      "closed/resting299"
+    ],
+    "combinedDisabled": true,
+    "heights": [
+      299,
+      255,
+      191
+    ]
+  }
+}

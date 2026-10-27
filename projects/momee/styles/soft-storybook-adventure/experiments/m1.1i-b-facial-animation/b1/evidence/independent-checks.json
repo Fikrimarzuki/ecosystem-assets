@@ -1,0 +1,38 @@
+{
+  "blink": {
+    "RGB_or_alpha_changes_outside": 0,
+    "alpha_changes": 0,
+    "skin_samples_and_1px_highpass_rms_inside_candidate": [
+      13658,
+      1.18
+    ],
+    "skin_samples_and_1px_highpass_rms_neutral_surround": [
+      7133,
+      1.04
+    ]
+  },
+  "mouth-small": {
+    "RGB_or_alpha_changes_outside": 0,
+    "alpha_changes": 0,
+    "skin_samples_and_1px_highpass_rms_inside_candidate": [
+      874,
+      1.16
+    ],
+    "skin_samples_and_1px_highpass_rms_neutral_surround": [
+      3366,
+      1.1
+    ]
+  },
+  "mouth-wide": {
+    "RGB_or_alpha_changes_outside": 0,
+    "alpha_changes": 0,
+    "skin_samples_and_1px_highpass_rms_inside_candidate": [
+      1676,
+      0.96
+    ],
+    "skin_samples_and_1px_highpass_rms_neutral_surround": [
+      3886,
+      1.08
+    ]
+  }
+}

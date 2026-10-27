@@ -1,0 +1,266 @@
+{
+  "sources": {
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d2-dad-shape-first-gouache/originals/B.png": "7e3b67840702e6fad17e70a5d56c18da90105b284464d2d07066e19589d0b661",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d2-dad-shape-first-gouache/originals/A.png": "e9018698a2d609dc854918eabbc80e0e8c5ef7725edf8aca2a93704fedb3f425",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d0-first-child-shape-first-gouache/originals/B.png": "d3f26d290ff9f66efbc316344b8f5f10b90428cd1eeaf5bf779899c36ac2a580",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d0-first-child-shape-first-gouache/originals/A.png": "0e5f93dd3ca1469f562892dd5be29e8d68fed61b95761a60f5be93f6e28a66bf",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d1-girl-shape-first-gouache/originals/B.png": "3b62e4fd53aa34360abca199553c132a5b8b04e813167fdc3d42b6c5a4d0ad61",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d1-girl-shape-first-gouache/originals/A.png": "d00a86e0fa4440ab5b0b2ced675fa203799eb77e1c4dd082d8aeccc8864a74a2",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2a-full-body-mom/selected/B.png": "003dd4820d9842cf751013626133706cd1916123d9af999e4c9d0e1b82af45d0",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.1h-b-distinct-painted-character-generation/originals/H2-02.png": "5d0fc4212b8ce3f6e5dee5c70e7f72b9ab990c1102ae1b48be3eb29ae55cb506",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2a-full-body-mom/originals/B.png": "9480d90bdcb161e340f3cd8ad48668b2e00499398f749bf8641d33c4b886f298",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2b0-full-body-layer-preparation/transparent.png": "efc169afe117107a5953392aeb84f6d1565d7dbdab0591d75782d81ecafee2c5",
+    "projects/momee/styles/soft-storybook-adventure/references/momee-soft-storybook-master-reference-v1.png": "907a9bd82ed5aec0fe7f50c0494bcdda1d74fddf59a1d51c2b07cd34fb77dd36",
+    "projects/momee/review/m1.0h/bedroom-composition-study-v2.room-only.@1x.png": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2e0-boy-neutral-blink-mask/neutral/registered.png": "d67031ad5f02523d8fd173a0d32b67269eb71d9d58aabed22edff291d3cd1e19",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2e1-boy-closed-eye-artwork/registered-closed.png": "8d51c529d366046ef313e55ba9768c288d3e255fac30e020d2f73f483bc82102",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2e3-boy-resting-mouth-artwork/registered-resting-mouth.png": "7751e155c025072c4ccc94b091100bba5dc29fc7717c58e1082de716aa2f5fb8",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2e0-boy-neutral-blink-mask/masks/combined.png": "34923ebd1706cee09adc6ae81dc2ceea5ad8f186bc64aa318696b969cf8bdc66",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2e3-boy-resting-mouth-artwork/mouth-edit-mask.png": "55fb62202a2e2b871cc121db495e51b2905726e53b4dafcedb91654d3b21c689",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2e2-boy-blink-animation/src/timeline.js": "d45a88d418d515aaad8e659b7b0a1f80f8a22d81622850d767258c87c8e4fb88",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2e0-boy-neutral-blink-mask/evidence/registration.json": "37934babd1f617ec7dc9164c9148bc54cb2e913c0504fcea2796d0f2f061ceef"
+  },
+  "inventories": {
+    "../m1.2d3-family-visual-checkpoint": {
+      "count": 10,
+      "sha256": "c55907f1c7c1b6b40097baa4af37959e931bf3420630b436ca459daa2b5113fd"
+    },
+    "../m1.2e0-boy-neutral-blink-mask": {
+      "count": 14,
+      "sha256": "6f549a07cf951ce3152df6c35aa4b623c78f6e9c29f154a684df733edd5dbb98"
+    },
+    "../m1.2e1-boy-closed-eye-artwork": {
+      "count": 12,
+      "sha256": "454a385031c2a969494ba5a55c975fc49e6061b663bcd90684f5f126b56e904f"
+    },
+    "../m1.2e2-boy-blink-animation": {
+      "count": 14,
+      "sha256": "475c8e485cb490b249d8a6def46dd269a20d97e8323fdbb53a26fdc9407a231c"
+    },
+    "../m1.2e3-boy-resting-mouth-artwork": {
+      "count": 11,
+      "sha256": "18da03d14f96330bc6732a5efb2fd967d167989d9f31fc7c5d39cffe2747f0e5"
+    },
+    "../m1.2e4-boy-speaking-feasibility": {
+      "count": 17,
+      "sha256": "c114fc28fc916ffad4928fa9559b0cf4b655def702d09317db604554fa55ef35"
+    },
+    "../m1.2b1-full-body-facial-adaptation/b1b": {
+      "count": 24,
+      "sha256": "dc4d97237de7deeb285e0ac82fa2c420cbbe64b80a447e06958438c58616d99a"
+    }
+  },
+  "canvas": [
+    1010,
+    1557
+  ],
+  "standingBounds": [
+    172,
+    31,
+    819,
+    1505
+  ],
+  "soleAnchor": [
+    495.5,
+    1505
+  ],
+  "generationCalls": 0,
+  "comparedPixels": 1572570,
+  "changesFromRest": 1842,
+  "changesFromGrin": 6834,
+  "blinkChanges": 17850,
+  "maskOverlap": 0,
+  "alphaChanges": 0,
+  "outsideMouth": 0,
+  "blinkMismatch": 0,
+  "maskBoundaryMaxStep": {
+    "rest": 4,
+    "small": 4
+  },
+  "pigmentGeometry": {
+    "Resting smile": {
+      "count": 545,
+      "boundsInclusive": [
+        508,
+        524,
+        592,
+        546
+      ],
+      "horizontalMidpoint": 550,
+      "centreColumnEndpoints": [
+        540,
+        546
+      ],
+      "centreColumnHeight": 7,
+      "centreColumnMidpoint": 543
+    },
+    "Small opening": {
+      "count": 1419,
+      "boundsInclusive": [
+        513,
+        524,
+        586,
+        555
+      ],
+      "horizontalMidpoint": 549.5,
+      "centreColumnEndpoints": [
+        532,
+        555
+      ],
+      "centreColumnHeight": 24,
+      "centreColumnMidpoint": 543.5
+    },
+    "Broad grin": {
+      "count": 4734,
+      "boundsInclusive": [
+        495,
+        514,
+        605,
+        577
+      ],
+      "horizontalMidpoint": 550,
+      "centreColumnEndpoints": [
+        529,
+        577
+      ],
+      "centreColumnHeight": 49,
+      "centreColumnMidpoint": 553
+    }
+  },
+  "gameplay": {
+    "132": {
+      "Cream": {
+        "Resting smile / Small opening": {
+          "changed": 61,
+          "atLeast40": 10
+        },
+        "Small opening / Broad grin": {
+          "changed": 111,
+          "atLeast40": 26
+        },
+        "Resting smile / Broad grin": {
+          "changed": 111,
+          "atLeast40": 33
+        }
+      },
+      "Charcoal": {
+        "Resting smile / Small opening": {
+          "changed": 61,
+          "atLeast40": 10
+        },
+        "Small opening / Broad grin": {
+          "changed": 111,
+          "atLeast40": 26
+        },
+        "Resting smile / Broad grin": {
+          "changed": 111,
+          "atLeast40": 33
+        }
+      },
+      "Bedroom": {
+        "Resting smile / Small opening": {
+          "changed": 61,
+          "atLeast40": 10
+        },
+        "Small opening / Broad grin": {
+          "changed": 111,
+          "atLeast40": 26
+        },
+        "Resting smile / Broad grin": {
+          "changed": 111,
+          "atLeast40": 33
+        }
+      }
+    },
+    "176": {
+      "Cream": {
+        "Resting smile / Small opening": {
+          "changed": 86,
+          "atLeast40": 17
+        },
+        "Small opening / Broad grin": {
+          "changed": 164,
+          "atLeast40": 46
+        },
+        "Resting smile / Broad grin": {
+          "changed": 164,
+          "atLeast40": 60
+        }
+      },
+      "Charcoal": {
+        "Resting smile / Small opening": {
+          "changed": 86,
+          "atLeast40": 17
+        },
+        "Small opening / Broad grin": {
+          "changed": 164,
+          "atLeast40": 46
+        },
+        "Resting smile / Broad grin": {
+          "changed": 164,
+          "atLeast40": 60
+        }
+      },
+      "Bedroom": {
+        "Resting smile / Small opening": {
+          "changed": 86,
+          "atLeast40": 17
+        },
+        "Small opening / Broad grin": {
+          "changed": 164,
+          "atLeast40": 46
+        },
+        "Resting smile / Broad grin": {
+          "changed": 164,
+          "atLeast40": 60
+        }
+      }
+    },
+    "206": {
+      "Cream": {
+        "Resting smile / Small opening": {
+          "changed": 103,
+          "atLeast40": 21
+        },
+        "Small opening / Broad grin": {
+          "changed": 207,
+          "atLeast40": 64
+        },
+        "Resting smile / Broad grin": {
+          "changed": 206,
+          "atLeast40": 81
+        }
+      },
+      "Charcoal": {
+        "Resting smile / Small opening": {
+          "changed": 103,
+          "atLeast40": 21
+        },
+        "Small opening / Broad grin": {
+          "changed": 207,
+          "atLeast40": 64
+        },
+        "Resting smile / Broad grin": {
+          "changed": 206,
+          "atLeast40": 81
+        }
+      },
+      "Bedroom": {
+        "Resting smile / Small opening": {
+          "changed": 103,
+          "atLeast40": 21
+        },
+        "Small opening / Broad grin": {
+          "changed": 207,
+          "atLeast40": 64
+        },
+        "Resting smile / Broad grin": {
+          "changed": 206,
+          "atLeast40": 81
+        }
+      }
+    }
+  },
+  "registered-small-open.png": "6922d8001b5b7bacf6e754d60a38fdbb1250c281eb315c56f95a4702f1f4fdbf",
+  "registered-blink-small-open.png": "38a97a63e5c69c50b378189baf26c76805e4961579f938506d091c2231de6771"
+}

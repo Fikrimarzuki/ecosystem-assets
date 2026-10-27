@@ -1,0 +1,134 @@
+{
+  "output": "blink.png",
+  "generation": "01-blink",
+  "generator_size": [
+    1254,
+    1254
+  ],
+  "source_crop": [
+    260,
+    155,
+    860,
+    755
+  ],
+  "registration_samples": {
+    "visible brow": {
+      "neutral_xy": [
+        705,
+        337
+      ],
+      "dx": 1,
+      "dy": 0,
+      "score": 2.89
+    },
+    "nose": {
+      "neutral_xy": [
+        575,
+        520
+      ],
+      "dx": 0,
+      "dy": 0,
+      "score": 2.63
+    },
+    "chin": {
+      "neutral_xy": [
+        568,
+        665
+      ],
+      "dx": 0,
+      "dy": 0,
+      "score": 2.05
+    },
+    "fringe edge": {
+      "neutral_xy": [
+        565,
+        288
+      ],
+      "dx": 0,
+      "dy": 0,
+      "score": 2.48
+    },
+    "right ear": {
+      "neutral_xy": [
+        806,
+        535
+      ],
+      "dx": 0,
+      "dy": 0,
+      "score": 2.76
+    }
+  },
+  "crop_sampling_shift": [
+    0,
+    0
+  ],
+  "parts": [
+    {
+      "raw_pigment_bbox_crop_xyxy": [
+        136,
+        299,
+        245,
+        329
+      ],
+      "registered_pigment_center_xy": [
+        448,
+        451
+      ],
+      "feature_uniform_scale": 1.0,
+      "local_rgb_offset": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "skin_witness_pixels": 1995,
+      "surface_match_iterations": 110,
+      "feature_bbox_xyxy": [
+        393,
+        435,
+        504,
+        467
+      ]
+    },
+    {
+      "raw_pigment_bbox_crop_xyxy": [
+        378,
+        300,
+        486,
+        329
+      ],
+      "registered_pigment_center_xy": [
+        701,
+        451
+      ],
+      "feature_uniform_scale": 1.0,
+      "local_rgb_offset": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "skin_witness_pixels": 2712,
+      "surface_match_iterations": 110,
+      "feature_bbox_xyxy": [
+        646,
+        436,
+        756,
+        467
+      ]
+    }
+  ],
+  "changed_pixels": 21390,
+  "outside_mask_changed_pixels": 0,
+  "alpha_changed_pixels": 0,
+  "boundary_step_max_RGB_channel": {
+    "neutral": {
+      "median": 3.0,
+      "p95": 14.0,
+      "max": 28.0
+    },
+    "candidate": {
+      "median": 2.0,
+      "p95": 13.0,
+      "max": 26.0
+    }
+  }
+}

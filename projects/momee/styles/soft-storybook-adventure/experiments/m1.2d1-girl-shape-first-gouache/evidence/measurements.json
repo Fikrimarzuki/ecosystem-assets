@@ -1,0 +1,71 @@
+{
+  "Girl A": {
+    "canvas": [
+      1060,
+      1484
+    ],
+    "keyRGB": [
+      162,
+      210,
+      237
+    ],
+    "bounds": {
+      "left": 105,
+      "top": 51,
+      "width": 843,
+      "height": 1373
+    },
+    "standingRowSpan": 1372,
+    "chinRowEstimate": 585,
+    "hairCrownRowEstimate": 65,
+    "hairCrownToChin": 520,
+    "headsTallExcludingBow": 2.6115384615384616,
+    "headsTallIncludingBow": 2.5692883895131087
+  },
+  "Girl B": {
+    "canvas": [
+      1055,
+      1491
+    ],
+    "keyRGB": [
+      166,
+      214,
+      242
+    ],
+    "bounds": {
+      "left": 136,
+      "top": 111,
+      "width": 737,
+      "height": 1289
+    },
+    "standingRowSpan": 1288,
+    "chinRowEstimate": 637,
+    "hairCrownRowEstimate": 137,
+    "hairCrownToChin": 500,
+    "headsTallExcludingBow": 2.524,
+    "headsTallIncludingBow": 2.4486692015209126
+  },
+  "Boy B": {
+    "canvas": [
+      1010,
+      1557
+    ],
+    "keyRGB": [
+      163,
+      210,
+      235
+    ],
+    "bounds": {
+      "left": 172,
+      "top": 31,
+      "width": 647,
+      "height": 1474
+    },
+    "standingRowSpan": 1473,
+    "chinRowEstimate": 618,
+    "hairCrownRowEstimate": 31,
+    "hairCrownToChin": 587,
+    "headsTallExcludingBow": 2.5093696763202726,
+    "headsTallIncludingBow": 2.5093696763202726
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "grounds": 3,
+  "figuresPerGround": 9,
+  "samePositionChangedStagePixels": 0,
+  "slowRuns": [
+    {
+      "ground": "cream",
+      "uniqueFrames": 49,
+      "first": 0,
+      "last": 0
+    },
+    {
+      "ground": "charcoal",
+      "uniqueFrames": 49,
+      "first": 0,
+      "last": 0
+    },
+    {
+      "ground": "bedroom",
+      "uniqueFrames": 49,
+      "first": 0,
+      "last": 0
+    }
+  ]
+}

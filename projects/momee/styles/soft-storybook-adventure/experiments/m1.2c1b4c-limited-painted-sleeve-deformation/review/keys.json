@@ -1,0 +1,34 @@
+[
+  {
+    "frame": null,
+    "nativeCanvas": [
+      1024,
+      1576
+    ],
+    "filteredFullPoseChangedPixels": 0
+  },
+  {
+    "frame": 0,
+    "nativeCanvas": [
+      1024,
+      1576
+    ],
+    "filteredFullPoseChangedPixels": 0
+  },
+  {
+    "frame": 24,
+    "nativeCanvas": [
+      1088,
+      1576
+    ],
+    "filteredFullPoseChangedPixels": 0
+  },
+  {
+    "frame": 48,
+    "nativeCanvas": [
+      1088,
+      1576
+    ],
+    "filteredFullPoseChangedPixels": 0
+  }
+]

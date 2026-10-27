@@ -1,0 +1,46 @@
+{
+  "normal": {
+    "presentedFramesSampled": 410,
+    "framesWithCellDisagreement": 0,
+    "transitions": [
+      {
+        "state": "neutral",
+        "mediaMs": 13
+      },
+      {
+        "state": "closed",
+        "mediaMs": 1364
+      },
+      {
+        "state": "neutral",
+        "mediaMs": 1465
+      },
+      {
+        "state": "closed",
+        "mediaMs": 5264
+      },
+      {
+        "state": "neutral",
+        "mediaMs": 5365
+      }
+    ]
+  },
+  "slow": {
+    "presentedFramesSampled": 226,
+    "framesWithCellDisagreement": 0,
+    "transitions": [
+      {
+        "state": "neutral",
+        "mediaMs": 16
+      },
+      {
+        "state": "closed",
+        "mediaMs": 616
+      },
+      {
+        "state": "neutral",
+        "mediaMs": 1065
+      }
+    ]
+  }
+}

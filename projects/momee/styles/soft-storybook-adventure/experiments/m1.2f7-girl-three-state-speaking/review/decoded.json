@@ -1,0 +1,268 @@
+{
+  "short": {
+    "frames": 87,
+    "disagreements": 0,
+    "transitions": [
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 16
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 315
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 449
+      }
+    ]
+  },
+  "long": {
+    "frames": 171,
+    "disagreements": 0,
+    "transitions": [
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 33
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 317
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 467
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 633
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 750
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 950
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 1150
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 1283
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 1416
+      },
+      {
+        "id": "open/expressive|open/expressive",
+        "mediaMs": 1783
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 1967
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 2150
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 2283
+      }
+    ]
+  },
+  "combined": {
+    "frames": 154,
+    "disagreements": 0,
+    "transitions": [
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 16
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 317
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 466
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 633
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 766
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 950
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 1150
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 1283
+      },
+      {
+        "id": "closed/expressive|closed/ordinary",
+        "mediaMs": 1350
+      },
+      {
+        "id": "closed/resting|closed/resting",
+        "mediaMs": 1416
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 1467
+      },
+      {
+        "id": "open/expressive|open/expressive",
+        "mediaMs": 1783
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 1966
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 2150
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 2283
+      }
+    ]
+  },
+  "slow": {
+    "frames": 702,
+    "disagreements": 0,
+    "transitions": [
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 0
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 1216
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 1833
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 2516
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 2983
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 3766
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 4566
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 5100
+      },
+      {
+        "id": "closed/expressive|closed/ordinary",
+        "mediaMs": 5416
+      },
+      {
+        "id": "closed/resting|closed/resting",
+        "mediaMs": 5666
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 5866
+      },
+      {
+        "id": "open/expressive|open/expressive",
+        "mediaMs": 7133
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 7816
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 8583
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 9116
+      }
+    ]
+  },
+  "gameplay132": {
+    "frames": 162,
+    "disagreements": 0,
+    "transitions": [
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 30
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 281
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 430
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 597
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 715
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 915
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 1131
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 1248
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 1381
+      },
+      {
+        "id": "open/expressive|open/expressive",
+        "mediaMs": 1747
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 1931
+      },
+      {
+        "id": "open/expressive|open/ordinary",
+        "mediaMs": 2114
+      },
+      {
+        "id": "open/resting|open/resting",
+        "mediaMs": 2247
+      }
+    ]
+  }
+}

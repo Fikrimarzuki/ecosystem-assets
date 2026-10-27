@@ -1,0 +1,11 @@
+{
+  "method": "pngjs decode and straight-alpha source-over",
+  "canvasPixels": 1613824,
+  "visible": 624530,
+  "rgbaDifferences": 0,
+  "missing": 0,
+  "duplicates": 0,
+  "sourcePixelsRedMinusBlueOver35FullyRemoved": 0,
+  "opaqueChanges": 0,
+  "decodedSHA256": "8835d2a2c8b998ce4a59747247f267404b2fa6c4776e6bdd7db0fa82420f3b7e"
+}

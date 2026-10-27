@@ -1,0 +1,356 @@
+{
+  "canonical": {
+    "path": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d1-girl-shape-first-gouache/originals/B.png",
+    "sha256": "3b62e4fd53aa34360abca199553c132a5b8b04e813167fdc3d42b6c5a4d0ad61"
+  },
+  "canvas": [
+    1055,
+    1491
+  ],
+  "coordinateSystem": "Top-left native pixels, x right, y down. Rectangles [left,top,rightExclusive,bottomExclusive]. Landmarks in pixel indices. Sole is a pixel-edge anchor.",
+  "standing": [
+    136,
+    111,
+    873,
+    1400
+  ],
+  "visibleFaceEstimate": [
+    392,
+    296,
+    718,
+    638
+  ],
+  "faceEstimateMeaning": "Approximate exposed facial oval from fringe/temple to chin, excluding ears, hair and bow. Irregular outline inside this box.",
+  "sole": [
+    504.5,
+    1400
+  ],
+  "lastSoleRow": 1399,
+  "eyes": {
+    "right": {
+      "search": [
+        [
+          419,
+          488
+        ],
+        [
+          426,
+          470
+        ],
+        [
+          441,
+          453
+        ],
+        [
+          458,
+          445
+        ],
+        [
+          476,
+          441
+        ],
+        [
+          496,
+          444
+        ],
+        [
+          515,
+          453
+        ],
+        [
+          527,
+          469
+        ],
+        [
+          533,
+          488
+        ],
+        [
+          535,
+          505
+        ],
+        [
+          529,
+          523
+        ],
+        [
+          515,
+          534
+        ],
+        [
+          485,
+          538
+        ],
+        [
+          450,
+          537
+        ],
+        [
+          431,
+          527
+        ],
+        [
+          419,
+          508
+        ]
+      ],
+      "glintBox": [
+        490,
+        468,
+        512,
+        489
+      ],
+      "cheekBox": [
+        424,
+        529,
+        511,
+        596
+      ],
+      "paint": {
+        "rect": [
+          423,
+          446,
+          529,
+          534
+        ],
+        "count": 7043
+      },
+      "paintBoxCentre": [
+        475.5,
+        489.5
+      ],
+      "catchlight": [
+        503.05,
+        478.2
+      ],
+      "glintPixels": 100,
+      "support": {
+        "rect": [
+          420,
+          443,
+          532,
+          537
+        ],
+        "count": 7968
+      },
+      "solid": {
+        "rect": [
+          422,
+          445,
+          530,
+          534
+        ],
+        "count": 7295
+      }
+    },
+    "left": {
+      "search": [
+        [
+          615,
+          462
+        ],
+        [
+          619,
+          443
+        ],
+        [
+          629,
+          430
+        ],
+        [
+          645,
+          421
+        ],
+        [
+          666,
+          418
+        ],
+        [
+          683,
+          423
+        ],
+        [
+          694,
+          436
+        ],
+        [
+          697,
+          448
+        ],
+        [
+          703,
+          448
+        ],
+        [
+          701,
+          460
+        ],
+        [
+          690,
+          482
+        ],
+        [
+          686,
+          499
+        ],
+        [
+          675,
+          509
+        ],
+        [
+          647,
+          513
+        ],
+        [
+          624,
+          507
+        ],
+        [
+          616,
+          490
+        ]
+      ],
+      "glintBox": [
+        642,
+        448,
+        662,
+        472
+      ],
+      "cheekBox": [
+        641,
+        502,
+        717,
+        566
+      ],
+      "paint": {
+        "rect": [
+          621,
+          425,
+          700,
+          508
+        ],
+        "count": 4975
+      },
+      "paintBoxCentre": [
+        660,
+        466
+      ],
+      "catchlight": [
+        650.2352941176471,
+        458.88235294117646
+      ],
+      "glintPixels": 85,
+      "support": {
+        "rect": [
+          618,
+          422,
+          703,
+          511
+        ],
+        "count": 5809
+      },
+      "solid": {
+        "rect": [
+          620,
+          424,
+          701,
+          509
+        ],
+        "count": 5212
+      }
+    }
+  },
+  "eyeBoxLineDegrees": -7.25875083647761,
+  "catchlightLineDegrees": -7.477168509976481,
+  "orientation": "Image-right eye is higher. Face is slightly turned toward image-right. Sclera is more exposed on the image-left side of the irises; gaze follows image-right. Angles describe the painting plane.",
+  "mouth": {
+    "paint": {
+      "rect": [
+        552,
+        554,
+        620,
+        579
+      ],
+      "count": 716
+    },
+    "centre": [
+      585.5,
+      566
+    ],
+    "support": {
+      "rect": [
+        544,
+        542,
+        629,
+        592
+      ],
+      "count": 3029
+    },
+    "solid": {
+      "rect": [
+        547,
+        545,
+        626,
+        589
+      ],
+      "count": 2299
+    },
+    "path": "M 546 562 C 547 555 554 551 564 553 C 577 556 598 553 608 547 C 615 542 625 541 627 548 C 631 562 619 581 601 587 C 582 594 564 590 554 580 Q 545 571 546 562 Z"
+  },
+  "combinedEyeSupport": {
+    "rect": [
+      420,
+      422,
+      703,
+      537
+    ],
+    "count": 13777
+  },
+  "key": [
+    166,
+    214,
+    242
+  ],
+  "matte": {
+    "clear": 958250,
+    "partial": 3635,
+    "opaque": 611120,
+    "alphaChanges": 961885,
+    "opaqueRGBChanges": 0,
+    "partialRGBChanges": 3613,
+    "hiddenRGBChanges": 0,
+    "partialMaxReblendError": 14
+  },
+  "display": [
+    {
+      "height": 206,
+      "width": 118,
+      "scaleX": 0.16010854816824965,
+      "scaleY": 0.15981380915438323,
+      "soleLocal": [
+        59,
+        206
+      ]
+    },
+    {
+      "height": 176,
+      "width": 101,
+      "scaleX": 0.13704206241519673,
+      "scaleY": 0.1365399534522886,
+      "soleLocal": [
+        50.5,
+        176
+      ]
+    },
+    {
+      "height": 132,
+      "width": 75,
+      "scaleX": 0.10176390773405698,
+      "scaleY": 0.10240496508921644,
+      "soleLocal": [
+        37.5,
+        132
+      ]
+    }
+  ]
+}

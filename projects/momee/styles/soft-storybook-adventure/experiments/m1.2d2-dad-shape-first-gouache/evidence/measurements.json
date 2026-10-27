@@ -1,0 +1,86 @@
+{
+  "Dad A": {
+    "canvas": [
+      1010,
+      1557
+    ],
+    "keyRGB": [
+      173,
+      219,
+      244
+    ],
+    "bounds": {
+      "left": 247,
+      "top": 27,
+      "width": 490,
+      "height": 1475
+    },
+    "standingRowSpan": 1474,
+    "chinRowEstimate": 409,
+    "topToChin": 382,
+    "headsTall": 3.858638743455497
+  },
+  "Dad B": {
+    "canvas": [
+      1010,
+      1557
+    ],
+    "keyRGB": [
+      171,
+      220,
+      248
+    ],
+    "bounds": {
+      "left": 248,
+      "top": 37,
+      "width": 507,
+      "height": 1472
+    },
+    "standingRowSpan": 1471,
+    "chinRowEstimate": 411,
+    "topToChin": 374,
+    "headsTall": 3.9331550802139037
+  },
+  "Boy B": {
+    "canvas": [
+      1010,
+      1557
+    ],
+    "keyRGB": [
+      163,
+      210,
+      235
+    ],
+    "bounds": {
+      "left": 172,
+      "top": 31,
+      "width": 647,
+      "height": 1474
+    },
+    "standingRowSpan": 1473,
+    "chinRowEstimate": 618,
+    "topToChin": 587,
+    "headsTall": 2.5093696763202726
+  },
+  "Girl B": {
+    "canvas": [
+      1055,
+      1491
+    ],
+    "keyRGB": [
+      166,
+      214,
+      242
+    ],
+    "bounds": {
+      "left": 136,
+      "top": 111,
+      "width": 737,
+      "height": 1289
+    },
+    "standingRowSpan": 1288,
+    "chinRowEstimate": 637,
+    "topToChin": 526,
+    "headsTall": 2.4486692015209126
+  }
+}

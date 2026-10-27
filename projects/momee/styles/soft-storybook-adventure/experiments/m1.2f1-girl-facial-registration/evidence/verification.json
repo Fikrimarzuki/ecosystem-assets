@@ -1,0 +1,181 @@
+{
+  "upstream": {
+    "m1.2d1-girl-shape-first-gouache": {
+      "verifiedEntries": 15,
+      "listSHA256": "6e9e6f1c9a2a57e903481b1a8f525db752a3c0fa1532c33164612f66f4e37f93"
+    },
+    "m1.2d3-family-visual-checkpoint": {
+      "verifiedEntries": 10,
+      "listSHA256": "c55907f1c7c1b6b40097baa4af37959e931bf3420630b436ca459daa2b5113fd"
+    },
+    "m1.2e0-boy-neutral-blink-mask": {
+      "verifiedEntries": 14,
+      "listSHA256": "6f549a07cf951ce3152df6c35aa4b623c78f6e9c29f154a684df733edd5dbb98"
+    },
+    "m1.2e3-boy-resting-mouth-artwork": {
+      "verifiedEntries": 11,
+      "listSHA256": "18da03d14f96330bc6732a5efb2fd967d167989d9f31fc7c5d39cffe2747f0e5"
+    },
+    "m1.2f0-shared-family-facial-animation-contract": {
+      "verifiedEntries": 19,
+      "listSHA256": "828283b4af5789076b9001e30e49051b56b99b3ad9b2e251f08b78f259e65eb8"
+    }
+  },
+  "assets": [
+    {
+      "path": "../m1.2d1-girl-shape-first-gouache/originals/B.png",
+      "sha256": "3b62e4fd53aa34360abca199553c132a5b8b04e813167fdc3d42b6c5a4d0ad61"
+    },
+    {
+      "path": "neutral/registered.png",
+      "sha256": "d12177246a0de9b5c367fbc00ff3290db6dc34c7934a0eb1e17f231aaba32fc6"
+    },
+    {
+      "path": "masks/eyes.png",
+      "sha256": "21abb1d2c86129ce7c5e35faae5d9a2bfb415cfa06fb0cb599c8fa2a8deb90db"
+    },
+    {
+      "path": "masks/mouth.png",
+      "sha256": "25e1e835f034dc6282a2b6e2d3adaa573e2475fbebd5c16a860a1a98e17699a7"
+    }
+  ],
+  "bedroom": {
+    "path": "projects/momee/review/m1.0h/bedroom-composition-study-v2.room-only.@1x.png",
+    "sha256": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e"
+  },
+  "stats": {
+    "unrelatedMaskOverlap": 0,
+    "faceRGBAChanges": 0,
+    "clear": 958250,
+    "opaque": 611120,
+    "fractional": 3635,
+    "opaqueRGBChanges": 0,
+    "alphaMismatch": 0,
+    "visibleRGBMismatchToD3": 0,
+    "hiddenRGBChanges": 0
+  },
+  "maskSupport": {
+    "left": {
+      "rect": [
+        618,
+        422,
+        703,
+        511
+      ],
+      "count": 5809
+    },
+    "right": {
+      "rect": [
+        420,
+        443,
+        532,
+        537
+      ],
+      "count": 7968
+    },
+    "eyes": {
+      "rect": [
+        420,
+        422,
+        703,
+        537
+      ],
+      "count": 13777
+    },
+    "mouth": {
+      "rect": [
+        544,
+        542,
+        629,
+        592
+      ],
+      "count": 3029
+    }
+  },
+  "protectedProbes": {
+    "bow interior": {
+      "samples": 46256,
+      "maskHits": 0
+    },
+    "fringe and brow above viewer-left eye": {
+      "samples": 13322,
+      "maskHits": 0
+    },
+    "viewer-right brow": {
+      "samples": 1182,
+      "maskHits": 0
+    },
+    "temple hair beside viewer-right eye": {
+      "samples": 1864,
+      "maskHits": 0
+    },
+    "viewer-left blush": {
+      "samples": 3355,
+      "maskHits": 0
+    },
+    "viewer-right blush": {
+      "samples": 2589,
+      "maskHits": 0
+    },
+    "nose": {
+      "samples": 1271,
+      "maskHits": 0
+    },
+    "chin": {
+      "samples": 6086,
+      "maskHits": 0
+    }
+  },
+  "renderChecks": {
+    "132": {
+      "placement": {
+        "x": 35,
+        "y": 141,
+        "w": 75,
+        "h": 132
+      },
+      "neutralPixelDifferences": {
+        "cream": 0,
+        "charcoal": 0,
+        "bedroom": 0
+      }
+    },
+    "176": {
+      "placement": {
+        "x": 22,
+        "y": 185,
+        "w": 101,
+        "h": 176
+      },
+      "neutralPixelDifferences": {
+        "cream": 0,
+        "charcoal": 0,
+        "bedroom": 0
+      }
+    },
+    "206": {
+      "placement": {
+        "x": 14,
+        "y": 215,
+        "w": 118,
+        "h": 206
+      },
+      "neutralPixelDifferences": {
+        "cream": 0,
+        "charcoal": 0,
+        "bedroom": 0
+      }
+    }
+  },
+  "supported": [
+    "open/resting"
+  ],
+  "unavailable": [
+    "closed/resting",
+    "open/ordinary",
+    "closed/ordinary",
+    "open/expressive",
+    "closed/expressive"
+  ],
+  "typeCheck": "passed"
+}

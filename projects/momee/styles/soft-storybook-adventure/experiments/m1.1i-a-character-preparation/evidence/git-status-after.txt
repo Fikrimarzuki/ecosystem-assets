@@ -1,0 +1,37 @@
+# Git status after M1.1i-A (2026-12-01)
+
+## ecosystem-assets — branch master, HEAD 0c1c971
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1h-a-identity-and-art-direction/
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1h-b-distinct-painted-character-generation/
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1i-a-character-preparation/
+
+## ecosystem-skills — branch main, HEAD a4f2a71
+ M apps/web/src/es25-ecosystem.test.tsx
+ M apps/web/src/library.test.tsx
+ M packages/catalog/test/es19.test.ts
+ M packages/catalog/test/es25-ownership.test.ts
+ M packages/catalog/test/registry-es16.test.ts
+ M registry/consumers.json
+ M registry/evaluations.json
+ M registry/integrations.json
+ M registry/resources.json
+ M registry/skills.json
+ M registry/sources.json
+?? skills/projects/wargamaya/
+?? skills/shared/blender-automation/
+?? skills/shared/character-rigs-animation/
+?? skills/shared/game-cross-platform/
+?? skills/shared/game-economy-ledger/
+?? skills/shared/game-export-release/
+?? skills/shared/game-localization/
+?? skills/shared/game-multiplayer-networking/
+?? skills/shared/game-performance/
+?? skills/shared/game-persistence/
+?? skills/shared/game-simulation-architecture/
+?? skills/shared/godot-typed-gdscript/
+?? skills/shared/low-poly-3d-art/
+?? skills/shared/npc-behaviour/
+?? skills/shared/procedural-3d-assets/
+?? skills/shared/world-streaming/
+
+## app-momee — branch main, HEAD 438630a

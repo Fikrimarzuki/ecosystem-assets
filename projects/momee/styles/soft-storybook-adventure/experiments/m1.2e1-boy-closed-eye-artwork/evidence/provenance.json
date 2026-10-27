@@ -1,0 +1,72 @@
+{
+  "generationCalls": 0,
+  "prompts": [],
+  "inputs": {
+    "../m1.2d3-family-visual-checkpoint/selection.json": "7b7f89c3368321f820f32a421595c848a6a70658eb6568b6f2cdd69643df1bd2",
+    "../m1.2d0-first-child-shape-first-gouache/originals/B.png": "d3f26d290ff9f66efbc316344b8f5f10b90428cd1eeaf5bf779899c36ac2a580",
+    "../m1.2e0-boy-neutral-blink-mask/neutral/registered.png": "d67031ad5f02523d8fd173a0d32b67269eb71d9d58aabed22edff291d3cd1e19",
+    "../m1.2e0-boy-neutral-blink-mask/evidence/registration.json": "37934babd1f617ec7dc9164c9148bc54cb2e913c0504fcea2796d0f2f061ceef",
+    "../m1.2e0-boy-neutral-blink-mask/masks/left.png": "fe39715f6eb19ba6b3fe940d72aed2cf1a6b10b7e72390592d314f5ea09f772f",
+    "../m1.2e0-boy-neutral-blink-mask/masks/right.png": "6e24c191e3099bff07f22d38b9e7a81f42fb23e3776096da535ee9de04911a69",
+    "../m1.2e0-boy-neutral-blink-mask/masks/combined.png": "34923ebd1706cee09adc6ae81dc2ceea5ad8f186bc64aa318696b969cf8bdc66",
+    "../m1.2b1-full-body-facial-adaptation/b1a/local/donor-lids.png": "1c43c5753308741cf780c47326bb370ed1f4b58d6ba9234f5e880cddb8c7ad3e"
+  },
+  "params": {
+    "right": {
+      "target": [
+        435,
+        458
+      ],
+      "nativeDonor": [
+        46.7,
+        53.9
+      ],
+      "scale": [
+        1.26,
+        0.65
+      ],
+      "degrees": -10,
+      "inkSample": [
+        440,
+        409
+      ],
+      "shift": [
+        100,
+        -34
+      ]
+    },
+    "left": {
+      "target": [
+        642,
+        433
+      ],
+      "nativeDonor": [
+        201.15,
+        53.46
+      ],
+      "scale": [
+        1.18,
+        0.61
+      ],
+      "degrees": 1,
+      "inkSample": [
+        636,
+        384
+      ],
+      "shift": [
+        -102,
+        -11
+      ]
+    }
+  },
+  "texture": "Native high-pass detail from the face bridge x495–582 y407–466; translated and reflected. Low-frequency colour estimated from intact local skin.",
+  "paint": "Each corresponding painted B1a lid supplies a coverage shape. RGB pigment sampled from the Boy upper lash. Per-eye blending uses the unmodified E0 grayscale weights.",
+  "canvas": [
+    1010,
+    1557
+  ],
+  "outputs": {
+    "closed-eye.png": "cc9f4b36fa151b1919ddb7e6a6c08c8a8826e934fdf00059bab3e6c9cae88c5b",
+    "registered-closed.png": "8d51c529d366046ef313e55ba9768c288d3e255fac30e020d2f73f483bc82102"
+  }
+}

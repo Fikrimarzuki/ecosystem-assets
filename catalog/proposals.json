@@ -1,0 +1,323 @@
+{
+  "schemaVersion": 1,
+  "note": "EA6 curation proposals. PRIVATE and NOT APPROVED. Nothing here is read by the catalog generator or the website. Each entry pins the SHA-256 of its current bytes. To publish one, review it, then run: pnpm catalog:approve <projectId/slug> --by \"<owner>\" --rights-verified",
+  "proposals": [
+    {
+      "projectId": "shared",
+      "slug": "group1-concept",
+      "title": "Group 1 Concept Sheet",
+      "category": "branding",
+      "stage": "original-concept",
+      "description": "The approved concept sheet for the seven Group 1 icons: CV, Support, Playground, Projects, Tools, DevTools and Config Ecosystem. A conceptual reference; the production masters were drawn from scratch.",
+      "tags": [
+        "concept",
+        "group 1",
+        "identity"
+      ],
+      "history": [
+        {
+          "label": "Concept",
+          "note": "Approved as the visual direction for the family. Accents: CV mint, Support cyan, Playground purple, Projects green, Tools gold, DevTools blue, Config Ecosystem teal."
+        }
+      ],
+      "media": [
+        {
+          "key": "concept",
+          "assetId": "file:references/branding/group1-refined-concept.png",
+          "sha256": "ed1732c3137eacfd42e649d4ab75a8f344c7a20c11429b0c5b1eac3dd599f970",
+          "bytes": 1606568,
+          "caption": "Approved Group 1 concept sheet"
+        }
+      ],
+      "downloads": [],
+      "curation": {
+        "rights": "Provenance of the concept sheet is not recorded in this repository (it may be a generated or external concept image). Verify how it was made before approving public display.",
+        "cautions": []
+      }
+    },
+    {
+      "projectId": "gateway",
+      "slug": "astronaut",
+      "title": "Gateway Astronaut",
+      "category": "character",
+      "stage": "milestone",
+      "description": "The astronaut visitors walk with in the Gateway universe, assembled in Blender with Idle and Walk actions and reviewed for joint deformation.",
+      "tags": [
+        "3D",
+        "Blender",
+        "character",
+        "animation"
+      ],
+      "history": [
+        {
+          "label": "M7.1",
+          "note": "Model prepared with 1K textures; base colour and texture comparisons recorded."
+        },
+        {
+          "label": "M7.2",
+          "note": "Assembled as one skinned mesh with Idle and Walk actions, then validated frame by frame for deformation and ground contact."
+        }
+      ],
+      "media": [
+        {
+          "key": "idle",
+          "assetId": "file:projects/gateway/automation/m7.2/final/final-idle-56-front.png",
+          "sha256": "6ba257424052708263e0d50bc8d7d4b98db6f05e0b068accf33a4f9f86c5d296",
+          "bytes": 212237,
+          "caption": "Idle, frame 56"
+        },
+        {
+          "key": "walk",
+          "assetId": "file:projects/gateway/automation/m7.2/final/final-walk-23.75-front.png",
+          "sha256": "84f2c9b0f937d0f4dff835eb2fd595e090d8e4ed2ccb2e565c7e5e62df2df771",
+          "bytes": 214677,
+          "caption": "Walk cycle"
+        },
+        {
+          "key": "deformation",
+          "assetId": "file:projects/gateway/automation/m7.2/final/deformation-overview.png",
+          "sha256": "83327c8b3845db4d70a33337a2cb964779a571d308a32478105645985d72d8bb",
+          "bytes": 1098628,
+          "caption": "Deformation review overview"
+        }
+      ],
+      "originals": [
+        {
+          "key": "blend",
+          "assetId": "file:projects/gateway/astronaut/animated/m7.2/astronaut-assembled.blend",
+          "label": "Assembled Blender scene"
+        },
+        {
+          "key": "glb",
+          "assetId": "file:projects/gateway/astronaut/animated/m7.2/astronaut-animated.glb",
+          "label": "Animated glTF binary"
+        }
+      ],
+      "downloads": [],
+      "curation": {
+        "rights": "BLOCKED pending rights: the prepared model is a Meshy-generated base (\"astronaut-meshy-textures\") and the animation pipeline went through Mixamo (\"astronaut-for-mixamo.fbx\"). Confirm the Meshy plan licence and Mixamo terms allow public display.",
+        "cautions": [
+          "Review renders are diagnostic; check they read well as gallery images."
+        ]
+      }
+    },
+    {
+      "projectId": "gateway",
+      "slug": "world-walkthrough",
+      "title": "Gateway World Walkthrough",
+      "category": "screenshot",
+      "stage": "milestone",
+      "description": "In-browser screenshots of the Gateway universe from its acceptance passes: the astronaut entering a world and walking its roads.",
+      "tags": [
+        "screenshot",
+        "WebGL",
+        "review"
+      ],
+      "history": [
+        {
+          "label": "M7.4a",
+          "note": "Final bounded acceptance captured at 1440×900 in an installed Chrome session.",
+          "date": "2026-10-13"
+        }
+      ],
+      "media": [
+        {
+          "key": "entry",
+          "assetId": "file:projects/gateway/automation/m7.4a/final-acceptance/latest-entry.png",
+          "sha256": "eae5abfc4a1b5c3df3b910e0cd37b08fd00ad74b8eaf1575bc99da70b3e1c589",
+          "bytes": 163635,
+          "caption": "Entering a world"
+        },
+        {
+          "key": "settled",
+          "assetId": "file:projects/gateway/automation/m7.4a/final-acceptance/latest-corrected-settled.png",
+          "sha256": "8380932a2799dab4ee3e411ceaf407fd4be20cfd8cedc96f3d7b3c30b02c0455",
+          "bytes": 248310,
+          "caption": "Settled camera view"
+        },
+        {
+          "key": "mobile",
+          "assetId": "file:projects/gateway/automation/m7.3d/mobile-fallback.png",
+          "sha256": "9873af68a4a4d6696b8491db1ec735810b4dd1802ad126ac252d1f0c4e836462",
+          "bytes": 78847,
+          "caption": "Mobile fallback"
+        }
+      ],
+      "downloads": [],
+      "curation": {
+        "rights": "BLOCKED pending rights: owner screenshots of the owner's site, but they show the Meshy-based astronaut (see gateway/astronaut).",
+        "cautions": [
+          "Check screenshots for private UI, debug overlays or URLs before approval."
+        ]
+      }
+    },
+    {
+      "projectId": "scriptoria",
+      "slug": "explorer-character",
+      "title": "Scriptoria Explorer",
+      "category": "character",
+      "stage": "milestone",
+      "description": "The Explorer character for Scriptoria: optimised, rigged and animated in Blender with Idle, Walk and Run.",
+      "tags": [
+        "3D",
+        "Blender",
+        "character",
+        "rigging",
+        "animation"
+      ],
+      "history": [
+        {
+          "label": "M7.5c.1d",
+          "note": "Source inspected and optimised from 119,246 triangles into 20k, 25k and 40k variants.",
+          "date": "2026-10-15"
+        },
+        {
+          "label": "M7.5c.2a",
+          "note": "Rigging feasibility on the 25k mesh.",
+          "date": "2026-10-17"
+        },
+        {
+          "label": "M7.5c.2a.1",
+          "note": "Rig refined from v2 to v3.",
+          "date": "2026-10-17"
+        },
+        {
+          "label": "M7.5c.2b",
+          "note": "Idle, Walk and Run animations produced.",
+          "date": "2026-10-17"
+        }
+      ],
+      "media": [
+        {
+          "key": "idle",
+          "assetId": "file:projects/scriptoria/characters/explorer/previews/anim/textured/Idle_f000_three-quarter.png",
+          "sha256": "2ebb4467ca971fc0f8058b54bd8423413524e357b897cba4332fe5e114158b06",
+          "bytes": 272975,
+          "caption": "Idle"
+        },
+        {
+          "key": "walk",
+          "assetId": "file:projects/scriptoria/characters/explorer/previews/anim/textured/Walk_f015_three-quarter.png",
+          "sha256": "27a300c3f704228293a987e67e4b7d46da4ac793596874c46f7ae7288d2ead30",
+          "bytes": 272265,
+          "caption": "Walk"
+        },
+        {
+          "key": "run",
+          "assetId": "file:projects/scriptoria/characters/explorer/previews/anim/textured/Run_f008_three-quarter.png",
+          "sha256": "e8d2cbdeb5b15083f55439e18a3c2aaf3210f8f1ce0a7ecad5ec6a76aa779da5",
+          "bytes": 272841,
+          "caption": "Run"
+        },
+        {
+          "key": "source-front",
+          "assetId": "file:projects/scriptoria/characters/explorer/previews/textured/source_front.png",
+          "sha256": "5d37ba53dd6bb3f2ce39dac55bcb6042cd76dba3272e43084cced9ae0dfc501b",
+          "bytes": 545680,
+          "caption": "Source model, front"
+        },
+        {
+          "key": "optimized-front",
+          "assetId": "file:projects/scriptoria/characters/explorer/previews/textured/25k_front.png",
+          "sha256": "090cc05e14c151383131f33d6d102fdf218b8d516d6c89d82eb642ce4614e6b7",
+          "bytes": 547269,
+          "caption": "Optimised 25k model, front"
+        }
+      ],
+      "originals": [
+        {
+          "key": "blend",
+          "assetId": "file:projects/scriptoria/characters/explorer/animated/explorer-neutral-25k-animated.blend",
+          "label": "Animated Blender scene"
+        },
+        {
+          "key": "glb",
+          "assetId": "file:projects/scriptoria/characters/explorer/animated/explorer-neutral-25k-animated.glb",
+          "label": "Animated glTF binary"
+        },
+        {
+          "key": "rig-v3",
+          "assetId": "file:projects/scriptoria/characters/explorer/rigged/explorer-neutral-25k-rigged-v3.glb",
+          "label": "Rig v3 glTF binary"
+        }
+      ],
+      "relatedShowcaseIds": [
+        "scriptoria/explorer-rig-studies"
+      ],
+      "downloads": [],
+      "curation": {
+        "rights": "BLOCKED pending rights: the source model is Meshy-generated (\"explorer-neutral-meshy-original.glb\"). Confirm the Meshy plan licence allows public display of derivatives.",
+        "cautions": []
+      }
+    },
+    {
+      "projectId": "scriptoria",
+      "slug": "explorer-rig-studies",
+      "title": "Explorer Rig Studies",
+      "category": "character",
+      "stage": "previous-version",
+      "description": "Side-by-side rig comparisons from the Explorer's rigging passes, showing how joints deform from v1 through v3.",
+      "tags": [
+        "3D",
+        "rigging",
+        "comparison",
+        "design history"
+      ],
+      "history": [
+        {
+          "label": "M7.5c.2a",
+          "note": "Rig v1 deformation baseline compared with v2.",
+          "date": "2026-10-17"
+        },
+        {
+          "label": "M7.5c.2a.1",
+          "note": "Rig v2 compared with the final v3 joints and body.",
+          "date": "2026-10-17"
+        }
+      ],
+      "media": [
+        {
+          "key": "v2-v3-joints",
+          "assetId": "file:projects/scriptoria/characters/explorer/previews/rig-v2-vs-v3-joints.png",
+          "sha256": "904dd9c49fbb077c5dfaa14bd6d1d3f89c9243f0b858f41e296e4dd69aa3d701",
+          "bytes": 3825956,
+          "caption": "Rig v2 and v3, joints"
+        },
+        {
+          "key": "v1-v2-close",
+          "assetId": "file:projects/scriptoria/characters/explorer/previews/rig-v1-vs-v2-close.png",
+          "sha256": "94175350631c4553a86f5c3e441f94f4a629488ba1a99b6e508a5bd7a436ce2d",
+          "bytes": 4007359,
+          "caption": "Rig v1 and v2, close-ups"
+        }
+      ],
+      "originals": [
+        {
+          "key": "rig-v2",
+          "assetId": "file:projects/scriptoria/characters/explorer/rigged/explorer-neutral-25k-rigged-v2.blend",
+          "label": "Rig v2 Blender scene"
+        }
+      ],
+      "relatedShowcaseIds": [
+        "scriptoria/explorer-character"
+      ],
+      "downloads": [],
+      "curation": {
+        "rights": "BLOCKED pending rights: Meshy-generated source model (see scriptoria/explorer-character).",
+        "cautions": [
+          "Large comparison sheets (about 4 MB each)."
+        ]
+      }
+    }
+  ],
+  "blocked": [
+    {
+      "collection": "Momee (incoming/momee, projects/momee)",
+      "reason": "The generator blocks every Momee path by design: the registry ID is pending, no Momee export is approved, and the manifest records rights as unverified. Krita (.kra) masters live here."
+    },
+    {
+      "collection": "Gateway astronaut, Scriptoria Explorer",
+      "reason": "Meshy-generated base models (and Mixamo for the astronaut). Proposed above, but rights must be confirmed first."
+    }
+  ]
+}

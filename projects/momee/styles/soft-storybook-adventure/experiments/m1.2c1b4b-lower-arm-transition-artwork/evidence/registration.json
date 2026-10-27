@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    628,
+    541,
+    400,
+    364
+  ],
+  "points": [
+    [
+      658,
+      563
+    ],
+    [
+      716.2589584018876,
+      744.0190425505757
+    ],
+    [
+      911.6801532913431,
+      847.800334641094
+    ]
+  ],
+  "forearmDegrees": 27.971192290848506,
+  "sourceElbow": [
+    355,
+    624
+  ],
+  "sourceWrist": [
+    818,
+    886
+  ],
+  "nativePerDonorPixel": 0.41592738161266296,
+  "handScale": 0.37735849056603776,
+  "handRotationDegrees": -22,
+  "removed": 2354,
+  "protectedDifferences": 0,
+  "outsideBothArms": 0,
+  "unchangedProximalThroughY": 624,
+  "blendEndsAtY": 690,
+  "neutralEqualsB0": true,
+  "cutoutReadback": true
+}

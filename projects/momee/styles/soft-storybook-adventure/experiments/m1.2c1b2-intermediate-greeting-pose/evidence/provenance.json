@@ -1,0 +1,63 @@
+{
+  "date_local": "2026-12-03",
+  "tool": "Codex built-in image_gen.imagegen",
+  "model_version": null,
+  "seed": null,
+  "generation_calls_used": 2,
+  "calls": [
+    {
+      "call": 1,
+      "cache_basename": "exec-09e8d110-aa08-4b91-bc17-70f69d3d4c15.png",
+      "original": "originals/edit-01.png",
+      "sha256": "820290dc8ed137a1d82fd59f0894cfade46fcbdcdc4ecc38668e8703e7f36402",
+      "prompt_file": "evidence/prompt-01.txt",
+      "prompt_sha256": "b2b509bf5aeac162d2db3dfe6abb34a3392ec5702c33beea23234a3a347771da",
+      "prompt": "Create one isolated intermediate LEFT arm cutout by editing image 1. Its square crop, scale, shoulder position (13%,27%), elbow (27%,61%) and wrist centre (70%,60%) are the registration guide. Keep upper arm and rounded shoulder attachment in the exact guide orientation; elbow stays low, forearm travels almost horizontally toward the RIGHT, same lengths. Image 2 shows the same Mom's fully raised greeting and its approved gouache style; it is only a material and anatomical reference. Paint the single mid-lift pose between hanging hand and that raised greeting. The palm is beginning to turn outward THREE-QUARTERS toward us, partly open; fingers point diagonally up-right by roughly 35 degrees, naturally bent at different knuckles with staggered silhouettes and a little clear space between them. Thumb starting to open toward the upper left, four fingers plus thumb. Avoid fully fanned flat palm, palm-up offering, limp hand, pinching gesture or pointing finger. Hand elegant adult proportions, same wrist-to-fingertip length range as guide, gentle friendly gesture. One continuous peach wrist entering the coral cuff on a soft diagonal. Restore the small wrist notch. Sleeve is a soft coral blouse, one broad curved compression fold where upper/lower sleeve join, a little ease in the forearm, smoother and less inflated than image 1. Warm matte coral pigment and warm peach skin, exact palette of sources, broad opaque organic gouache brush planes, selective dry brush marks, no outlines. Preserve the rounded shoulder stub, no entire body, no diagram, labels, multiple arms or shadows outside the cutout. Keep the entire piece within the canvas with transparent margins. Genuine transparent background.",
+      "references": [
+        {
+          "file": "evidence/guide.png",
+          "sha256": "1b17a77b04e01524e44971bb318c06a0624f005745577893d8973e4b2fb79e52"
+        },
+        {
+          "file": "../m1.2c1b0-static-greeting-pose/artwork/greeting-arm.png",
+          "sha256": "f445b1a3c4ee4b60e13d30de4ede091a2864216d506f9bea216f38096b58a885"
+        }
+      ],
+      "transparent_background": true,
+      "decision": "Initial edit. The broad palm opened too early."
+    },
+    {
+      "call": 2,
+      "cache_basename": "exec-c264256d-2272-4116-93c5-cbb817833773.png",
+      "original": "originals/edit-02.png",
+      "sha256": "cf51d76658ba168ed9c1e912074b2e615e5cedd1f3b684aed360ed0ddefaa80d",
+      "prompt_file": "evidence/prompt-02.txt",
+      "prompt_sha256": "f91e2f7c1e9d366d714507a55f7f75a846e68c32fc659d826aba39519f676050",
+      "prompt": "Localized revision of image 1, same single intermediate Mom arm asset on true transparent background. Lock the position, square canvas, scale of the shoulder, elbow, forearm and cuff. Keep those painted marks and colors. Revise ONLY the peach hand and wrist at the cuff. This is a passing gesture, halfway through turning her anatomical left palm toward a child. It must be more relaxed and oblique than image 1. Make the foreshortened palm narrower and the hand overall about 15 percent smaller, with natural wrist extension almost in line with the forearm. Palm faces only three-quarters out, fingers point diagonally to the right and slightly upward, about 30 degrees up from horizontal. The fingers are starting to uncurl as a gentle phrase of movement: index leads gently, middle follows near it, ring and little fingers still partially curled and slightly overlapping, with just two or three graceful, legible negative spaces. Show enough of the thumb pad and gently separated thumb to read as a turning palm, not a handshake, point, offering, claw, or full stop sign. Five anatomically correct digits total, keep clear shapes at tiny storybook game scale, softly tapered fingers with rounded tips and natural lengths. Maintain an uninterrupted wrist entering the existing coral cuff, coherent original matte peach gouache planes, painted grain, adult proportions and simple broad shading. Exactly the same coral sleeve and existing shoulder cutout shape. No face, torso, alternate hand poses, text, outlines, or other objects. Maintain transparency and avoid cropping the arm.",
+      "references": [
+        {
+          "file": "originals/edit-01.png",
+          "sha256": "820290dc8ed137a1d82fd59f0894cfade46fcbdcdc4ecc38668e8703e7f36402"
+        }
+      ],
+      "transparent_background": true,
+      "decision": "Selected after a hand-only refinement of the same pose."
+    }
+  ],
+  "sources": {
+    "../m1.2a-full-body-mom/selected/B.png": "003dd4820d9842cf751013626133706cd1916123d9af999e4c9d0e1b82af45d0",
+    "../m1.2b0-full-body-layer-preparation/composite.png": "efc169afe117107a5953392aeb84f6d1565d7dbdab0591d75782d81ecafee2c5",
+    "../m1.2c1a-arm-preparation/neutral.png": "ecd8dcd226a692622edc1c7bbfa5b95aab89fef48b64365cdfb7be42930ee59e",
+    "../m1.2c1a-arm-preparation/evidence/measurements.json": "f5e4b97c1f308b174b4639c658a34a78d2b9ab571a772d30af28f72ddf12214b",
+    "../m1.2c1b0-static-greeting-pose/artwork/greeting-arm.png": "f445b1a3c4ee4b60e13d30de4ede091a2864216d506f9bea216f38096b58a885",
+    "../m1.2c1b0-static-greeting-pose/artwork/greeting.png": "5e371911e01666038d111d661cd1719137ac7e5b743de0ecab7aede92dea6ec4",
+    "../m1.2c1b1-first-waving-animation/review/art-checks.json": "6c61296a8fcc0e5663a114562c0f5cfd20eb55587feadbc6b77c8e3a12c970eb",
+    "../m1.2c1b1-first-waving-animation/review/lift-test.webm": "93f10c2058610eafb34f740adddbf33fb0011ab72d402913695e592bbe4bca06",
+    "../m1.2c1b1-first-waving-animation/review/combined.webm": "3ba5f7d7b4776724bd78bc9d99fc4b8dee95d5306301b22fd435a4943be2fe36",
+    "../../../../review/m1.0h/bedroom-composition-study-v2.room-only.@1x.png": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e"
+  },
+  "outputs": {
+    "artwork/intermediate.png": "d59fbe4009ed5dae0a699f8695a8413ea497c57bab945d36efa202d4855beace",
+    "artwork/intermediate-arm.png": "8f372fb65c28f805b72540d7b21b39f9e892d7c0ebd17874975816b9442e02dd"
+  }
+}

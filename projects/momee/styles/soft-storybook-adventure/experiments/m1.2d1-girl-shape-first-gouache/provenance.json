@@ -1,0 +1,81 @@
+{
+  "milestone": "M1.2D1",
+  "tool": "Codex built-in image generation",
+  "callsUsed": 3,
+  "candidateCount": 2,
+  "inputSHA256": {
+    "../../references/momee-soft-storybook-master-reference-v1.png": "907a9bd82ed5aec0fe7f50c0494bcdda1d74fddf59a1d51c2b07cd34fb77dd36",
+    "../m1.2a-full-body-mom/selected/B.png": "003dd4820d9842cf751013626133706cd1916123d9af999e4c9d0e1b82af45d0",
+    "../m1.1h-b-distinct-painted-character-generation/originals/H2-02.png": "5d0fc4212b8ce3f6e5dee5c70e7f72b9ab990c1102ae1b48be3eb29ae55cb506",
+    "../m1.2b0-full-body-layer-preparation/transparent.png": "efc169afe117107a5953392aeb84f6d1565d7dbdab0591d75782d81ecafee2c5",
+    "../../../../review/m1.0h/bedroom-composition-study-v2.room-only.@1x.png": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e",
+    "../m1.1h-a-identity-and-art-direction/h2-shape-first-gouache.md": "9b13b391919566cbdfc15d4706b18186f7a42fe31385cf9d7eddc3bb039d07c8",
+    "../m1.1i-a-character-preparation/evidence/measurements.json": "9ec4a1e71fca95ac8d1e0a4051e9f4e7e75576d14c05654523e9fc08330ed5ba",
+    "../m1.2a-full-body-mom/evidence/measurements.json": "847944ebe888c8508a60bdc9d451543550a2df2a77730bae2aeb8618cf224cac",
+    "../../../../../../../app-momee/scripts/assets/height-lineup.mjs": "17186efc98b44aa3d8000c951b2d6d429c494a121b63c3edf7a741d8ec5634c7",
+    "../../../../../../../app-momee/docs/architecture.md": "57834e4ce8fc95c846929ad311a066c62bb671cc4ea2fe9c38022b6c3726ca66",
+    "../m1.2d0-first-child-shape-first-gouache/originals/A.png": "0e5f93dd3ca1469f562892dd5be29e8d68fed61b95761a60f5be93f6e28a66bf",
+    "../m1.2d0-first-child-shape-first-gouache/originals/B.png": "d3f26d290ff9f66efbc316344b8f5f10b90428cd1eeaf5bf779899c36ac2a580",
+    "evidence/master-girl.png": "3d285dfb0412e8f32697990ee33c6900b0e0ab60ba885dcc0a5f0a15f37e630a",
+    "evidence/boy-style.png": "352cc9bc460b0033329304ea8fe18fcec9d071eb40fa83720614fa9085ac3751",
+    "../m1.2d0-first-child-shape-first-gouache/evidence/mom-style.png": "60da43c2bac7839620b93dc64fc437c997b7a91cf6582f8eab1b7cc36032a653",
+    "../m1.2d0-first-child-shape-first-gouache/evidence/h2-style.png": "9ae9423200b8011250a37afb95512d526ce61dd98c060f734faea0adf7883447"
+  },
+  "referencePreparation": {
+    "evidence/master-girl.png": "Master crop x449 y157 w167 h247, uniformly enlarged to 494 px tall. Neighbouring paint fragments are present in the source.",
+    "evidence/boy-style.png": "D0 original B resized proportionally to 650 px tall",
+    "Mom references": "D0 verified reference reductions of selected M1.2A Mom B and H2-02 original, 750 and 490 px tall."
+  },
+  "calls": [
+    {
+      "call": 1,
+      "output": "originals/A.png",
+      "cacheSource": "/Users/mfm/.codex/generated_images/01a22d2a-77b7-7133-a47b-0d4c75636e98/exec-45a7d5a9-af08-432a-ae8f-47c160175f4d.png",
+      "outputSHA256": "d00a86e0fa4440ab5b0b2ced675fa203799eb77e1c4dd082d8aeccc8864a74a2",
+      "cacheByteMatch": true,
+      "prompt": "prompts/A.txt",
+      "promptFileSHA256": "26f4fa97f5cdd8e86724ef8e8ba90a99e9f289feb7b658e63485776077636a3d",
+      "submittedPromptSHA256": "329a6ef7bfa0d6040df73b71c66e0572db6d8d7913f6c496227e3673382e5f61",
+      "referenceImagesInOrder": [
+        "evidence/master-girl.png",
+        "evidence/boy-style.png",
+        "../m1.2d0-first-child-shape-first-gouache/evidence/mom-style.png",
+        "../m1.2d0-first-child-shape-first-gouache/evidence/h2-style.png"
+      ],
+      "transparentBackground": false
+    },
+    {
+      "call": 2,
+      "output": "originals/B-first-pass.png",
+      "cacheSource": "/Users/mfm/.codex/generated_images/01a22d2a-77b7-7133-a47b-0d4c75636e98/exec-956534c2-f9f2-441a-8ba0-ffb600f37076.png",
+      "outputSHA256": "4b91391fb8013b0428ca2c83a69ea6711e8b78c0f5fc932b71adffc8e26ec665",
+      "cacheByteMatch": true,
+      "prompt": "prompts/B.txt",
+      "promptFileSHA256": "2c35cfef657cdc2f81028273371442a554effe62170db030988b8b9041475b6e",
+      "submittedPromptSHA256": "e78ca7237255cb76d3fe4859234a77c13e5cb41e395b91a9855a7d1b2ebab23c",
+      "referenceImagesInOrder": [
+        "evidence/master-girl.png",
+        "evidence/boy-style.png",
+        "../m1.2d0-first-child-shape-first-gouache/evidence/mom-style.png",
+        "../m1.2d0-first-child-shape-first-gouache/evidence/h2-style.png"
+      ],
+      "transparentBackground": false
+    },
+    {
+      "call": 3,
+      "output": "originals/B.png",
+      "cacheSource": "/Users/mfm/.codex/generated_images/01a22d2a-77b7-7133-a47b-0d4c75636e98/exec-38695b3a-96ca-4903-bcc7-c815396d5893.png",
+      "outputSHA256": "3b62e4fd53aa34360abca199553c132a5b8b04e813167fdc3d42b6c5a4d0ad61",
+      "cacheByteMatch": true,
+      "prompt": "prompts/B-refinement.txt",
+      "promptFileSHA256": "7f98432b5896500c6dbcbc6f2ceab9b21ccbd85cf96497a678e1b65b4f182a12",
+      "submittedPromptSHA256": "8afe580300b4d1fc220753717b24ec355721a84e6d0c86b3bd80aff37ec22253",
+      "referenceImagesInOrder": [
+        "originals/B-first-pass.png",
+        "evidence/master-girl.png",
+        "evidence/boy-style.png"
+      ],
+      "transparentBackground": false
+    }
+  ]
+}

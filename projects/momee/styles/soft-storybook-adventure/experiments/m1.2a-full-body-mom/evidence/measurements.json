@@ -1,0 +1,123 @@
+{
+  "method": "Native pixels. Figure bounds are measured from review colour mattes (alpha >= 128). Chin and waistband rows are visual estimates, approximately ±3 px. Heights use last sole row minus crown row.",
+  "A": {
+    "native": [
+      1024,
+      1536
+    ],
+    "inclusiveBounds": [
+      251,
+      54,
+      758,
+      1464
+    ],
+    "chin": 373,
+    "waist": 656,
+    "height": 1410,
+    "head": 319,
+    "headsTall": 4.420062695924765,
+    "waistShare": 0.4269503546099291,
+    "clearMarginLTRB": [
+      251,
+      54,
+      265,
+      71
+    ]
+  },
+  "B": {
+    "native": [
+      1024,
+      1536
+    ],
+    "inclusiveBounds": [
+      192,
+      64,
+      826,
+      1509
+    ],
+    "chin": 459,
+    "waist": 815,
+    "height": 1445,
+    "head": 395,
+    "headsTall": 3.6582278481012658,
+    "waistShare": 0.5197231833910034,
+    "clearMarginLTRB": [
+      192,
+      64,
+      197,
+      26
+    ]
+  },
+  "B_registration": {
+    "leftEye": {
+      "plateXYWH": [
+        400,
+        284,
+        86,
+        86
+      ],
+      "candidateOffset": [
+        0,
+        0
+      ],
+      "meanAbsoluteChannelError": 6.866910041463854,
+      "exactRGBPercent": 0.04056246619794483
+    },
+    "rightEye": {
+      "plateXYWH": [
+        554,
+        286,
+        86,
+        85
+      ],
+      "candidateOffset": [
+        0,
+        0
+      ],
+      "meanAbsoluteChannelError": 6.166301869585043,
+      "exactRGBPercent": 0.13679890560875513
+    },
+    "mouth": {
+      "plateXYWH": [
+        480,
+        387,
+        76,
+        36
+      ],
+      "candidateOffset": [
+        0,
+        0
+      ],
+      "meanAbsoluteChannelError": 5.55567738791423,
+      "exactRGBPercent": 0
+    },
+    "nose": {
+      "plateXYWH": [
+        501,
+        354,
+        42,
+        32
+      ],
+      "candidateOffset": [
+        0,
+        0
+      ],
+      "meanAbsoluteChannelError": 4.491319444444445,
+      "exactRGBPercent": 0
+    },
+    "brow": {
+      "plateXYWH": [
+        566,
+        241,
+        74,
+        44
+      ],
+      "candidateOffset": [
+        0,
+        -1
+      ],
+      "meanAbsoluteChannelError": 5.621007371007371,
+      "exactRGBPercent": 0.2457002457002457
+    }
+  }
+}

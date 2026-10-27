@@ -1,0 +1,40 @@
+{
+  "canvas": [
+    1024,
+    1576
+  ],
+  "armBounds": [
+    631,
+    379,
+    296,
+    381
+  ],
+  "guideCrop": [
+    510,
+    302,
+    512,
+    512
+  ],
+  "angles": [
+    -26,
+    -119,
+    -19
+  ],
+  "cleanup": {
+    "islandsAtAlpha8": 1,
+    "discardedSamples": 890
+  },
+  "protectedDifferences": 0,
+  "shoulderDifferences": 0,
+  "reopenedArmReassembles": true,
+  "changesOutsideRestAndGreetingArm": 0,
+  "wristCrossSections": {
+    "nativeRows": [
+      501,
+      548
+    ],
+    "minimumWidth": 48,
+    "maximumWidth": 58,
+    "runsPerRow": 1
+  }
+}

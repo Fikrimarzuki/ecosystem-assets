@@ -1,0 +1,254 @@
+{
+  "steps": 48,
+  "commonEndpoints": true,
+  "fractions": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "threshold": 128,
+  "rows": [
+    {
+      "which": "C1b3 simultaneous",
+      "step": 24,
+      "points": [
+        [
+          658,
+          563
+        ],
+        [
+          716.2589584018876,
+          744.0190425505757
+        ],
+        [
+          911.6801532913431,
+          847.800334641094
+        ]
+      ],
+      "forearmDegrees": 27.971192290848506,
+      "handPixels": 62,
+      "sleevePixels": 162,
+      "widthsBefore": [
+        88,
+        103,
+        118,
+        100,
+        64
+      ],
+      "widthsAfter": [
+        78,
+        67,
+        65,
+        57,
+        43
+      ],
+      "attached": [
+        {
+          "elbow": true,
+          "wrist": true,
+          "palm": true
+        },
+        {
+          "elbow": true,
+          "wrist": true,
+          "palm": true
+        }
+      ],
+      "wristRuns": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "which": "Trial B hand",
+      "step": 18,
+      "points": [
+        [
+          658,
+          563
+        ],
+        [
+          712.6936562221954,
+          745.1279878795357
+        ],
+        [
+          893.7333358330875,
+          872.3468324206866
+        ]
+      ],
+      "forearmDegrees": 35.0961922908485,
+      "handPixels": 62,
+      "sleevePixels": 0,
+      "widthsBefore": [
+        91,
+        103,
+        117,
+        100,
+        62
+      ],
+      "widthsAfter": [
+        91,
+        103,
+        117,
+        100,
+        62
+      ],
+      "attached": [
+        {
+          "elbow": true,
+          "wrist": true,
+          "palm": true
+        },
+        {
+          "elbow": true,
+          "wrist": true,
+          "palm": true
+        }
+      ],
+      "wristRuns": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "which": "Trial B sleeve",
+      "step": 32,
+      "points": [
+        [
+          658,
+          563
+        ],
+        [
+          720.9775206314804,
+          742.4319701031883
+        ],
+        [
+          930.8474851788192,
+          812.5361638500586
+        ]
+      ],
+      "forearmDegrees": 18.47119229084851,
+      "handPixels": 0,
+      "sleevePixels": 163,
+      "widthsBefore": [
+        91,
+        102,
+        118,
+        101,
+        62
+      ],
+      "widthsAfter": [
+        79,
+        66,
+        65,
+        57,
+        43
+      ],
+      "attached": [
+        {
+          "elbow": true,
+          "wrist": true,
+          "palm": true
+        },
+        {
+          "elbow": true,
+          "wrist": true,
+          "palm": true
+        }
+      ],
+      "wristRuns": [
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "which": "Trial A endpoint",
+      "step": 48,
+      "points": [
+        [
+          658,
+          563
+        ],
+        [
+          730.2819558641175,
+          738.8900760601853
+        ],
+        [
+          951.5415987818719,
+          736.8479164415987
+        ]
+      ],
+      "forearmDegrees": -0.5288077091514793,
+      "handPixels": 60,
+      "sleevePixels": 172,
+      "widthsBefore": [
+        98,
+        104,
+        117,
+        99,
+        62
+      ],
+      "widthsAfter": [
+        81,
+        66,
+        65,
+        56,
+        44
+      ],
+      "attached": [
+        {
+          "elbow": true,
+          "wrist": true,
+          "palm": true
+        },
+        {
+          "elbow": true,
+          "wrist": true,
+          "palm": true
+        }
+      ],
+      "wristRuns": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "sheets": {
+    "rigid": 49,
+    "split": 49
+  }
+}

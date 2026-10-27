@@ -1,0 +1,24 @@
+{
+  "6": {
+    "fixedDiff": 0,
+    "brokenRows": 0
+  },
+  "neutralEqualsB0": true,
+  "releaseEqualsC1b0Sampler": true,
+  "overlaidSwitchChangedPixels": 41247,
+  "patch": [
+    222,
+    143,
+    171,
+    383
+  ],
+  "density": 0.5,
+  "wristCentre": [
+    857,
+    516
+  ],
+  "-6": {
+    "fixedDiff": 0,
+    "brokenRows": 0
+  }
+}

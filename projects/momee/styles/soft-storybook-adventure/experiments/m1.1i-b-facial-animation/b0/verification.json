@@ -1,0 +1,332 @@
+{
+  "ok": true,
+  "checks": {
+    "layers_match_labels": true,
+    "disjoint": true,
+    "covers_visible": true,
+    "visible_equal": true,
+    "invisible_rgb_equal": true,
+    "composite_identical": true
+  },
+  "size": [
+    1122,
+    1402
+  ],
+  "source": {
+    "pixel_sha256": "46923abd5cbb39e95eeff92eec8a9e93dc02ff7a5c025f4198a8827d9f7d94d1",
+    "visible_bbox": [
+      36,
+      15,
+      1080,
+      1402
+    ],
+    "visible_pixel_count": 1088983,
+    "invisible_pixel_count": 484061,
+    "invisible_nonzero_rgb_pixel_count": 0
+  },
+  "layers": [
+    {
+      "label": 0,
+      "name": "01-static-hair",
+      "filename": "01-static-hair.png",
+      "sha256": "c4ea8bee24ff207f5340499b1e9cf9177073c73d09b1490bb9b308abc1808e3b",
+      "pixel_sha256": "cfb3fd44f4f008c5772e1655d6897626ac92bf9ee2a87b5242ef447c8b37ba41",
+      "bbox": [
+        0,
+        0,
+        1122,
+        1402
+      ],
+      "visible_bbox": [
+        36,
+        15,
+        1080,
+        1172
+      ],
+      "pixel_count": 985861,
+      "visible_pixel_count": 501800,
+      "matches_labels": true
+    },
+    {
+      "label": 1,
+      "name": "02-torso-neck",
+      "filename": "02-torso-neck.png",
+      "sha256": "c1bfffeaa07dd9515c4139f88dbdc3c6a51d036254f494a3d135ab5c3f04f447",
+      "pixel_sha256": "d2aaf73c8783b6fa09cbed05358eecee4fd9fb34eebeea3aed0ed4ff87241394",
+      "bbox": [
+        157,
+        653,
+        950,
+        1402
+      ],
+      "visible_bbox": [
+        157,
+        653,
+        950,
+        1402
+      ],
+      "pixel_count": 448086,
+      "visible_pixel_count": 448086,
+      "matches_labels": true
+    },
+    {
+      "label": 2,
+      "name": "03-head-face",
+      "filename": "03-head-face.png",
+      "sha256": "3a3a956a81ea34aa36691be226311087532d2200ba273db7e0a678b74d7c1a20",
+      "pixel_sha256": "ab02af107ba16928430479a678958bf9c1956cae0acecd4779476abe905c4ff4",
+      "bbox": [
+        300,
+        206,
+        819,
+        664
+      ],
+      "visible_bbox": [
+        300,
+        206,
+        819,
+        664
+      ],
+      "pixel_count": 118363,
+      "visible_pixel_count": 118363,
+      "matches_labels": true
+    },
+    {
+      "label": 3,
+      "name": "04-eyes-open",
+      "filename": "04-eyes-open.png",
+      "sha256": "0aa99d276e98ae7be799cd285884f103d9850e352ff5290e54bbc82204f755de",
+      "pixel_sha256": "92c6081414f82d28b17fe70aafc93cc6cea2fde500945d685d0d7c2b10d23074",
+      "bbox": [
+        389,
+        393,
+        757,
+        500
+      ],
+      "visible_bbox": [
+        389,
+        393,
+        757,
+        500
+      ],
+      "pixel_count": 19153,
+      "visible_pixel_count": 19153,
+      "matches_labels": true
+    },
+    {
+      "label": 4,
+      "name": "05-mouth-neutral",
+      "filename": "05-mouth-neutral.png",
+      "sha256": "9734fa3bd22baba1f2019ed055f7777702874b85226597c4210d316ba5053664",
+      "pixel_sha256": "94f1ee2c04422b082ed9a582b3de7eeccc7f0060c6e0356df8b351fa09c047f9",
+      "bbox": [
+        525,
+        557,
+        619,
+        589
+      ],
+      "visible_bbox": [
+        525,
+        557,
+        619,
+        589
+      ],
+      "pixel_count": 1581,
+      "visible_pixel_count": 1581,
+      "matches_labels": true
+    }
+  ],
+  "overlap_pixel_count": 0,
+  "uncovered_visible_pixel_count": 0,
+  "composite": {
+    "filename": "composite.png",
+    "sha256": "df34154d71d20c277ed0b101a163dd9a050978fabf23022bc5d72e8425f24346",
+    "pixel_sha256": "46923abd5cbb39e95eeff92eec8a9e93dc02ff7a5c025f4198a8827d9f7d94d1",
+    "bbox": [
+      36,
+      15,
+      1080,
+      1402
+    ]
+  },
+  "difference": {
+    "filename": "difference.png",
+    "sha256": "e4e78556fff6543dbaae4763d3d006d161773d54fddd6ddb05a1ca8bab576c07",
+    "bbox": null,
+    "max": 0,
+    "differing_pixel_count": 0
+  },
+  "independent_pillow_differing_channels_RGBA": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "source_files_from_experiments": {
+    "original": {
+      "file": "m1.1h-b-distinct-painted-character-generation/originals/H2-02.png",
+      "sha256": "5d0fc4212b8ce3f6e5dee5c70e7f72b9ab990c1102ae1b48be3eb29ae55cb506"
+    },
+    "derivative": {
+      "file": "m1.1i-a-character-preparation/derived/h2-02-transparent-candidate.png",
+      "sha256": "044cf182052e1003b713c76a658c062f03468c2bb4ad6d000ca25595d4f4eb02"
+    }
+  },
+  "coordinates": "Native pixels, x right, y down; origin [0,0]. Bounding boxes [left,top,right,bottom), bottom/right exclusive.",
+  "registration": {
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "scale": 1,
+    "stable_landmarks_xy": {
+      "visible_brow_inner_end": [
+        668,
+        332
+      ],
+      "nose_tip_mark": [
+        578,
+        517
+      ],
+      "chin_lower_edge": [
+        567,
+        663
+      ]
+    },
+    "neutral_eye_centers_from_patch_bounds": [
+      [
+        447.5,
+        445.5
+      ],
+      [
+        698.5,
+        447.0
+      ]
+    ],
+    "neutral_smile_center_xy": [
+      572,
+      573
+    ],
+    "blink_region_bboxes": [
+      [
+        389,
+        393,
+        507,
+        499
+      ],
+      [
+        641,
+        395,
+        757,
+        500
+      ]
+    ],
+    "neutral_mouth_bbox": [
+      525,
+      557,
+      619,
+      589
+    ],
+    "crown_y": 15,
+    "waistband_y": 1247
+  },
+  "masks": {
+    "blink": {
+      "file": "masks/blink.png",
+      "sha256": "5c569168100807291dd0effe8ed1c9140cb7b69482aaf854477089de53e2c371",
+      "bbox": [
+        385,
+        389,
+        761,
+        504
+      ],
+      "core_bbox": [
+        389,
+        393,
+        757,
+        500
+      ],
+      "complete_feature_at_255": true,
+      "protected_pixels_touched": 0,
+      "original_vs_derivative_rgb_mismatches_inside": 0,
+      "core_pixels": 19153,
+      "feather_radius_px": 4,
+      "feather_pixels": 2507,
+      "components_bbox": [
+        [
+          385,
+          389,
+          511,
+          503
+        ],
+        [
+          637,
+          391,
+          761,
+          504
+        ]
+      ]
+    },
+    "mouth-small": {
+      "file": "masks/mouth-small.png",
+      "sha256": "b2cd490d490ab7381d4c1073abfc595828ff038d4e09fcb7af944bae227598f1",
+      "bbox": [
+        521,
+        552,
+        623,
+        595
+      ],
+      "core_bbox": [
+        525,
+        556,
+        619,
+        591
+      ],
+      "complete_feature_at_255": true,
+      "protected_pixels_touched": 0,
+      "original_vs_derivative_rgb_mismatches_inside": 0,
+      "core_pixels": 2460,
+      "feather_radius_px": 4,
+      "feather_pixels": 900,
+      "components_bbox": [
+        [
+          521,
+          552,
+          623,
+          595
+        ]
+      ]
+    },
+    "mouth-wide": {
+      "file": "masks/mouth-wide.png",
+      "sha256": "a18ed7e0734f9905ec51a8d1e951b37ff432ff5777382ddc0b7673ecf44de7af",
+      "bbox": [
+        519,
+        538,
+        626,
+        609
+      ],
+      "core_bbox": [
+        523,
+        542,
+        622,
+        605
+      ],
+      "complete_feature_at_255": true,
+      "protected_pixels_touched": 0,
+      "original_vs_derivative_rgb_mismatches_inside": 0,
+      "core_pixels": 4773,
+      "feather_radius_px": 4,
+      "feather_pixels": 1011,
+      "components_bbox": [
+        [
+          519,
+          538,
+          626,
+          609
+        ]
+      ]
+    }
+  },
+  "partial_alpha_preserved": 11590
+}

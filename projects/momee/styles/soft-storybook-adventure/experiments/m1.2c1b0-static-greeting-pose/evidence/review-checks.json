@@ -1,0 +1,17 @@
+{
+  "191": {
+    "exactArchivedPanels": 6
+  },
+  "255": {
+    "exactArchivedPanels": 6
+  },
+  "299": {
+    "exactArchivedPanels": 6
+  },
+  "exactArchivedNativeCrops": 2,
+  "fingerRunsAt191": {
+    "maximumAcrossUpperFingerRows": 4,
+    "alphaThreshold": 128,
+    "thumbExcluded": true
+  }
+}

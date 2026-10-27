@@ -1,0 +1,62 @@
+{
+  "cream forward": {
+    "denseBaseline": {
+      "peakAnywhere": 28,
+      "peakAtMidpoint": 27
+    },
+    "denseDeformed": {
+      "peakAnywhere": 23,
+      "peakAtMidpoint": 3
+    }
+  },
+  "cream reverse": {
+    "denseBaseline": {
+      "peakAnywhere": 28,
+      "peakAtMidpoint": 27
+    },
+    "denseDeformed": {
+      "peakAnywhere": 23,
+      "peakAtMidpoint": 3
+    }
+  },
+  "charcoal forward": {
+    "denseBaseline": {
+      "peakAnywhere": 28,
+      "peakAtMidpoint": 27
+    },
+    "denseDeformed": {
+      "peakAnywhere": 23,
+      "peakAtMidpoint": 3
+    }
+  },
+  "charcoal reverse": {
+    "denseBaseline": {
+      "peakAnywhere": 28,
+      "peakAtMidpoint": 27
+    },
+    "denseDeformed": {
+      "peakAnywhere": 23,
+      "peakAtMidpoint": 3
+    }
+  },
+  "bedroom forward": {
+    "denseBaseline": {
+      "peakAnywhere": 28,
+      "peakAtMidpoint": 27
+    },
+    "denseDeformed": {
+      "peakAnywhere": 23,
+      "peakAtMidpoint": 3
+    }
+  },
+  "bedroom reverse": {
+    "denseBaseline": {
+      "peakAnywhere": 28,
+      "peakAtMidpoint": 27
+    },
+    "denseDeformed": {
+      "peakAnywhere": 23,
+      "peakAtMidpoint": 3
+    }
+  }
+}

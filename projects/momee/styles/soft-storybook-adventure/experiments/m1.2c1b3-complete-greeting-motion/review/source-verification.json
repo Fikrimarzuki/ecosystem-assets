@@ -1,0 +1,45 @@
+{
+  "sourceEntriesVerified": 191,
+  "manifestsRelativeToExperiments": {
+    "m1.2a-full-body-mom": {
+      "verified": 15,
+      "manifestSha256": "ddea56237a1ddbc7a2303e41e2a6606607a6f529a28a182a1466471d6cadd8d5"
+    },
+    "m1.2b0-full-body-layer-preparation": {
+      "verified": 30,
+      "manifestSha256": "34369a94cd44379c0ca888c2fab4d8cc20b1d5ec45bbc820391db6a6973028e7"
+    },
+    "m1.2b1-full-body-facial-adaptation/b1a": {
+      "verified": 18,
+      "manifestSha256": "8184233c60ec552ab8d92eebf034ee053868797f317717ca85b2f58854cc8a01"
+    },
+    "m1.2b1-full-body-facial-adaptation/b1b": {
+      "verified": 24,
+      "manifestSha256": "dc4d97237de7deeb285e0ac82fa2c420cbbe64b80a447e06958438c58616d99a"
+    },
+    "m1.2c0-full-body-motion-prototype": {
+      "verified": 14,
+      "manifestSha256": "5ad12718e38b519d7f7d8961aee8f633521590ffc53d599cd9ef8c158dc6b775"
+    },
+    "m1.2c1a-arm-preparation": {
+      "verified": 24,
+      "manifestSha256": "d91bb371582cce3797097beb2cb3309d4fcbebd9145ba46bbe5bbc41d90b7e67"
+    },
+    "m1.2c1b0-static-greeting-pose": {
+      "verified": 18,
+      "manifestSha256": "911f9e9a935582211939bf008dd9ba446c0a605044caf8a2cc9a6d8142aeef20"
+    },
+    "m1.2c1b1-first-waving-animation": {
+      "verified": 23,
+      "manifestSha256": "28a5cd45f3ee81ebceaf81545ae9d7b879d53f0739e39eebe9eb18f315375572"
+    },
+    "m1.2c1b2-intermediate-greeting-pose": {
+      "verified": 25,
+      "manifestSha256": "f062dfac38dac744f7bb117deb2bc1f8b0bab3016dcb39ae48f188ba9b40873d"
+    }
+  },
+  "additionalInputSha256RelativeToExperiment": {
+    "../../../../review/m1.0h/bedroom-composition-study-v2.room-only.@1x.png": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e",
+    "../../../../../../../app-momee/apps/web/node_modules/phaser/dist/phaser.min.js": "66348b1b5141e49b7d5ebbe688cddcb502eab1cb00f21c538686a5b2c5abe4de"
+  }
+}

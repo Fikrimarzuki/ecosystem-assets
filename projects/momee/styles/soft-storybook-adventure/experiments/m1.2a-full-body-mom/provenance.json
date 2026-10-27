@@ -1,0 +1,53 @@
+{
+  "generator": "Codex built-in image_gen.imagegen",
+  "generation_calls": 2,
+  "model_version": null,
+  "seed": null,
+  "date_local": "2026-12-01",
+  "rights": "unverified",
+  "source_hashes": {
+    "../m1.1h-b-distinct-painted-character-generation/originals/H2-02.png": "5d0fc4212b8ce3f6e5dee5c70e7f72b9ab990c1102ae1b48be3eb29ae55cb506",
+    "../m1.1i-b-facial-animation/b0/neutral/composite.png": "df34154d71d20c277ed0b101a163dd9a050978fabf23022bc5d72e8425f24346",
+    "../../references/momee-soft-storybook-master-reference-v1.png": "907a9bd82ed5aec0fe7f50c0494bcdda1d74fddf59a1d51c2b07cd34fb77dd36"
+  },
+  "placement": {
+    "file": "evidence/B-placement.png",
+    "sha256": "37ff256d7c59a60768bf7358227e1b54195c32bdd6c5dddec5532b3e73717451",
+    "method": "Verified B0 neutral resized to 684 × 855, positioned at (170,55) on a 1024 × 1536 #a6cadd opaque sRGB canvas using sharp."
+  },
+  "calls": [
+    {
+      "candidate": "A",
+      "output": "originals/A.png",
+      "output_sha256": "d4a78bee710396ad2c07c2eeb138dab4f90b3d3db88bd3364f525b47bd1a1176",
+      "cache_basename": "exec-fff31bce-311f-4f49-a4de-8a4eae5e7d7f.png",
+      "prompt_file": "prompts/A.txt",
+      "prompt_sha256": "87e2ed9fa4881c733779b1425e22ffdf982299f50aeddc617e7432b4fd52c1ff",
+      "prompt": "Extend the supplied painting into a single complete standing portrait of precisely the same adult mother. Portrait canvas. Pull back to show her entire head, hands, cream trousers and both white sneakers with generous clear sky-blue margin on all four sides. Treat the provided H2-02 head as painted artwork to preserve: same crown, part on viewer’s right, broad sweeping fringe, russet waves down behind shoulders, single visible brow, cream eye shapes, rich dark-brown irises with one small light dot each, round peach blush, tiny nose dab and shallow coral smile. Keep the same original gentle gaze and the unmistakable large simple interlocking matte gouache shapes and dry brush edges. Preserve her coral long-sleeved button blouse, open pointed collar, tucked waist. Design a comfortable everyday adult body, about three and a half to four crown-to-chin lengths tall, with a relaxed front-facing stance and balanced shoulders, waist near mid-height. Let the simple long sleeves taper to visible cuffs, elbows relaxed and hands resting at upper thighs with a sliver of open space on each side. Two plausible unadorned hands with legible thumbs and softly grouped fingers. Cream straight-to-gently-wide trousers and two simple low white sneakers, weight comfortably shared, toes slightly apart. Keep folds economical and painted in broad planes. Uniform pale sky-blue removable ground, no cast shadow, text, cards, scenery or extra views. An original children’s storybook figure with adult proportions; avoid a fashion silhouette, plastic gloss, outlines, airbrushing or babyish redesign.",
+      "referenced_image_paths": [
+        "../m1.1h-b-distinct-painted-character-generation/originals/H2-02.png"
+      ],
+      "transparent_background": false
+    },
+    {
+      "candidate": "B",
+      "output": "originals/B.png",
+      "output_sha256": "9480d90bdcb161e340f3cd8ad48668b2e00499398f749bf8641d33c4b886f298",
+      "cache_basename": "exec-43a5bb11-8c61-4c83-8e1f-01b7351c9b53.png",
+      "prompt_file": "prompts/B.txt",
+      "prompt_sha256": "6e4b2f2201c3f223a7e33c19d00303dd9dd7675e6a2aeac1f7044f807b8876de",
+      "prompt": "Complete the first attached canvas as a restrained gouache outpainting. Image 1 is the locked placement plate. Image 2 is the original identity reference for close detail. Leave the scale and position of the existing head, face, hair, neckline and waistband on the first canvas intact, including its exact eye spacing and smile. Fill the missing lower body and complete the arms. Keep the original 2:3 portrait composition: crown near 4% canvas height, chin near 30%, waistband near 53%, sneaker soles near 95%. Use the available space below the waistband. Aim for the compact, grounded proportions of an adult drawn for a family storybook, slightly under 3.7 crown-to-chin units from head to toe. Preserve her adult shoulders. Relax the direction of the lower sleeves outward a little so each wrist and entire resting hand reads against blue air, with a small clear gap between hand and trousers. Softly bent elbows, thumbs identifiable, grouped fingers, no gesture. A comfortable standing stance, some human asymmetry, weight evenly grounded, feet apart under hips. Cream high-waisted relaxed trousers with two broad matte shaded planes and an open gap between pant legs. Simple sturdy white low-top sneakers with warm off-white soles. Both shoes and both hands fully visible. Carry the broad organic dry gouache strokes and low-detail fabric treatment into the new regions. Keep her warm russet sweeping hair, matte coral collared blouse and the exact gentle face of the reference. Blend away the cropped edge across the sleeves and trousers. Use the same removable plain pale blue background on all sides, no ground shadow or text. One illustration.",
+      "referenced_image_paths": [
+        "evidence/B-placement.png",
+        "../m1.1h-b-distinct-painted-character-generation/originals/H2-02.png"
+      ],
+      "transparent_background": false
+    }
+  ],
+  "selection": {
+    "file": "selected/B.png",
+    "sha256": "003dd4820d9842cf751013626133706cd1916123d9af999e4c9d0e1b82af45d0",
+    "source": "originals/B.png",
+    "processing": "Extended last background row downward 40 px. All original 1024 × 1536 RGB samples verified equal. Result 1024 × 1576."
+  }
+}

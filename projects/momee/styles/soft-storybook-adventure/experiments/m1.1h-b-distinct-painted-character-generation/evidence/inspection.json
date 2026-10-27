@@ -1,0 +1,832 @@
+{
+  "H1-01-R1": {
+    "size": [
+      1122,
+      1402
+    ],
+    "sourceColourType": "RGB",
+    "alpha": false,
+    "landmarks": {
+      "top": 44,
+      "waist": 1228,
+      "chin": 670,
+      "eye": 460
+    },
+    "left": {
+      "mean": [
+        180.7,
+        218.8,
+        241.9
+      ],
+      "sd": [
+        1.75,
+        1.37,
+        1.21
+      ],
+      "range": [
+        [
+          174,
+          187
+        ],
+        [
+          213,
+          224
+        ],
+        [
+          237,
+          246
+        ]
+      ]
+    },
+    "right": {
+      "mean": [
+        179.2,
+        218,
+        241.4
+      ],
+      "sd": [
+        1.94,
+        1.54,
+        1.36
+      ],
+      "range": [
+        [
+          171,
+          186
+        ],
+        [
+          211,
+          224
+        ],
+        [
+          234,
+          246
+        ]
+      ]
+    },
+    "background": [
+      180,
+      218,
+      242
+    ],
+    "reviewKey": {
+      "tolerance": 32,
+      "band": 1,
+      "maxResidual": 24,
+      "specksRemoved": 0,
+      "speckPixels": 0,
+      "unmixedEdgePixels": 1117,
+      "opaqueFallbackPixels": 3,
+      "unexplainedOpaquePixels": 0,
+      "clearedEdgePixels": 0
+    },
+    "enclosed": 472
+  },
+  "H1-01-R2": {
+    "size": [
+      1122,
+      1402
+    ],
+    "sourceColourType": "RGB",
+    "alpha": false,
+    "landmarks": {
+      "top": 44,
+      "waist": 1228,
+      "chin": 670,
+      "eye": 460
+    },
+    "left": {
+      "mean": [
+        182.4,
+        222.9,
+        246.4
+      ],
+      "sd": [
+        1.75,
+        1.31,
+        1.12
+      ],
+      "range": [
+        [
+          176,
+          189
+        ],
+        [
+          215,
+          228
+        ],
+        [
+          241,
+          251
+        ]
+      ]
+    },
+    "right": {
+      "mean": [
+        182.6,
+        223.3,
+        246.6
+      ],
+      "sd": [
+        1.95,
+        1.49,
+        1.26
+      ],
+      "range": [
+        [
+          174,
+          190
+        ],
+        [
+          217,
+          229
+        ],
+        [
+          241,
+          251
+        ]
+      ]
+    },
+    "background": [
+      183,
+      223,
+      247
+    ],
+    "reviewKey": {
+      "tolerance": 32,
+      "band": 1,
+      "maxResidual": 24,
+      "specksRemoved": 0,
+      "speckPixels": 0,
+      "unmixedEdgePixels": 1117,
+      "opaqueFallbackPixels": 1,
+      "unexplainedOpaquePixels": 0,
+      "clearedEdgePixels": 0
+    },
+    "enclosed": 455
+  },
+  "H1-01": {
+    "size": [
+      1122,
+      1402
+    ],
+    "sourceColourType": "RGB",
+    "alpha": false,
+    "landmarks": {
+      "top": 44,
+      "waist": 1228,
+      "chin": 670,
+      "eye": 460
+    },
+    "left": {
+      "mean": [
+        176.4,
+        214.1,
+        237.6
+      ],
+      "sd": [
+        1.93,
+        1.61,
+        1.4
+      ],
+      "range": [
+        [
+          168,
+          183
+        ],
+        [
+          208,
+          220
+        ],
+        [
+          232,
+          243
+        ]
+      ]
+    },
+    "right": {
+      "mean": [
+        175.4,
+        213.7,
+        237.5
+      ],
+      "sd": [
+        2.04,
+        1.67,
+        1.47
+      ],
+      "range": [
+        [
+          168,
+          184
+        ],
+        [
+          207,
+          220
+        ],
+        [
+          231,
+          243
+        ]
+      ]
+    },
+    "background": [
+      176,
+      214,
+      238
+    ],
+    "reviewKey": {
+      "tolerance": 32,
+      "band": 1,
+      "maxResidual": 24,
+      "specksRemoved": 0,
+      "speckPixels": 0,
+      "unmixedEdgePixels": 1113,
+      "opaqueFallbackPixels": 7,
+      "unexplainedOpaquePixels": 0,
+      "clearedEdgePixels": 0
+    },
+    "enclosed": 471
+  },
+  "H1-02": {
+    "size": [
+      1122,
+      1402
+    ],
+    "sourceColourType": "RGB",
+    "alpha": false,
+    "landmarks": {
+      "top": 50,
+      "waist": 1230,
+      "chin": 666,
+      "eye": 455
+    },
+    "left": {
+      "mean": [
+        169.7,
+        208.9,
+        233.3
+      ],
+      "sd": [
+        1.91,
+        1.64,
+        1.52
+      ],
+      "range": [
+        [
+          163,
+          177
+        ],
+        [
+          202,
+          215
+        ],
+        [
+          227,
+          239
+        ]
+      ]
+    },
+    "right": {
+      "mean": [
+        169.2,
+        208.8,
+        233.2
+      ],
+      "sd": [
+        2.01,
+        1.65,
+        1.48
+      ],
+      "range": [
+        [
+          162,
+          176
+        ],
+        [
+          201,
+          215
+        ],
+        [
+          227,
+          238
+        ]
+      ]
+    },
+    "background": [
+      169,
+      209,
+      233
+    ],
+    "reviewKey": {
+      "tolerance": 32,
+      "band": 1,
+      "maxResidual": 24,
+      "specksRemoved": 0,
+      "speckPixels": 0,
+      "unmixedEdgePixels": 1110,
+      "opaqueFallbackPixels": 0,
+      "unexplainedOpaquePixels": 0,
+      "clearedEdgePixels": 0
+    },
+    "enclosed": 298
+  },
+  "H1-03": {
+    "size": [
+      1122,
+      1402
+    ],
+    "sourceColourType": "RGB",
+    "alpha": false,
+    "landmarks": {
+      "top": 38,
+      "waist": 1236,
+      "chin": 675,
+      "eye": 459
+    },
+    "left": {
+      "mean": [
+        177.2,
+        213.4,
+        234.4
+      ],
+      "sd": [
+        2.19,
+        1.81,
+        1.6
+      ],
+      "range": [
+        [
+          169,
+          184
+        ],
+        [
+          206,
+          219
+        ],
+        [
+          228,
+          240
+        ]
+      ]
+    },
+    "right": {
+      "mean": [
+        176.7,
+        213.2,
+        234.2
+      ],
+      "sd": [
+        2.05,
+        1.75,
+        1.58
+      ],
+      "range": [
+        [
+          168,
+          184
+        ],
+        [
+          207,
+          220
+        ],
+        [
+          228,
+          240
+        ]
+      ]
+    },
+    "background": [
+      177,
+      213,
+      234
+    ],
+    "reviewKey": {
+      "tolerance": 32,
+      "band": 1,
+      "maxResidual": 24,
+      "specksRemoved": 0,
+      "speckPixels": 0,
+      "unmixedEdgePixels": 1080,
+      "opaqueFallbackPixels": 0,
+      "unexplainedOpaquePixels": 0,
+      "clearedEdgePixels": 0
+    },
+    "enclosed": 246
+  },
+  "H2-01": {
+    "size": [
+      1122,
+      1402
+    ],
+    "sourceColourType": "RGB",
+    "alpha": false,
+    "landmarks": {
+      "top": 44,
+      "waist": 1224,
+      "chin": 658,
+      "eye": 448
+    },
+    "left": {
+      "mean": [
+        164.7,
+        201.7,
+        222.1
+      ],
+      "sd": [
+        0.84,
+        0.67,
+        0.66
+      ],
+      "range": [
+        [
+          162,
+          168
+        ],
+        [
+          196,
+          204
+        ],
+        [
+          217,
+          224
+        ]
+      ]
+    },
+    "right": {
+      "mean": [
+        165,
+        202.5,
+        223.1
+      ],
+      "sd": [
+        0.75,
+        0.65,
+        0.64
+      ],
+      "range": [
+        [
+          163,
+          169
+        ],
+        [
+          199,
+          204
+        ],
+        [
+          218,
+          225
+        ]
+      ]
+    },
+    "background": [
+      165,
+      202,
+      223
+    ],
+    "reviewKey": {
+      "tolerance": 32,
+      "band": 1,
+      "maxResidual": 24,
+      "specksRemoved": 0,
+      "speckPixels": 0,
+      "unmixedEdgePixels": 1112,
+      "opaqueFallbackPixels": 0,
+      "unexplainedOpaquePixels": 0,
+      "clearedEdgePixels": 0
+    },
+    "enclosed": 0
+  },
+  "H2-02-R1": {
+    "size": [
+      1122,
+      1402
+    ],
+    "sourceColourType": "RGB",
+    "alpha": false,
+    "landmarks": {
+      "top": 17,
+      "waist": 1247,
+      "chin": 663,
+      "eye": 452
+    },
+    "left": {
+      "mean": [
+        166.1,
+        204.2,
+        223.9
+      ],
+      "sd": [
+        0.94,
+        0.82,
+        0.84
+      ],
+      "range": [
+        [
+          163,
+          171
+        ],
+        [
+          199,
+          207
+        ],
+        [
+          219,
+          227
+        ]
+      ]
+    },
+    "right": {
+      "mean": [
+        166.2,
+        205,
+        224.7
+      ],
+      "sd": [
+        0.9,
+        0.82,
+        0.78
+      ],
+      "range": [
+        [
+          163,
+          169
+        ],
+        [
+          199,
+          208
+        ],
+        [
+          220,
+          227
+        ]
+      ]
+    },
+    "background": [
+      166,
+      205,
+      224
+    ],
+    "reviewKey": {
+      "tolerance": 32,
+      "band": 1,
+      "maxResidual": 24,
+      "specksRemoved": 0,
+      "speckPixels": 0,
+      "unmixedEdgePixels": 1098,
+      "opaqueFallbackPixels": 0,
+      "unexplainedOpaquePixels": 0,
+      "clearedEdgePixels": 0
+    },
+    "enclosed": 0
+  },
+  "H2-02-R2": {
+    "size": [
+      1122,
+      1402
+    ],
+    "sourceColourType": "RGB",
+    "alpha": false,
+    "landmarks": {
+      "top": 17,
+      "waist": 1247,
+      "chin": 663,
+      "eye": 452
+    },
+    "left": {
+      "mean": [
+        165.8,
+        205.6,
+        226.4
+      ],
+      "sd": [
+        0.98,
+        0.86,
+        0.9
+      ],
+      "range": [
+        [
+          162,
+          169
+        ],
+        [
+          200,
+          208
+        ],
+        [
+          222,
+          230
+        ]
+      ]
+    },
+    "right": {
+      "mean": [
+        165.3,
+        205.6,
+        226.5
+      ],
+      "sd": [
+        0.9,
+        0.86,
+        0.89
+      ],
+      "range": [
+        [
+          162,
+          168
+        ],
+        [
+          199,
+          208
+        ],
+        [
+          222,
+          229
+        ]
+      ]
+    },
+    "background": [
+      166,
+      206,
+      226
+    ],
+    "reviewKey": {
+      "tolerance": 32,
+      "band": 1,
+      "maxResidual": 24,
+      "specksRemoved": 0,
+      "speckPixels": 0,
+      "unmixedEdgePixels": 1086,
+      "opaqueFallbackPixels": 0,
+      "unexplainedOpaquePixels": 0,
+      "clearedEdgePixels": 0
+    },
+    "enclosed": 0
+  },
+  "H2-02": {
+    "size": [
+      1122,
+      1402
+    ],
+    "sourceColourType": "RGB",
+    "alpha": false,
+    "landmarks": {
+      "top": 17,
+      "waist": 1247,
+      "chin": 663,
+      "eye": 452
+    },
+    "left": {
+      "mean": [
+        166.2,
+        201.5,
+        221
+      ],
+      "sd": [
+        0.89,
+        0.72,
+        0.69
+      ],
+      "range": [
+        [
+          164,
+          170
+        ],
+        [
+          196,
+          204
+        ],
+        [
+          216,
+          223
+        ]
+      ]
+    },
+    "right": {
+      "mean": [
+        166.3,
+        202.1,
+        221.7
+      ],
+      "sd": [
+        0.73,
+        0.66,
+        0.65
+      ],
+      "range": [
+        [
+          164,
+          170
+        ],
+        [
+          198,
+          204
+        ],
+        [
+          217,
+          224
+        ]
+      ]
+    },
+    "background": [
+      166,
+      202,
+      221
+    ],
+    "reviewKey": {
+      "tolerance": 32,
+      "band": 1,
+      "maxResidual": 24,
+      "specksRemoved": 0,
+      "speckPixels": 0,
+      "unmixedEdgePixels": 1110,
+      "opaqueFallbackPixels": 0,
+      "unexplainedOpaquePixels": 0,
+      "clearedEdgePixels": 0
+    },
+    "enclosed": 0
+  },
+  "H2-03": {
+    "size": [
+      1122,
+      1402
+    ],
+    "sourceColourType": "RGB",
+    "alpha": false,
+    "landmarks": {
+      "top": 49,
+      "waist": 1222,
+      "chin": 603,
+      "eye": 401
+    },
+    "left": {
+      "mean": [
+        163.2,
+        198.9,
+        220
+      ],
+      "sd": [
+        0.86,
+        0.69,
+        0.66
+      ],
+      "range": [
+        [
+          161,
+          166
+        ],
+        [
+          192,
+          201
+        ],
+        [
+          215,
+          222
+        ]
+      ]
+    },
+    "right": {
+      "mean": [
+        162.9,
+        199.4,
+        220.8
+      ],
+      "sd": [
+        0.79,
+        0.65,
+        0.65
+      ],
+      "range": [
+        [
+          160,
+          166
+        ],
+        [
+          195,
+          201
+        ],
+        [
+          216,
+          223
+        ]
+      ]
+    },
+    "background": [
+      163,
+      199,
+      220
+    ],
+    "reviewKey": {
+      "tolerance": 32,
+      "band": 1,
+      "maxResidual": 24,
+      "specksRemoved": 0,
+      "speckPixels": 0,
+      "unmixedEdgePixels": 1033,
+      "opaqueFallbackPixels": 0,
+      "unexplainedOpaquePixels": 0,
+      "clearedEdgePixels": 0
+    },
+    "enclosed": 0
+  }
+}

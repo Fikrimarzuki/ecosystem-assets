@@ -1,0 +1,268 @@
+{
+  "upstream": {
+    "m1.2d1-girl-shape-first-gouache": {
+      "entries": 15,
+      "inventorySHA256": "6e9e6f1c9a2a57e903481b1a8f525db752a3c0fa1532c33164612f66f4e37f93"
+    },
+    "m1.2d3-family-visual-checkpoint": {
+      "entries": 10,
+      "inventorySHA256": "c55907f1c7c1b6b40097baa4af37959e931bf3420630b436ca459daa2b5113fd"
+    },
+    "m1.2e3-boy-resting-mouth-artwork": {
+      "entries": 11,
+      "inventorySHA256": "18da03d14f96330bc6732a5efb2fd967d167989d9f31fc7c5d39cffe2747f0e5"
+    },
+    "m1.2e5-boy-small-open-mouth-artwork": {
+      "entries": 12,
+      "inventorySHA256": "97857a3b1cc52672d20fedcf34604f6356ffcef1410b5b64bddd17596589cf4e"
+    },
+    "m1.2f0-shared-family-facial-animation-contract": {
+      "entries": 19,
+      "inventorySHA256": "828283b4af5789076b9001e30e49051b56b99b3ad9b2e251f08b78f259e65eb8"
+    },
+    "m1.2f1-girl-facial-registration": {
+      "entries": 18,
+      "inventorySHA256": "ee0422dab311c143c6738b2c0b06236b7acb9520de4b29cc642fbf636b309177"
+    },
+    "m1.2f2-girl-closed-eye-artwork": {
+      "entries": 12,
+      "inventorySHA256": "8088daf8872d86ccacab216825660527547798d42db5b40acbb4dbb6d3039d33"
+    },
+    "m1.2f3-girl-blink-animation": {
+      "entries": 18,
+      "inventorySHA256": "27afdf5bc2e140af219d8dc2b1922e86a080ef6d0565fcc68b581e74757a099f"
+    }
+  },
+  "room": {
+    "path": "projects/momee/review/m1.0h/bedroom-composition-study-v2.room-only.@1x.png",
+    "sha256": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e"
+  },
+  "canvas": [
+    1055,
+    1491
+  ],
+  "standing": [
+    136,
+    111,
+    873,
+    1400
+  ],
+  "sole": [
+    504.5,
+    1400
+  ],
+  "stats": {
+    "mouthChangesOpen": 1168,
+    "mouthChangesClosed": 1168,
+    "eyeChangesOriginal": 13560,
+    "eyeChangesRest": 13560,
+    "outsideMouth": 0,
+    "alphaChanges": 0,
+    "maskOverlap": 0,
+    "compositionMismatch": 0,
+    "changedMaskRim": 0
+  },
+  "changedBounds": [
+    550,
+    551,
+    623,
+    581
+  ],
+  "pigment": [
+    {
+      "bounds": [
+        552,
+        554,
+        620,
+        579
+      ],
+      "area": 716,
+      "centralColumn": [
+        566,
+        567,
+        568,
+        569,
+        570,
+        571,
+        572,
+        573,
+        574,
+        575,
+        576,
+        577,
+        578
+      ]
+    },
+    {
+      "bounds": [
+        561,
+        559,
+        611,
+        571
+      ],
+      "area": 183,
+      "centralColumn": [
+        566,
+        567,
+        568,
+        569,
+        570
+      ]
+    }
+  ],
+  "swatches": {
+    "original corner": {
+      "x": 555,
+      "y": 564,
+      "rgb": [
+        167,
+        73,
+        49
+      ]
+    },
+    "original interior": {
+      "x": 585,
+      "y": 572,
+      "rgb": [
+        242,
+        133,
+        98
+      ]
+    },
+    "resting stroke": {
+      "x": 585,
+      "y": 568,
+      "rgb": [
+        193,
+        94,
+        65
+      ]
+    },
+    "former interior on resting": {
+      "x": 585,
+      "y": 575,
+      "rgb": [
+        253,
+        203,
+        158
+      ]
+    }
+  },
+  "display": {
+    "132": {
+      "width": 75,
+      "grounds": {
+        "cream": {
+          "changed": 56,
+          "strong": 7,
+          "maxChange": 72,
+          "changeBox": [
+            75,
+            51,
+            87,
+            59
+          ]
+        },
+        "charcoal": {
+          "changed": 56,
+          "strong": 7,
+          "maxChange": 72,
+          "changeBox": [
+            75,
+            51,
+            87,
+            59
+          ]
+        },
+        "bedroom": {
+          "changed": 56,
+          "strong": 7,
+          "maxChange": 72,
+          "changeBox": [
+            75,
+            51,
+            87,
+            59
+          ]
+        }
+      }
+    },
+    "176": {
+      "width": 101,
+      "grounds": {
+        "cream": {
+          "changed": 77,
+          "strong": 11,
+          "maxChange": 106,
+          "changeBox": [
+            76,
+            67,
+            91,
+            75
+          ]
+        },
+        "charcoal": {
+          "changed": 77,
+          "strong": 11,
+          "maxChange": 106,
+          "changeBox": [
+            76,
+            67,
+            91,
+            75
+          ]
+        },
+        "bedroom": {
+          "changed": 77,
+          "strong": 11,
+          "maxChange": 106,
+          "changeBox": [
+            76,
+            67,
+            91,
+            75
+          ]
+        }
+      }
+    },
+    "206": {
+      "width": 118,
+      "grounds": {
+        "cream": {
+          "changed": 89,
+          "strong": 15,
+          "maxChange": 106,
+          "changeBox": [
+            78,
+            77,
+            94,
+            86
+          ]
+        },
+        "charcoal": {
+          "changed": 89,
+          "strong": 15,
+          "maxChange": 106,
+          "changeBox": [
+            78,
+            77,
+            94,
+            86
+          ]
+        },
+        "bedroom": {
+          "changed": 89,
+          "strong": 15,
+          "maxChange": 106,
+          "changeBox": [
+            78,
+            77,
+            94,
+            86
+          ]
+        }
+      }
+    }
+  },
+  "threshold": "Pigment counts use R−G > 65 and G < 160 within F1 mouth support. Display strong counts use maximum absolute RGB difference ≥ 40."
+}

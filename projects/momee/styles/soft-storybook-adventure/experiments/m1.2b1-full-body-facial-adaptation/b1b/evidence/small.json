@@ -1,0 +1,95 @@
+{
+  "sources": {
+    "../../m1.1i-b-facial-animation/b1/candidates/mouth-small.png": "6fbbe5096813edaab76cac9abb6971e7be56c8129f110d1048a5541fab46ef4b",
+    "../../m1.1i-b-facial-animation/b0/masks/mouth-small.png": "b2cd490d490ab7381d4c1073abfc595828ff038d4e09fcb7af944bae227598f1",
+    "../../m1.2a-full-body-mom/selected/B.png": "003dd4820d9842cf751013626133706cd1916123d9af999e4c9d0e1b82af45d0",
+    "../../m1.2b0-full-body-layer-preparation/composite.png": "efc169afe117107a5953392aeb84f6d1565d7dbdab0591d75782d81ecafee2c5",
+    "../b1a/blink.png": "441082d406d614b7e37c4bc3d522e0df4a0bb92f37580c7823a6b6f4ab1459ae"
+  },
+  "outputSHA256": "a44ba802bc078eac55cbf19135a2a8cb70340da58ecccb6262fe34c5af86fd05",
+  "roi": {
+    "left": 479,
+    "top": 378,
+    "width": 83,
+    "height": 57
+  },
+  "map": {
+    "size": [
+      684,
+      855
+    ],
+    "offset": [
+      170,
+      55
+    ]
+  },
+  "skinSampleOffset": [
+    0,
+    27
+  ],
+  "stats": {
+    "changed": 893,
+    "outside": 0,
+    "alpha": 0,
+    "transparentEdges": 0,
+    "blinkOverlap": 0,
+    "patchMismatch": 0,
+    "uncoveredSmileDark": 0,
+    "formerSmileTested": 163
+  },
+  "adapted": {
+    "box": [
+      499,
+      398,
+      538,
+      413
+    ],
+    "boxCentre": [
+      518.5,
+      405.5
+    ],
+    "area": 407
+  },
+  "donor": {
+    "box": [
+      499,
+      398,
+      538,
+      413
+    ],
+    "boxCentre": [
+      518.5,
+      405.5
+    ],
+    "area": 407
+  },
+  "seamP95": [
+    4,
+    4
+  ],
+  "seamMax": [
+    6,
+    6
+  ],
+  "skinFineRMS_adapted_sample_nearby": [
+    1.6143715409910473,
+    1.5936894061788918,
+    1.3918427545740242
+  ],
+  "repairWitnessSamples": 199,
+  "meanSkinAdjustment": [
+    0,
+    -0.020100502512562814,
+    -0.05527638190954774
+  ],
+  "medianDarkPigment": [
+    183,
+    77,
+    56
+  ],
+  "medianLighterPigment": [
+    219,
+    131,
+    97
+  ]
+}

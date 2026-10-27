@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-05",
+  "tool": "Codex built-in image_gen.imagegen",
+  "seed": null,
+  "modelVersion": null,
+  "transparent_background": true,
+  "calls": [
+    {
+      "call": 1,
+      "prompt": {
+        "file": "evidence/prompt.txt",
+        "sha256": "efc7af858fc148cdb263905359c7ba141e2ccaa2bedfcce987684f62321cc04f"
+      },
+      "references": [
+        {
+          "file": "evidence/release-guide.png",
+          "sha256": "af674b8dfff49d8559e2a941d7cc23df6e61c91cd0a7a42fcc7680110f335ea1"
+        },
+        {
+          "file": "evidence/intermediate-guide.png",
+          "sha256": "cd01ebb834ac4f899df5980c588ff1384b32d075b1cfa413894f1908b3587b5f"
+        }
+      ],
+      "original": {
+        "file": "originals/edit-01.png",
+        "sha256": "2d5066faa87b75c5d41a870bd6898b980f655320efaf0f6436f5066923e3ff9b"
+      },
+      "cacheBasename": "exec-6bb9a5fc-4094-49c1-91a0-456abc4604db.png"
+    },
+    {
+      "call": 2,
+      "prompt": {
+        "file": "evidence/prompt-02.txt",
+        "sha256": "81d2b5131de3ea0f8b169f9f1f117000c2231b8c28abb56fa042330893f3b583"
+      },
+      "references": [
+        {
+          "file": "originals/edit-01.png",
+          "sha256": "2d5066faa87b75c5d41a870bd6898b980f655320efaf0f6436f5066923e3ff9b"
+        }
+      ],
+      "original": {
+        "file": "originals/edit-02.png",
+        "sha256": "2a4ffe14508f4356eb1128e6a42f2ea6c814f06b048b00ef24eeed5d558861b5"
+      },
+      "cacheBasename": "exec-081a6078-1784-489b-9d5a-9c0d0a64ec79.png"
+    }
+  ],
+  "selection": "Edit 01 supplied the sleeve and open-palm study. Edit 02 refined that same pose to a narrower grouped hand and supplied the registered donor.",
+  "artwork": [
+    {
+      "file": "artwork/lower-transition-arm.png",
+      "sha256": "c7193fdbda4a06588c1d47ec9183dc1f0e854bfe6fcbcc8120196c8ac1cc282e"
+    },
+    {
+      "file": "artwork/lower-transition.png",
+      "sha256": "1d29a7d5878fa96d48f90d4fcdee371a903cc93bc74e5a0f6f70c54471aade6d"
+    }
+  ],
+  "registration": "checks/register.cjs",
+  "inputs": "review/source-verification.json"
+}

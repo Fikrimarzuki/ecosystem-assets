@@ -1,0 +1,232 @@
+{
+  "canvas": [
+    1024,
+    1576
+  ],
+  "coordinateSystem": "Top-left origin, integer native pixels; L/R are viewer-left/right.",
+  "sources": {
+    "../m1.2a-full-body-mom/selected/B.png": "003dd4820d9842cf751013626133706cd1916123d9af999e4c9d0e1b82af45d0",
+    "../m1.1h-b-distinct-painted-character-generation/originals/H2-02.png": "5d0fc4212b8ce3f6e5dee5c70e7f72b9ab990c1102ae1b48be3eb29ae55cb506",
+    "../m1.1i-b-facial-animation/b0/neutral/composite.png": "df34154d71d20c277ed0b101a163dd9a050978fabf23022bc5d72e8425f24346",
+    "../m1.1i-b-facial-animation/b1/candidates/blink.png": "4ac5f158210b747acbc7e5c6f5affc04de298b8f48a84d6d06eaeb36c70165a6",
+    "../m1.1i-b-facial-animation/b0/masks/blink.png": "5c569168100807291dd0effe8ed1c9140cb7b69482aaf854477089de53e2c371",
+    "../m1.1i-b-facial-animation/b1/candidates/mouth-small.png": "6fbbe5096813edaab76cac9abb6971e7be56c8129f110d1048a5541fab46ef4b",
+    "../m1.1i-b-facial-animation/b0/masks/mouth-small.png": "b2cd490d490ab7381d4c1073abfc595828ff038d4e09fcb7af944bae227598f1",
+    "../m1.1i-b-facial-animation/b1/candidates/mouth-wide.png": "96f01d5ec6ff8e16dcb776775cc49062a7b56786cc4123ccfead46f00e37b6df",
+    "../m1.1i-b-facial-animation/b0/masks/mouth-wide.png": "a18ed7e0734f9905ec51a8d1e951b37ff432ff5777382ddc0b7673ecf44de7af"
+  },
+  "bgStats": {
+    "opts": {
+      "background": [
+        166,
+        207,
+        228
+      ],
+      "tolerance": 24,
+      "band": 3,
+      "maxResidual": 48,
+      "minSpeck": 0
+    },
+    "pocketChanges": 391,
+    "keyStats": {
+      "tolerance": 24,
+      "band": 3,
+      "maxResidual": 48,
+      "specksRemoved": 0,
+      "speckPixels": 0,
+      "unmixedEdgePixels": 20879,
+      "opaqueFallbackPixels": 0,
+      "unexplainedOpaquePixels": 11,
+      "clearedEdgePixels": 5
+    },
+    "bluePixelsOver22": 9,
+    "opaqueChanged": 0,
+    "partial": 14698,
+    "opaque": 609832,
+    "clear": 989294
+  },
+  "parts": [
+    {
+      "name": "hair",
+      "file": "layers/hair.png",
+      "xy": [
+        192,
+        64
+      ],
+      "size": [
+        635,
+        702
+      ],
+      "pixels": 184706,
+      "sha256": "cbd5d9ea0bd2e11f2b38e4aca68a619c862e5d1a77b75722dcefdfb6aeeac667"
+    },
+    {
+      "name": "head-neck",
+      "file": "layers/head-neck.png",
+      "xy": [
+        354,
+        180
+      ],
+      "size": [
+        315,
+        390
+      ],
+      "pixels": 58466,
+      "sha256": "13027f430d48c399ddb3bd3c38b2e8e8df1d7d757b50424ebcea67b39278bcba"
+    },
+    {
+      "name": "blouse",
+      "file": "layers/blouse.png",
+      "xy": [
+        350,
+        479
+      ],
+      "size": [
+        319,
+        341
+      ],
+      "pixels": 78627,
+      "sha256": "c41afee03821c00154c0a750bc61965fbe849fd8efa1fea2fe1a50225cf464ed"
+    },
+    {
+      "name": "sleeve-L",
+      "file": "layers/sleeve-L.png",
+      "xy": [
+        240,
+        545
+      ],
+      "size": [
+        168,
+        433
+      ],
+      "pixels": 38795,
+      "sha256": "63fac043e7f3fee2491908dafecc7ea2ffe4049234886dd0185b54264b273114"
+    },
+    {
+      "name": "sleeve-R",
+      "file": "layers/sleeve-R.png",
+      "xy": [
+        621,
+        546
+      ],
+      "size": [
+        148,
+        431
+      ],
+      "pixels": 33834,
+      "sha256": "1991e0b58171264baee3522e544e32cc3a1d47e8457a633248dd134453a6c95f"
+    },
+    {
+      "name": "hand-L",
+      "file": "layers/hand-L.png",
+      "xy": [
+        244,
+        965
+      ],
+      "size": [
+        69,
+        138
+      ],
+      "pixels": 7233,
+      "sha256": "b924bbe505be52760005154580af28c0c520f2724d072d267fa35db16e235ae5"
+    },
+    {
+      "name": "hand-R",
+      "file": "layers/hand-R.png",
+      "xy": [
+        697,
+        965
+      ],
+      "size": [
+        69,
+        138
+      ],
+      "pixels": 7251,
+      "sha256": "17ab2c0cd1fc73be0cd8f8b7a0af24bf0902bf12ec0beb02b544ac444806cbe0"
+    },
+    {
+      "name": "waistband",
+      "file": "layers/waistband.png",
+      "xy": [
+        402,
+        810
+      ],
+      "size": [
+        228,
+        54
+      ],
+      "pixels": 8419,
+      "sha256": "e63cb551a7380d5dbbb07e4f463e869bb0df8ef8fccc143b4ca397f798c9f1e9"
+    },
+    {
+      "name": "leg-L",
+      "file": "layers/leg-L.png",
+      "xy": [
+        291,
+        838
+      ],
+      "size": [
+        229,
+        598
+      ],
+      "pixels": 94328,
+      "sha256": "d37a0315450389c8acee1cc4a0dd62f22a5373374600e16000b620dae52715a0"
+    },
+    {
+      "name": "leg-R",
+      "file": "layers/leg-R.png",
+      "xy": [
+        500,
+        843
+      ],
+      "size": [
+        189,
+        592
+      ],
+      "pixels": 90279,
+      "sha256": "42c343a7abcddae15e1ac5679ff8448ba8ff095600c71ca389f548b2d8afe559"
+    },
+    {
+      "name": "shoe-L",
+      "file": "layers/shoe-L.png",
+      "xy": [
+        258,
+        1416
+      ],
+      "size": [
+        164,
+        94
+      ],
+      "pixels": 11230,
+      "sha256": "6661f77c06c1c0b78b846ce541114435b8fc68422093719302c2ed2fd82f2994"
+    },
+    {
+      "name": "shoe-R",
+      "file": "layers/shoe-R.png",
+      "xy": [
+        555,
+        1416
+      ],
+      "size": [
+        168,
+        94
+      ],
+      "pixels": 11362,
+      "sha256": "e275dfa5bdc2dc7fdf8133ed7ea55969422f21893384a6a79760017e2a7379e5"
+    }
+  ],
+  "counts": {
+    "different": 0,
+    "channels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "max": 0,
+    "missing": 0,
+    "duplicate": 0,
+    "extra": 0
+  },
+  "rgbaSHA256": "8835d2a2c8b998ce4a59747247f267404b2fa6c4776e6bdd7db0fa82420f3b7e"
+}

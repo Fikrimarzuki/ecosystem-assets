@@ -1,0 +1,21 @@
+{
+  "canvas": [
+    1024,
+    1576
+  ],
+  "visiblePixels": 624530,
+  "duplicatedOriginalPixels": 0,
+  "missingOriginalPixels": 0,
+  "differingOriginalSamples": 0,
+  "hiddenSamples": 25428,
+  "uniqueHiddenPixels": 17768,
+  "visibleHiddenPixels": 0,
+  "differingReassembledPixels": 0,
+  "differingSavedPixels": 0,
+  "sources": {
+    "../m1.2a-full-body-mom/selected/B.png": "003dd4820d9842cf751013626133706cd1916123d9af999e4c9d0e1b82af45d0",
+    "../m1.2b0-full-body-layer-preparation/composite.png": "efc169afe117107a5953392aeb84f6d1565d7dbdab0591d75782d81ecafee2c5"
+  },
+  "savedNeutralSha256": "ecd8dcd226a692622edc1c7bbfa5b95aab89fef48b64365cdfb7be42930ee59e",
+  "roomSha256": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e"
+}

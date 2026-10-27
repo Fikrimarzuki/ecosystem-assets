@@ -1,0 +1,63 @@
+{
+  "milestone": "M1.2D0",
+  "tool": "Codex built-in image generation",
+  "generationCalls": 2,
+  "transparentBackground": false,
+  "referencePreparation": [
+    "Crop master at x=312, y=145, w=138, h=259 then resize proportionally to 518 px tall",
+    "Proportionally downsample selected B to 750 px tall",
+    "Proportionally downsample original H2-02 to 490 px tall"
+  ],
+  "orderedReferencePaths": [
+    "evidence/boy-master.png",
+    "evidence/mom-style.png",
+    "evidence/h2-style.png"
+  ],
+  "sourceSHA256": {
+    "../../references/momee-soft-storybook-master-reference-v1.png": "907a9bd82ed5aec0fe7f50c0494bcdda1d74fddf59a1d51c2b07cd34fb77dd36",
+    "../m1.2a-full-body-mom/selected/B.png": "003dd4820d9842cf751013626133706cd1916123d9af999e4c9d0e1b82af45d0",
+    "../m1.1h-b-distinct-painted-character-generation/originals/H2-02.png": "5d0fc4212b8ce3f6e5dee5c70e7f72b9ab990c1102ae1b48be3eb29ae55cb506",
+    "../m1.2b0-full-body-layer-preparation/transparent.png": "efc169afe117107a5953392aeb84f6d1565d7dbdab0591d75782d81ecafee2c5",
+    "../../../../review/m1.0h/bedroom-composition-study-v2.room-only.@1x.png": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e",
+    "../m1.1h-a-identity-and-art-direction/h2-shape-first-gouache.md": "9b13b391919566cbdfc15d4706b18186f7a42fe31385cf9d7eddc3bb039d07c8",
+    "../m1.1i-a-character-preparation/evidence/measurements.json": "9ec4a1e71fca95ac8d1e0a4051e9f4e7e75576d14c05654523e9fc08330ed5ba",
+    "../m1.2a-full-body-mom/evidence/measurements.json": "847944ebe888c8508a60bdc9d451543550a2df2a77730bae2aeb8618cf224cac",
+    "../../../../../../../app-momee/scripts/assets/height-lineup.mjs": "17186efc98b44aa3d8000c951b2d6d429c494a121b63c3edf7a741d8ec5634c7",
+    "../../../../../../../app-momee/docs/architecture.md": "57834e4ce8fc95c846929ad311a066c62bb671cc4ea2fe9c38022b6c3726ca66",
+    "evidence/boy-master.png": "503eb36125af8d7ca57f5b40dc50bdfe41b891b539ddb832e5c584ffc57c93cb",
+    "evidence/mom-style.png": "60da43c2bac7839620b93dc64fc437c997b7a91cf6582f8eab1b7cc36032a653",
+    "evidence/h2-style.png": "9ae9423200b8011250a37afb95512d526ce61dd98c060f734faea0adf7883447"
+  },
+  "outputs": [
+    {
+      "candidate": "A",
+      "call": 1,
+      "path": "originals/A.png",
+      "cacheOriginal": "/Users/mfm/.codex/generated_images/01a22d2a-77b7-7133-a47b-0d4c75636e98/exec-7fac64db-7503-4706-a608-6d7bb7cbc86a.png",
+      "sha256": "0e5f93dd3ca1469f562892dd5be29e8d68fed61b95761a60f5be93f6e28a66bf",
+      "matchedCacheBytes": true,
+      "dimensions": [
+        1010,
+        1557
+      ],
+      "prompt": "prompts/A.txt",
+      "promptFileSHA256": "87c691e231d19b112636dad31b95694855f4c455b3a9154775036d284f79051c",
+      "submittedPromptSHA256": "4412e0a34c0d1803fd881f948c9af9e263f3b2caa3c55fabccc6b54da002b3b4"
+    },
+    {
+      "candidate": "B",
+      "call": 2,
+      "path": "originals/B.png",
+      "cacheOriginal": "/Users/mfm/.codex/generated_images/01a22d2a-77b7-7133-a47b-0d4c75636e98/exec-18f32380-1e4c-475c-9472-efd11a5a6e71.png",
+      "sha256": "d3f26d290ff9f66efbc316344b8f5f10b90428cd1eeaf5bf779899c36ac2a580",
+      "matchedCacheBytes": true,
+      "dimensions": [
+        1010,
+        1557
+      ],
+      "prompt": "prompts/B.txt",
+      "promptFileSHA256": "1276a799796c694d7ea59e963cf3fbb3b524ecc3958c5c1ed9fadfadd3ddd0ea",
+      "submittedPromptSHA256": "f96706f99c1cdf7358ed02450442edff2d0f4252488defdbcd5e22f07474e148"
+    }
+  ]
+}

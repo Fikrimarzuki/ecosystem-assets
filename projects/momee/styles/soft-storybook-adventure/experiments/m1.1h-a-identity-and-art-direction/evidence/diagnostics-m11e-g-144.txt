@@ -1,0 +1,54 @@
+figure height 144 px; 8 image(s); composited over cream [247,240,230]
+
+WHOLE FIGURE
+label             meanL    sdL chroma  dark%   (meanL = lightness 0-100; dark% = share of figure with L<35)
+original-B         65.0   22.9   31.7    9.1
+M1.1e              56.7   20.7   37.8   16.4
+M1.1f-A            58.6   19.8   37.8   14.6
+M1.1f-B            55.4   20.2   42.5   21.1
+M1.1f-C            56.7   18.0   44.8   14.4
+M1.1g-A            61.7   17.3   43.6    7.0
+M1.1g-B            51.2   20.3   45.8   27.2
+M1.1g-C            54.8   17.5   48.9   14.4
+
+HAIR (top 60% of the figure; pixels with L<70, chroma>18, a*>8)
+label              L p05    p50    p95   lift  area>  chroma   hue   (lift = p95-p50; area> = share of hair lighter than p50+12)
+original-B           29     48     63     15      8%     42     52
+M1.1e                24     43     65     22     15%     41     48
+M1.1f-A              25     43     64     21     14%     40     47
+M1.1f-B              21     39     64     25     18%     43     47
+M1.1f-C              23     43     65     22     17%     45     48
+M1.1g-A              30     50     66     17     13%     50     50
+M1.1g-B              14     36     66     29     23%     44     47
+M1.1g-C              24     43     65     22     15%     50     46
+
+PAIRWISE DISTANCE (mean CIELAB dE76 over the union of both figures; second number = after 4x box averaging,
+ i.e. only large-scale colour and value. Sensitive to misalignment: compare like with like.)
+original-B vs M1.1e                  17.8  /  15.8
+original-B vs M1.1f-A                21.6  /  19.8
+original-B vs M1.1f-B                23.7  /  21.7
+original-B vs M1.1f-C                23.7  /  21.7
+original-B vs M1.1g-A                20.6  /  18.7
+original-B vs M1.1g-B                26.0  /  24.1
+original-B vs M1.1g-C                24.1  /  22.3
+M1.1e vs M1.1f-A                     16.2  /  13.3
+M1.1e vs M1.1f-B                     18.3  /  15.0
+M1.1e vs M1.1f-C                     21.1  /  18.1
+M1.1e vs M1.1g-A                     15.3  /  12.9
+M1.1e vs M1.1g-B                     23.0  /  20.1
+M1.1e vs M1.1g-C                     21.0  /  18.3
+M1.1f-A vs M1.1f-B                   14.5  /  11.5
+M1.1f-A vs M1.1f-C                   16.1  /  12.9
+M1.1f-A vs M1.1g-A                   17.0  /  14.2
+M1.1f-A vs M1.1g-B                   19.3  /  16.7
+M1.1f-A vs M1.1g-C                   20.3  /  17.6
+M1.1f-B vs M1.1f-C                   14.9  /  11.5
+M1.1f-B vs M1.1g-A                   18.4  /  15.8
+M1.1f-B vs M1.1g-B                   16.6  /  13.6
+M1.1f-B vs M1.1g-C                   18.2  /  15.5
+M1.1f-C vs M1.1g-A                   19.0  /  15.9
+M1.1f-C vs M1.1g-B                   15.4  /  12.5
+M1.1f-C vs M1.1g-C                   16.8  /  14.0
+M1.1g-A vs M1.1g-B                   22.8  /  19.9
+M1.1g-A vs M1.1g-C                   16.9  /  14.5
+M1.1g-B vs M1.1g-C                   16.7  /  14.1

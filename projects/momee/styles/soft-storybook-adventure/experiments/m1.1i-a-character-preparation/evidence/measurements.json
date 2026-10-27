@@ -1,0 +1,152 @@
+{
+  "background": {
+    "residueCount": 445,
+    "residueClusters": 245,
+    "largestResidueClusters": [
+      {
+        "pixels": 20,
+        "x": [
+          924,
+          930
+        ],
+        "y": [
+          361,
+          373
+        ]
+      },
+      {
+        "pixels": 13,
+        "x": [
+          85,
+          88
+        ],
+        "y": [
+          659,
+          665
+        ]
+      },
+      {
+        "pixels": 10,
+        "x": [
+          63,
+          67
+        ],
+        "y": [
+          786,
+          791
+        ]
+      },
+      {
+        "pixels": 9,
+        "x": [
+          95,
+          98
+        ],
+        "y": [
+          965,
+          969
+        ]
+      },
+      {
+        "pixels": 7,
+        "x": [
+          558,
+          559
+        ],
+        "y": [
+          15,
+          18
+        ]
+      }
+    ],
+    "figurePixels": 1088983
+  },
+  "componentAreasPx": {
+    "hair-back": 294819,
+    "outfit-bottom": 64921,
+    "outfit-top": 227588,
+    "sleeve-left": 58842,
+    "sleeve-right": 76356,
+    "neck": 18387,
+    "head-skin": 116928,
+    "eye-left": 8508,
+    "eye-right": 8043,
+    "brow": 1563,
+    "nose": 449,
+    "mouth": 1235,
+    "hair-front": 209258
+  },
+  "proportions": {
+    "labels": {
+      "Measured": "printed from the component map",
+      "Estimate": "landmark rows read by eye from gridded enlargements, ±4 px on H2-02 and ±3 px on the master"
+    },
+    "h2_02": {
+      "landmarksEstimate": {
+        "hairTop": 15,
+        "chin": 663,
+        "waistband": 1247,
+        "eyeLine": 455
+      },
+      "headHeightPx": 648,
+      "crownToWaistbandPx": 1232,
+      "crownToWaistbandInHeads": 1.9,
+      "faceWidthAtEyeLinePx": 405,
+      "faceWidestPx": 429,
+      "faceWidthOverHeadHeight": 0.63,
+      "shoulderWidthPx": 620,
+      "shoulderOverFaceWidth": 1.53,
+      "neckWidthPx": 124,
+      "neckOverFaceWidth": 0.31,
+      "widestSilhouettePx": 1026,
+      "widestOverFaceWidth": 2.53,
+      "eye": {
+        "widthPx": 113,
+        "visibleOpeningHeightPx": 63,
+        "irisWidthPxEstimate": 75,
+        "gapBetweenEyesPx": 140,
+        "widthOverFaceWidth": 0.28,
+        "openingOverWidth": 0.56,
+        "irisOverWidthEstimate": 0.66,
+        "gapOverWidth": 1.24,
+        "eyeLineShareOfCrownToChin": 0.68
+      },
+      "sourcePxPerWorldUnitIfMasterShare": 8.83
+    },
+    "masterFamilyEstimate": {
+      "boy": {
+        "heightPx": 249,
+        "headPx": 116,
+        "headsTall": 2.15
+      },
+      "girl": {
+        "heightPx": 235,
+        "headPx": 107,
+        "headsTall": 2.2
+      },
+      "mom": {
+        "heightPx": 368,
+        "headPx": 107,
+        "headsTall": 3.44
+      },
+      "dad": {
+        "heightPx": 388,
+        "headPx": 113,
+        "headsTall": 3.43
+      },
+      "momCrownToWaistbandShare": 0.48,
+      "momCrownToWaistbandInHeads": 1.65,
+      "momOverBoy": 1.48,
+      "momOverGirl": 1.57,
+      "dadOverMom": 1.05
+    },
+    "impliedFullBody": {
+      "ifLegsFollowMasterShare": {
+        "headsTall": 3.95
+      },
+      "ifHeightHeldAt3_5Heads": {
+        "crownToWaistbandShare": 0.54
+      }
+    }
+  }
+}

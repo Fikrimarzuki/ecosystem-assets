@@ -1,0 +1,594 @@
+{
+  "generated_by": "sample-palette.mjs",
+  "method": "per-channel sRGB median of pixels inside a CIELAB-L percentile band of a hand-placed rectangle; crop coordinates are relative to the crop origin",
+  "sources": {
+    "exploration": {
+      "file": "projects/momee/styles/soft-storybook-adventure/references/mom-art-direction-exploration-v1.png",
+      "sha256": "118eca2c37ebc4db123e512c369998875cd87beffefb0861a206f21825989481",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "master": {
+      "file": "projects/momee/styles/soft-storybook-adventure/references/momee-soft-storybook-master-reference-v1.png",
+      "sha256": "907a9bd82ed5aec0fe7f50c0494bcdda1d74fddf59a1d51c2b07cd34fb77dd36",
+      "size": [
+        1536,
+        1024
+      ]
+    }
+  },
+  "crops": {
+    "candidate-b-portrait": {
+      "sheet": "exploration",
+      "xywh": [
+        541,
+        191,
+        294,
+        351
+      ]
+    },
+    "master-mom-figure": {
+      "sheet": "master",
+      "xywh": [
+        600,
+        27,
+        181,
+        376
+      ]
+    }
+  },
+  "samples": [
+    {
+      "reference": "candidate-b-portrait",
+      "name": "skin",
+      "hex": "#fdddbb",
+      "lab": {
+        "L": 89.9,
+        "chroma": 21.6,
+        "hue_deg": 74
+      },
+      "rect_crop_px": [
+        143,
+        100,
+        187,
+        123
+      ],
+      "L_band_percentiles": [
+        0.25,
+        0.75
+      ],
+      "pixels_in_band": 506,
+      "note": "forehead"
+    },
+    {
+      "reference": "candidate-b-portrait",
+      "name": "skin-shadow",
+      "hex": "#f59e72",
+      "lab": {
+        "L": 72.9,
+        "chroma": 45.8,
+        "hue_deg": 52
+      },
+      "rect_crop_px": [
+        150,
+        256,
+        178,
+        266
+      ],
+      "L_band_percentiles": [
+        0.25,
+        0.75
+      ],
+      "pixels_in_band": 140,
+      "note": "neck under chin"
+    },
+    {
+      "reference": "candidate-b-portrait",
+      "name": "blush",
+      "hex": "#febd98",
+      "lab": {
+        "L": 81.7,
+        "chroma": 33.6,
+        "hue_deg": 56
+      },
+      "rect_crop_px": [
+        84,
+        198,
+        112,
+        214
+      ],
+      "L_band_percentiles": [
+        0.25,
+        0.75
+      ],
+      "pixels_in_band": 224,
+      "note": "viewer-left cheek"
+    },
+    {
+      "reference": "candidate-b-portrait",
+      "name": "hair-mid",
+      "hex": "#b1643c",
+      "lab": {
+        "L": 50.4,
+        "chroma": 45.1,
+        "hue_deg": 52
+      },
+      "rect_crop_px": [
+        233,
+        95,
+        262,
+        165
+      ],
+      "L_band_percentiles": [
+        0.4,
+        0.6
+      ],
+      "pixels_in_band": 406,
+      "note": "viewer-right side mass"
+    },
+    {
+      "reference": "candidate-b-portrait",
+      "name": "hair-shadow",
+      "hex": "#5c2a17",
+      "lab": {
+        "L": 23.6,
+        "chroma": 31.1,
+        "hue_deg": 47
+      },
+      "rect_crop_px": [
+        100,
+        236,
+        124,
+        262
+      ],
+      "L_band_percentiles": [
+        0.25,
+        0.75
+      ],
+      "pixels_in_band": 312,
+      "note": "under the jaw, viewer-left"
+    },
+    {
+      "reference": "candidate-b-portrait",
+      "name": "hair-light",
+      "hex": "#d98551",
+      "lab": {
+        "L": 63.4,
+        "chroma": 49.5,
+        "hue_deg": 56
+      },
+      "rect_crop_px": [
+        95,
+        45,
+        165,
+        90
+      ],
+      "L_band_percentiles": [
+        0.85,
+        0.97
+      ],
+      "pixels_in_band": 379,
+      "note": "crown and fringe, lightest band"
+    },
+    {
+      "reference": "candidate-b-portrait",
+      "name": "hair-mid-2",
+      "hex": "#b5683e",
+      "lab": {
+        "L": 51.9,
+        "chroma": 45.5,
+        "hue_deg": 53
+      },
+      "rect_crop_px": [
+        95,
+        45,
+        165,
+        90
+      ],
+      "L_band_percentiles": [
+        0.4,
+        0.6
+      ],
+      "pixels_in_band": 630,
+      "note": "crown and fringe, middle band"
+    },
+    {
+      "reference": "candidate-b-portrait",
+      "name": "line",
+      "hex": "#4e1f0c",
+      "lab": {
+        "L": 18.5,
+        "chroma": 30.6,
+        "hue_deg": 47
+      },
+      "rect_crop_px": [
+        0,
+        0,
+        294,
+        351
+      ],
+      "L_band_percentiles": [
+        0.004,
+        0.02
+      ],
+      "pixels_in_band": 1652,
+      "note": "darkest 0.4-2% of the whole crop = outline and lash colour"
+    },
+    {
+      "reference": "candidate-b-portrait",
+      "name": "brow",
+      "hex": "#844326",
+      "lab": {
+        "L": 36.1,
+        "chroma": 39.1,
+        "hue_deg": 49
+      },
+      "rect_crop_px": [
+        186,
+        132,
+        214,
+        140
+      ],
+      "L_band_percentiles": [
+        0.1,
+        0.5
+      ],
+      "pixels_in_band": 90,
+      "note": "viewer-right brow"
+    },
+    {
+      "reference": "candidate-b-portrait",
+      "name": "iris-light",
+      "hex": "#d97c44",
+      "lab": {
+        "L": 61.3,
+        "chroma": 55.2,
+        "hue_deg": 55
+      },
+      "rect_crop_px": [
+        107,
+        183,
+        120,
+        191
+      ],
+      "L_band_percentiles": [
+        0.4,
+        0.8
+      ],
+      "pixels_in_band": 43,
+      "note": "lower iris, viewer-left eye"
+    },
+    {
+      "reference": "candidate-b-portrait",
+      "name": "eye-white",
+      "hex": "#f8f3ec",
+      "lab": {
+        "L": 96,
+        "chroma": 4,
+        "hue_deg": 83
+      },
+      "rect_crop_px": [
+        94,
+        168,
+        99,
+        182
+      ],
+      "L_band_percentiles": [
+        0.5,
+        0.9
+      ],
+      "pixels_in_band": 28,
+      "note": "viewer-left eye, outer white"
+    },
+    {
+      "reference": "candidate-b-portrait",
+      "name": "iris-dark",
+      "hex": "#4d200b",
+      "lab": {
+        "L": 18.5,
+        "chroma": 30.2,
+        "hue_deg": 49
+      },
+      "rect_crop_px": [
+        105,
+        158,
+        122,
+        165
+      ],
+      "L_band_percentiles": [
+        0.1,
+        0.5
+      ],
+      "pixels_in_band": 49,
+      "note": "upper iris, viewer-left eye"
+    },
+    {
+      "reference": "candidate-b-portrait",
+      "name": "mouth",
+      "hex": "#d15b3e",
+      "lab": {
+        "L": 53.4,
+        "chroma": 59.6,
+        "hue_deg": 41
+      },
+      "rect_crop_px": [
+        133,
+        213,
+        171,
+        223
+      ],
+      "L_band_percentiles": [
+        0.02,
+        0.15
+      ],
+      "pixels_in_band": 50,
+      "note": "mouth line"
+    },
+    {
+      "reference": "candidate-b-portrait",
+      "name": "blouse",
+      "hex": "#feba9f",
+      "lab": {
+        "L": 81.1,
+        "chroma": 31.5,
+        "hue_deg": 48
+      },
+      "rect_crop_px": [
+        67,
+        318,
+        100,
+        347
+      ],
+      "L_band_percentiles": [
+        0.3,
+        0.7
+      ],
+      "pixels_in_band": 383,
+      "note": "viewer-left chest"
+    },
+    {
+      "reference": "candidate-b-portrait",
+      "name": "blouse-line",
+      "hex": "#88341c",
+      "lab": {
+        "L": 33.5,
+        "chroma": 47.6,
+        "hue_deg": 43
+      },
+      "rect_crop_px": [
+        100,
+        270,
+        200,
+        330
+      ],
+      "L_band_percentiles": [
+        0.02,
+        0.1
+      ],
+      "pixels_in_band": 480,
+      "note": "collar outline"
+    },
+    {
+      "reference": "candidate-b-portrait",
+      "name": "background",
+      "hex": "#f5e5d0",
+      "lab": {
+        "L": 91.7,
+        "chroma": 12.4,
+        "hue_deg": 80
+      },
+      "rect_crop_px": [
+        4,
+        4,
+        30,
+        30
+      ],
+      "L_band_percentiles": [
+        0.25,
+        0.75
+      ],
+      "pixels_in_band": 338,
+      "note": "sheet panel behind the portrait"
+    },
+    {
+      "reference": "master-mom-figure",
+      "name": "skin",
+      "hex": "#fee0c0",
+      "lab": {
+        "L": 90.9,
+        "chroma": 20.2,
+        "hue_deg": 74
+      },
+      "rect_crop_px": [
+        86,
+        84,
+        102,
+        98
+      ],
+      "L_band_percentiles": [
+        0.3,
+        0.8
+      ],
+      "pixels_in_band": 113,
+      "note": "cheek and nose area"
+    },
+    {
+      "reference": "master-mom-figure",
+      "name": "hair-mid",
+      "hex": "#753a25",
+      "lab": {
+        "L": 31.7,
+        "chroma": 34.3,
+        "hue_deg": 46
+      },
+      "rect_crop_px": [
+        16,
+        120,
+        44,
+        168
+      ],
+      "L_band_percentiles": [
+        0.4,
+        0.6
+      ],
+      "pixels_in_band": 270,
+      "note": "viewer-left waves"
+    },
+    {
+      "reference": "master-mom-figure",
+      "name": "hair-shadow",
+      "hex": "#582615",
+      "lab": {
+        "L": 22,
+        "chroma": 30.8,
+        "hue_deg": 45
+      },
+      "rect_crop_px": [
+        16,
+        120,
+        44,
+        168
+      ],
+      "L_band_percentiles": [
+        0.05,
+        0.2
+      ],
+      "pixels_in_band": 202,
+      "note": "viewer-left waves, darkest band"
+    },
+    {
+      "reference": "master-mom-figure",
+      "name": "hair-light",
+      "hex": "#c8714d",
+      "lab": {
+        "L": 56.7,
+        "chroma": 46.5,
+        "hue_deg": 48
+      },
+      "rect_crop_px": [
+        70,
+        12,
+        95,
+        30
+      ],
+      "L_band_percentiles": [
+        0.85,
+        0.97
+      ],
+      "pixels_in_band": 55,
+      "note": "crown, lightest band"
+    },
+    {
+      "reference": "master-mom-figure",
+      "name": "hair-mid-2",
+      "hex": "#ae5b3e",
+      "lab": {
+        "L": 48,
+        "chroma": 44.5,
+        "hue_deg": 45
+      },
+      "rect_crop_px": [
+        70,
+        12,
+        95,
+        30
+      ],
+      "L_band_percentiles": [
+        0.4,
+        0.6
+      ],
+      "pixels_in_band": 90,
+      "note": "crown, middle band"
+    },
+    {
+      "reference": "master-mom-figure",
+      "name": "blouse",
+      "hex": "#fec6b1",
+      "lab": {
+        "L": 84.3,
+        "chroma": 24.9,
+        "hue_deg": 47
+      },
+      "rect_crop_px": [
+        64,
+        128,
+        112,
+        168
+      ],
+      "L_band_percentiles": [
+        0.3,
+        0.7
+      ],
+      "pixels_in_band": 768,
+      "note": "torso"
+    },
+    {
+      "reference": "master-mom-figure",
+      "name": "blouse-shadow",
+      "hex": "#faac95",
+      "lab": {
+        "L": 77.3,
+        "chroma": 34.9,
+        "hue_deg": 42
+      },
+      "rect_crop_px": [
+        64,
+        128,
+        112,
+        168
+      ],
+      "L_band_percentiles": [
+        0.03,
+        0.15
+      ],
+      "pixels_in_band": 231,
+      "note": "torso folds"
+    },
+    {
+      "reference": "master-mom-figure",
+      "name": "trousers",
+      "hex": "#fdebd2",
+      "lab": {
+        "L": 93.9,
+        "chroma": 14.5,
+        "hue_deg": 81
+      },
+      "rect_crop_px": [
+        48,
+        240,
+        80,
+        320
+      ],
+      "L_band_percentiles": [
+        0.3,
+        0.7
+      ],
+      "pixels_in_band": 1024,
+      "note": "viewer-left leg"
+    },
+    {
+      "reference": "master-mom-figure",
+      "name": "line",
+      "hex": "#4b1c0e",
+      "lab": {
+        "L": 17.3,
+        "chroma": 29.1,
+        "hue_deg": 43
+      },
+      "rect_crop_px": [
+        0,
+        0,
+        181,
+        376
+      ],
+      "L_band_percentiles": [
+        0.004,
+        0.02
+      ],
+      "pixels_in_band": 1090,
+      "note": "darkest 0.4-2% of the crop"
+    }
+  ]
+}

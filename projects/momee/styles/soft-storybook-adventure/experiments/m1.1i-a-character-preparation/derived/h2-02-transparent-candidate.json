@@ -1,0 +1,216 @@
+{
+  "milestone": "M1.1i-A",
+  "status": "derived candidate for owner review; not accepted, not production-approved, rights unverified",
+  "source": {
+    "path": "../m1.1h-b-distinct-painted-character-generation/originals/H2-02.png",
+    "sha256": "5d0fc4212b8ce3f6e5dee5c70e7f72b9ab990c1102ae1b48be3eb29ae55cb506",
+    "size": [
+      1122,
+      1402
+    ],
+    "colourType": "RGB, opaque"
+  },
+  "tool": "app-momee/scripts/assets/key.mjs keyImage() (unchanged)",
+  "background": {
+    "colour": [
+      166,
+      202,
+      221
+    ],
+    "patches": {
+      "top-left": {
+        "mean": [
+          165.9,
+          201.7,
+          221.3
+        ],
+        "sd": [
+          0.7,
+          0.67,
+          0.66
+        ],
+        "min": [
+          164,
+          200,
+          219
+        ],
+        "max": [
+          170,
+          204,
+          223
+        ]
+      },
+      "top-right": {
+        "mean": [
+          166.2,
+          201.8,
+          221.3
+        ],
+        "sd": [
+          0.7,
+          0.62,
+          0.61
+        ],
+        "min": [
+          164,
+          200,
+          217
+        ],
+        "max": [
+          168,
+          204,
+          223
+        ]
+      },
+      "left-middle": {
+        "mean": [
+          165.6,
+          201.2,
+          220.7
+        ],
+        "sd": [
+          0.63,
+          0.61,
+          0.61
+        ],
+        "min": [
+          164,
+          200,
+          219
+        ],
+        "max": [
+          168,
+          203,
+          222
+        ]
+      },
+      "right-middle": {
+        "mean": [
+          166.7,
+          202,
+          221.4
+        ],
+        "sd": [
+          0.63,
+          0.64,
+          0.67
+        ],
+        "min": [
+          165,
+          201,
+          220
+        ],
+        "max": [
+          168,
+          204,
+          223
+        ]
+      },
+      "bottom-left": {
+        "mean": [
+          167,
+          202.2,
+          221.6
+        ],
+        "sd": [
+          0.63,
+          0.59,
+          0.57
+        ],
+        "min": [
+          165,
+          201,
+          220
+        ],
+        "max": [
+          169,
+          204,
+          223
+        ]
+      },
+      "bottom-right": {
+        "mean": [
+          167.4,
+          202.5,
+          221.9
+        ],
+        "sd": [
+          0.7,
+          0.59,
+          0.6
+        ],
+        "min": [
+          165,
+          201,
+          220
+        ],
+        "max": [
+          169,
+          204,
+          224
+        ]
+      }
+    }
+  },
+  "settings": {
+    "tolerance": 24,
+    "band": 3,
+    "maxResidual": 48,
+    "minSpeck": 20
+  },
+  "keyStats": {
+    "tolerance": 24,
+    "band": 3,
+    "maxResidual": 48,
+    "specksRemoved": 0,
+    "speckPixels": 0,
+    "unmixedEdgePixels": 14477,
+    "opaqueFallbackPixels": 20,
+    "unexplainedOpaquePixels": 7,
+    "clearedEdgePixels": 139
+  },
+  "result": {
+    "size": [
+      1122,
+      1402
+    ],
+    "figureBoundingBox": {
+      "x0": 36,
+      "y0": 15,
+      "x1": 1079,
+      "y1": 1401
+    },
+    "pixels": {
+      "transparent": 484061,
+      "partial": 11590,
+      "opaque": 1077393
+    },
+    "partialAlphaHistogramBy32": [
+      96,
+      410,
+      685,
+      895,
+      1021,
+      1359,
+      1863,
+      5261
+    ]
+  },
+  "checks": {
+    "opaquePixelsWhoseColourChanged": 0,
+    "deepestNonOpaquePixelFromPureBackgroundPx": 8,
+    "nonOpaquePixelsDeeperThan6Px": 17,
+    "bluishPixelsStillVisible": {
+      "alphaAtLeast128": 445,
+      "fullyOpaque": 150,
+      "rule": "blue - red > -20, eye area excluded"
+    },
+    "backgroundColouredPocketsStillVisible": 1,
+    "alphaBelow64": {
+      "pixels": 506,
+      "withAChannelAt0Or255": 227
+    },
+    "alphaForcedTo255": false
+  },
+  "sha256": "044cf182052e1003b713c76a658c062f03468c2bb4ad6d000ca25595d4f4eb02"
+}

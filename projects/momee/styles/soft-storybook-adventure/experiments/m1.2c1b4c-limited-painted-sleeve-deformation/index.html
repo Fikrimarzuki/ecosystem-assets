@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Limited sleeve deformation · Momee</title><link rel="stylesheet" href="../m1.2c0-full-body-motion-prototype/src/preview.css">
+<style>
+main{max-width:880px;margin:24px auto}h1{font-size:clamp(36px,6vw,62px);margin:24px 0 16px}
+.controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0}label,select{font:14px system-ui}
+select{padding:5px;color:inherit;border:1px solid #cabda9;border-radius:6px;background:#fffaf1}#position{width:min(310px,70%);accent-color:#744e3e}
+.scroll{overflow:auto;width:fit-content;max-width:100%;margin:auto}#board{width:560px}.head{display:grid;grid-template-columns:repeat(2,1fr);text-align:center;font:600 15px system-ui;padding:9px;background:#eee5d4}
+#stage{width:560px;height:844px;border-radius:0;background:#f6ecdc}#stage[data-ground=charcoal]{background:#303238}
+#stage[data-ground=bedroom]{background:#edd9bc url('../../../../review/m1.0h/bedroom-composition-study-v2.room-only.@1x.png') center/cover}
+#stage span{position:absolute;left:8px;padding:2px 6px;z-index:1;font:13px system-ui;background:#faf6e9ed;border-radius:3px}
+#status{font-variant-numeric:tabular-nums;margin-left:4px}
+</style>
+<script defer src="../../../../../../../app-momee/apps/web/node_modules/phaser/dist/phaser.min.js"></script>
+<script defer src="../m1.2c0-full-body-motion-prototype/src/timeline.js"></script>
+<script defer src="../m1.2c1b3-complete-greeting-motion/src/motion.js"></script>
+<script defer src="src/preview.js"></script></head>
+<body><main><header><span class="brand">Momee</span><span class="series">Soft Storybook Adventure</span><span class="id">M1.2C1b4c</span></header>
+<h1>Limited sleeve deformation</h1><p class="intro">Follow the lower sleeve edge in both columns, especially as the arm returns to release.</p>
+<div class="controls"><label>Playback <select id="direction"><option value="round">Out and back</option><option value="forward">Forward</option><option value="reverse">Reverse</option></select></label>
+<label>Speed <select id="speed"><option value="1">1×</option><option value=".5">½×</option><option value=".25">¼×</option></select></label>
+<label>Background <select id="ground"><option value="cream">Cream</option><option value="charcoal">Charcoal</option><option value="bedroom">Bedroom</option></select></label>
+<button id="pause" disabled>Pause</button><button id="replay" disabled>Replay</button></div>
+<div class="controls"><button id="prev" aria-label="Previous pose frame">−1 frame</button><input id="position" type="range" min="0" max="48" value="0" step="1" aria-label="Pose frame"><button id="next" aria-label="Next pose frame">+1 frame</button><span id="status">Loading artwork…</span></div>
+<div class="scroll"><div id="board"><div class="head"><span>C1b4b · original playback</span><span>C1b4c · deformed sleeve</span></div>
+<div id="stage" data-ground="cream"><span style="top:9px">299 px</span><span style="top:333px">255 px</span><span style="top:628px">191 px</span></div></div></div>
+<footer>Candidate B · Small release ↔ intermediate <span>Owner motion review</span></footer></main></body></html>

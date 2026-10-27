@@ -1,0 +1,30 @@
+ecosystem-assets
+Before
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1h-a-identity-and-art-direction/
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1h-b-distinct-painted-character-generation/
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1i-a-character-preparation/
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1i-b-facial-animation/
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1i-c-first-animated-mom/
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.2a-full-body-mom/
+
+After
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1h-a-identity-and-art-direction/
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1h-b-distinct-painted-character-generation/
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1i-a-character-preparation/
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1i-b-facial-animation/
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.1i-c-first-animated-mom/
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.2a-full-body-mom/
+?? projects/momee/styles/soft-storybook-adventure/experiments/m1.2b0-full-body-layer-preparation/
+
+
+ecosystem-skills
+Before
+(clean)
+After
+(clean)
+
+app-momee
+Before
+(clean)
+After
+(clean)

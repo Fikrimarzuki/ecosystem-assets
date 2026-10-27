@@ -1,0 +1,691 @@
+{
+  "rows": [
+    {
+      "which": "Previous switch",
+      "step": 24,
+      "points": [
+        [
+          658,
+          563
+        ],
+        [
+          716.2589584018876,
+          744.0190425505757
+        ],
+        [
+          911.6801532913431,
+          847.800334641094
+        ]
+      ],
+      "forearmDegrees": 27.971192290848506,
+      "handPixels": 62,
+      "sleevePixels": 162,
+      "widthsBefore": [
+        88,
+        103,
+        118,
+        100,
+        64
+      ],
+      "widthsAfter": [
+        78,
+        67,
+        65,
+        57,
+        43
+      ],
+      "attached": [
+        {
+          "elbow": true,
+          "wrist": true,
+          "palm": true
+        },
+        {
+          "elbow": true,
+          "wrist": true,
+          "palm": true
+        }
+      ],
+      "wristRuns": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "which": "Release to new pose",
+      "step": 12,
+      "points": [
+        [
+          658,
+          563
+        ],
+        [
+          709.107268596888,
+          746.1667194022034
+        ],
+        [
+          872.9694242926911,
+          894.8583261953388
+        ]
+      ],
+      "forearmDegrees": 42.22119229084849,
+      "handPixels": 51,
+      "sleevePixels": 90,
+      "widthsBefore": [
+        90,
+        103,
+        118,
+        100,
+        63
+      ],
+      "widthsAfter": [
+        86,
+        86,
+        90,
+        79,
+        54
+      ],
+      "attached": [
+        {
+          "elbow": true,
+          "wrist": true,
+          "palm": true
+        },
+        {
+          "elbow": true,
+          "wrist": true,
+          "palm": true
+        }
+      ],
+      "wristRuns": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "which": "New pose to intermediate",
+      "step": 36,
+      "points": [
+        [
+          658,
+          563
+        ],
+        [
+          723.3208171157252,
+          741.5922474558568
+        ],
+        [
+          938.2751864172978,
+          794.0767129495921
+        ]
+      ],
+      "forearmDegrees": 13.721192290848514,
+      "handPixels": 32,
+      "sleevePixels": 76,
+      "widthsBefore": [
+        84,
+        86,
+        91,
+        77,
+        51
+      ],
+      "widthsAfter": [
+        79,
+        65,
+        64,
+        56,
+        44
+      ],
+      "attached": [
+        {
+          "elbow": true,
+          "wrist": true,
+          "palm": true
+        },
+        {
+          "elbow": true,
+          "wrist": true,
+          "palm": true
+        }
+      ],
+      "wristRuns": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "which": "Registered new pose",
+      "step": 24,
+      "points": [
+        [
+          658,
+          563
+        ],
+        [
+          716.2589584018876,
+          744.0190425505757
+        ],
+        [
+          911.6801532913431,
+          847.800334641094
+        ]
+      ],
+      "forearmDegrees": 27.971192290848506,
+      "handPixels": 0,
+      "sleevePixels": 0,
+      "widthsBefore": [
+        85,
+        86,
+        91,
+        77,
+        51
+      ],
+      "widthsAfter": [
+        85,
+        86,
+        91,
+        77,
+        51
+      ],
+      "attached": [
+        {
+          "elbow": true,
+          "wrist": true,
+          "palm": true
+        },
+        {
+          "elbow": true,
+          "wrist": true,
+          "palm": true
+        }
+      ],
+      "wristRuns": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "fractions": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "steps": 48,
+  "connectivity": [
+    {
+      "step": 0,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 1,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 2,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 3,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 4,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 5,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 6,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 7,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 8,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 9,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 10,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 11,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 12,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 13,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 14,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 15,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 16,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 17,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 18,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 19,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 20,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 21,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 22,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 23,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 24,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 25,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 26,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 27,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 28,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 29,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 30,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 31,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 32,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 33,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 34,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 35,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 36,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 37,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 38,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 39,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 40,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 41,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 42,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 43,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 44,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 45,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 46,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 47,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    },
+    {
+      "step": 48,
+      "attached": {
+        "elbow": true,
+        "wrist": true,
+        "palm": true
+      },
+      "wristCenterRuns": 1
+    }
+  ]
+}

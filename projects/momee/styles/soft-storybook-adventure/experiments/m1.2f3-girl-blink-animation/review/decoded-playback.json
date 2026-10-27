@@ -1,0 +1,64 @@
+{
+  "normal": {
+    "eyeRegions": 18,
+    "presentedFramesSampled": 406,
+    "framesWithCellDisagreement": 0,
+    "transitions": [
+      {
+        "state": "neutral",
+        "mediaMs": 31
+      },
+      {
+        "state": "closed",
+        "mediaMs": 1348
+      },
+      {
+        "state": "neutral",
+        "mediaMs": 1465
+      },
+      {
+        "state": "closed",
+        "mediaMs": 5265
+      },
+      {
+        "state": "neutral",
+        "mediaMs": 5365
+      }
+    ]
+  },
+  "slow": {
+    "eyeRegions": 18,
+    "presentedFramesSampled": 223,
+    "framesWithCellDisagreement": 0,
+    "transitions": [
+      {
+        "state": "neutral",
+        "mediaMs": 16
+      },
+      {
+        "state": "closed",
+        "mediaMs": 616
+      },
+      {
+        "state": "neutral",
+        "mediaMs": 1066
+      }
+    ]
+  },
+  "replay": {
+    "start": {
+      "mode": "manual",
+      "elapsed": 0,
+      "speed": 1,
+      "paused": false,
+      "frame": "neutral"
+    },
+    "end": {
+      "mode": "manual",
+      "elapsed": 950,
+      "speed": 1,
+      "paused": true,
+      "frame": "neutral"
+    }
+  }
+}

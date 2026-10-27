@@ -1,0 +1,508 @@
+{
+  "canonical": {
+    "path": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d0-first-child-shape-first-gouache/originals/B.png",
+    "sha256": "d3f26d290ff9f66efbc316344b8f5f10b90428cd1eeaf5bf779899c36ac2a580"
+  },
+  "canonicalProvenance": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d0-first-child-shape-first-gouache/provenance.json",
+  "registrySHA256": "7b7f89c3368321f820f32a421595c848a6a70658eb6568b6f2cdd69643df1bd2",
+  "registryVerified": {
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d2-dad-shape-first-gouache/originals/B.png": "7e3b67840702e6fad17e70a5d56c18da90105b284464d2d07066e19589d0b661",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d2-dad-shape-first-gouache/originals/A.png": "e9018698a2d609dc854918eabbc80e0e8c5ef7725edf8aca2a93704fedb3f425",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d0-first-child-shape-first-gouache/originals/B.png": "d3f26d290ff9f66efbc316344b8f5f10b90428cd1eeaf5bf779899c36ac2a580",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d0-first-child-shape-first-gouache/originals/A.png": "0e5f93dd3ca1469f562892dd5be29e8d68fed61b95761a60f5be93f6e28a66bf",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d1-girl-shape-first-gouache/originals/B.png": "3b62e4fd53aa34360abca199553c132a5b8b04e813167fdc3d42b6c5a4d0ad61",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d1-girl-shape-first-gouache/originals/A.png": "d00a86e0fa4440ab5b0b2ced675fa203799eb77e1c4dd082d8aeccc8864a74a2",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2a-full-body-mom/selected/B.png": "003dd4820d9842cf751013626133706cd1916123d9af999e4c9d0e1b82af45d0",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.1h-b-distinct-painted-character-generation/originals/H2-02.png": "5d0fc4212b8ce3f6e5dee5c70e7f72b9ab990c1102ae1b48be3eb29ae55cb506",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2a-full-body-mom/originals/B.png": "9480d90bdcb161e340f3cd8ad48668b2e00499398f749bf8641d33c4b886f298",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2b0-full-body-layer-preparation/transparent.png": "efc169afe117107a5953392aeb84f6d1565d7dbdab0591d75782d81ecafee2c5",
+    "projects/momee/styles/soft-storybook-adventure/references/momee-soft-storybook-master-reference-v1.png": "907a9bd82ed5aec0fe7f50c0494bcdda1d74fddf59a1d51c2b07cd34fb77dd36",
+    "projects/momee/review/m1.0h/bedroom-composition-study-v2.room-only.@1x.png": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e"
+  },
+  "coordinates": "Source pixel indices from top left, x right, y down. Rectangles [left,top,rightExclusive,bottomExclusive]. No rotation, translation or scale between source, neutral and masks.",
+  "canvas": [
+    1010,
+    1557
+  ],
+  "standingBoundsAtHalfAlpha": [
+    172,
+    31,
+    819,
+    1505
+  ],
+  "standingRasterHeight": 1474,
+  "standingSpan": 1473,
+  "soleRow": 1504,
+  "soleAnchorAtBottomEdge": [
+    495.5,
+    1505
+  ],
+  "headEnvelopeIncludingHairAndEars": [
+    172,
+    31,
+    819,
+    619
+  ],
+  "approxVisibleFaceEnvelopeIncludingEars": [
+    284,
+    250,
+    762,
+    619
+  ],
+  "chin": [
+    534,
+    618
+  ],
+  "nose": [
+    552,
+    482
+  ],
+  "mouthCentre": [
+    551,
+    548
+  ],
+  "browInnerEnd": [
+    596,
+    325
+  ],
+  "eyes": {
+    "left": {
+      "side": "viewer right",
+      "window": [
+        [
+          594,
+          404
+        ],
+        [
+          603,
+          389
+        ],
+        [
+          621,
+          376
+        ],
+        [
+          643,
+          374
+        ],
+        [
+          664,
+          379
+        ],
+        [
+          681,
+          394
+        ],
+        [
+          692,
+          416
+        ],
+        [
+          690,
+          434
+        ],
+        [
+          679,
+          449
+        ],
+        [
+          669,
+          463
+        ],
+        [
+          652,
+          472
+        ],
+        [
+          631,
+          477
+        ],
+        [
+          614,
+          475
+        ],
+        [
+          601,
+          463
+        ],
+        [
+          593,
+          447
+        ]
+      ],
+      "seed": [
+        628,
+        435
+      ],
+      "crease": [
+        [
+          598,
+          384
+        ],
+        [
+          599,
+          376
+        ],
+        [
+          603,
+          372
+        ],
+        [
+          611,
+          369
+        ],
+        [
+          622,
+          368
+        ],
+        [
+          624,
+          370
+        ],
+        [
+          615,
+          373
+        ],
+        [
+          607,
+          379
+        ]
+      ],
+      "highlightBox": [
+        606,
+        405,
+        625,
+        428
+      ],
+      "corners": {
+        "outerLidTip": [
+          681,
+          430
+        ],
+        "innerLidTip": [
+          598,
+          412
+        ]
+      },
+      "sample": [
+        626,
+        436
+      ],
+      "highlightCentre": [
+        615.1527777777778,
+        417.09027777777777
+      ],
+      "highlightPixelCount": 144,
+      "support": {
+        "rect": [
+          591,
+          364,
+          693,
+          479
+        ],
+        "count": 8886
+      },
+      "solid": {
+        "rect": [
+          594,
+          367,
+          690,
+          476
+        ],
+        "count": 7584
+      },
+      "featherPixels": 1302
+    },
+    "right": {
+      "side": "viewer left",
+      "window": [
+        [
+          378,
+          450
+        ],
+        [
+          384,
+          434
+        ],
+        [
+          397,
+          417
+        ],
+        [
+          417,
+          403
+        ],
+        [
+          436,
+          398
+        ],
+        [
+          454,
+          401
+        ],
+        [
+          470,
+          407
+        ],
+        [
+          481,
+          422
+        ],
+        [
+          487,
+          443
+        ],
+        [
+          488,
+          470
+        ],
+        [
+          482,
+          487
+        ],
+        [
+          471,
+          497
+        ],
+        [
+          454,
+          502
+        ],
+        [
+          432,
+          502
+        ],
+        [
+          413,
+          497
+        ],
+        [
+          398,
+          488
+        ],
+        [
+          386,
+          474
+        ],
+        [
+          379,
+          463
+        ]
+      ],
+      "seed": [
+        451,
+        457
+      ],
+      "crease": [
+        [
+          435,
+          390
+        ],
+        [
+          441,
+          388
+        ],
+        [
+          450,
+          388
+        ],
+        [
+          458,
+          390
+        ],
+        [
+          465,
+          393
+        ],
+        [
+          467,
+          397
+        ],
+        [
+          465,
+          398
+        ],
+        [
+          456,
+          394
+        ],
+        [
+          446,
+          392
+        ]
+      ],
+      "highlightBox": [
+        447,
+        426,
+        469,
+        449
+      ],
+      "corners": {
+        "outerLidTip": [
+          390,
+          468
+        ],
+        "innerLidTip": [
+          478,
+          429
+        ]
+      },
+      "sample": [
+        452,
+        458
+      ],
+      "highlightCentre": [
+        457.19310344827585,
+        436.37931034482756
+      ],
+      "highlightPixelCount": 145,
+      "support": {
+        "rect": [
+          378,
+          384,
+          490,
+          504
+        ],
+        "count": 9650
+      },
+      "solid": {
+        "rect": [
+          381,
+          387,
+          487,
+          501
+        ],
+        "count": 8357
+      },
+      "featherPixels": 1293
+    }
+  },
+  "eyeLine": {
+    "measurement": "Centroid of each isolated cream catchlight, viewer left to viewer right",
+    "angleDegrees": -6.962127555374856,
+    "deltaY": -19.289032567049787
+  },
+  "maskModel": "Single-channel uint8 linear weights. Connected lid/iris/sclera within native contour, scanline fill, separate local crease, one-pixel solid rim and four-pixel feather limited to light skin outside core.",
+  "matte": {
+    "opaque": 573664,
+    "clear": 994486,
+    "partial": 4420,
+    "opaqueRGBChanges": 0,
+    "sourceRGBChangesAtPartial": 4387,
+    "partialMaxReblendError": 15
+  },
+  "protectedRects": {
+    "visibleBrow": [
+      583,
+      313,
+      660,
+      350
+    ],
+    "nose": [
+      535,
+      472,
+      572,
+      494
+    ],
+    "mouth": [
+      489,
+      511,
+      611,
+      582
+    ],
+    "rightCheekInterior": [
+      412,
+      510,
+      451,
+      542
+    ],
+    "leftCheekInterior": [
+      647,
+      481,
+      687,
+      516
+    ],
+    "forelock": [
+      444,
+      357,
+      485,
+      383
+    ]
+  },
+  "cheekChecks": {
+    "left": {
+      "rect": [
+        637,
+        467,
+        720,
+        534
+      ],
+      "checked": 3054,
+      "overlap": 0,
+      "rule": "R >= 247 and G < 182"
+    },
+    "right": {
+      "rect": [
+        384,
+        498,
+        471,
+        574
+      ],
+      "checked": 3339,
+      "overlap": 0,
+      "rule": "R >= 247 and G < 182"
+    }
+  },
+  "faceControl": [
+    390,
+    399,
+    690,
+    554
+  ],
+  "faceChanges": 0,
+  "maskRGBChanges": 0,
+  "combinedSupport": {
+    "rect": [
+      378,
+      364,
+      693,
+      504
+    ],
+    "count": 18536
+  },
+  "display": [
+    {
+      "height": 206,
+      "scale": 0.13975576662143827,
+      "crop": [
+        172,
+        31,
+        819,
+        1505
+      ],
+      "transform": "Pixel-edge coordinates. Display x=(x-172)*roundedWidth/647; y=(y-31)*height/1474. Overlays composited natively before the same resize."
+    },
+    {
+      "height": 176,
+      "scale": 0.11940298507462686,
+      "crop": [
+        172,
+        31,
+        819,
+        1505
+      ],
+      "transform": "Pixel-edge coordinates. Display x=(x-172)*roundedWidth/647; y=(y-31)*height/1474. Overlays composited natively before the same resize."
+    },
+    {
+      "height": 132,
+      "scale": 0.08955223880597014,
+      "crop": [
+        172,
+        31,
+        819,
+        1505
+      ],
+      "transform": "Pixel-edge coordinates. Display x=(x-172)*roundedWidth/647; y=(y-31)*height/1474. Overlays composited natively before the same resize."
+    }
+  ]
+}

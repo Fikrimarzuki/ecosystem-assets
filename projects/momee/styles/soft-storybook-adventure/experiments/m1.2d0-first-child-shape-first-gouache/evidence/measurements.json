@@ -1,0 +1,44 @@
+{
+  "A": {
+    "canvas": [
+      1010,
+      1557
+    ],
+    "keyRGB": [
+      169,
+      213,
+      237
+    ],
+    "bounds": {
+      "left": 201,
+      "top": 36,
+      "width": 606,
+      "height": 1437
+    },
+    "standingRowSpan": 1436,
+    "chinRowEstimate": 596,
+    "headHeight": 560,
+    "headsTall": 2.5642857142857145
+  },
+  "B": {
+    "canvas": [
+      1010,
+      1557
+    ],
+    "keyRGB": [
+      163,
+      210,
+      235
+    ],
+    "bounds": {
+      "left": 172,
+      "top": 31,
+      "width": 647,
+      "height": 1474
+    },
+    "standingRowSpan": 1473,
+    "chinRowEstimate": 618,
+    "headHeight": 587,
+    "headsTall": 2.5093696763202726
+  }
+}

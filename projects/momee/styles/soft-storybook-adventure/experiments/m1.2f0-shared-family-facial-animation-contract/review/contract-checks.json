@@ -1,0 +1,116 @@
+{
+  "inventories": {
+    "../m1.2d3-family-visual-checkpoint": {
+      "count": 10,
+      "sha256": "c55907f1c7c1b6b40097baa4af37959e931bf3420630b436ca459daa2b5113fd"
+    },
+    "../m1.2e0-boy-neutral-blink-mask": {
+      "count": 14,
+      "sha256": "6f549a07cf951ce3152df6c35aa4b623c78f6e9c29f154a684df733edd5dbb98"
+    },
+    "../m1.2e1-boy-closed-eye-artwork": {
+      "count": 12,
+      "sha256": "454a385031c2a969494ba5a55c975fc49e6061b663bcd90684f5f126b56e904f"
+    },
+    "../m1.2e2-boy-blink-animation": {
+      "count": 14,
+      "sha256": "475c8e485cb490b249d8a6def46dd269a20d97e8323fdbb53a26fdc9407a231c"
+    },
+    "../m1.2e3-boy-resting-mouth-artwork": {
+      "count": 11,
+      "sha256": "18da03d14f96330bc6732a5efb2fd967d167989d9f31fc7c5d39cffe2747f0e5"
+    },
+    "../m1.2e4-boy-speaking-feasibility": {
+      "count": 17,
+      "sha256": "c114fc28fc916ffad4928fa9559b0cf4b655def702d09317db604554fa55ef35"
+    },
+    "../m1.2e5-boy-small-open-mouth-artwork": {
+      "count": 12,
+      "sha256": "97857a3b1cc52672d20fedcf34604f6356ffcef1410b5b64bddd17596589cf4e"
+    },
+    "../m1.2e6-boy-three-state-speaking": {
+      "count": 17,
+      "sha256": "b75481a063923b088c4169f5d35402f2cc0fafd9f04c54cad27c7bebe520f7c2"
+    },
+    "../m1.2b0-full-body-layer-preparation": {
+      "count": 30,
+      "sha256": "34369a94cd44379c0ca888c2fab4d8cc20b1d5ec45bbc820391db6a6973028e7"
+    },
+    "../m1.2b1-full-body-facial-adaptation/b1a": {
+      "count": 18,
+      "sha256": "8184233c60ec552ab8d92eebf034ee053868797f317717ca85b2f58854cc8a01"
+    },
+    "../m1.2b1-full-body-facial-adaptation/b1b": {
+      "count": 24,
+      "sha256": "dc4d97237de7deeb285e0ac82fa2c420cbbe64b80a447e06958438c58616d99a"
+    },
+    "../m1.2c0-full-body-motion-prototype": {
+      "count": 14,
+      "sha256": "5ad12718e38b519d7f7d8961aee8f633521590ffc53d599cd9ef8c158dc6b775"
+    }
+  },
+  "boy": {
+    "inputs": {
+      "../m1.2d0-first-child-shape-first-gouache/originals/B.png": "d3f26d290ff9f66efbc316344b8f5f10b90428cd1eeaf5bf779899c36ac2a580",
+      "../m1.2e0-boy-neutral-blink-mask/neutral/registered.png": "d67031ad5f02523d8fd173a0d32b67269eb71d9d58aabed22edff291d3cd1e19",
+      "../m1.2e0-boy-neutral-blink-mask/masks/combined.png": "34923ebd1706cee09adc6ae81dc2ceea5ad8f186bc64aa318696b969cf8bdc66",
+      "../m1.2e3-boy-resting-mouth-artwork/mouth-edit-mask.png": "55fb62202a2e2b871cc121db495e51b2905726e53b4dafcedb91654d3b21c689",
+      "../m1.2e3-boy-resting-mouth-artwork/registered-resting-mouth.png": "7751e155c025072c4ccc94b091100bba5dc29fc7717c58e1082de716aa2f5fb8",
+      "../m1.2e4-boy-speaking-feasibility/composite/closed-resting.png": "2878c792d92535e2ee1d6203b30bd0591a27560a562f52a72649d349be871c53",
+      "../m1.2e5-boy-small-open-mouth-artwork/registered-small-open.png": "6922d8001b5b7bacf6e754d60a38fdbb1250c281eb315c56f95a4702f1f4fdbf",
+      "../m1.2e5-boy-small-open-mouth-artwork/registered-blink-small-open.png": "38a97a63e5c69c50b378189baf26c76805e4961579f938506d091c2231de6771",
+      "../m1.2e1-boy-closed-eye-artwork/registered-closed.png": "8d51c529d366046ef313e55ba9768c288d3e255fac30e020d2f73f483bc82102"
+    },
+    "differences": {
+      "open/resting": 0,
+      "closed/resting": 17850,
+      "open/ordinary": 1842,
+      "closed/ordinary": 19692,
+      "open/expressive": 6834,
+      "closed/expressive": 24684
+    },
+    "overlap": 0,
+    "alphaChanges": 0,
+    "outsideMask": 0,
+    "heights": [
+      206,
+      176,
+      132
+    ],
+    "sole": [
+      495.5,
+      1505
+    ]
+  },
+  "mom": {
+    "inputs": {
+      "../m1.2a-full-body-mom/selected/B.png": "003dd4820d9842cf751013626133706cd1916123d9af999e4c9d0e1b82af45d0",
+      "../m1.2b0-full-body-layer-preparation/composite.png": "efc169afe117107a5953392aeb84f6d1565d7dbdab0591d75782d81ecafee2c5",
+      "../m1.2b1-full-body-facial-adaptation/b1a/local/authorized.png": "8580c4cb92013fe846677c3343f20ac391fa2ff63ca45cac5aeae373a9785dda",
+      "../m1.2b1-full-body-facial-adaptation/b1b/local/small-permitted.png": "ad8bb7677f44e0ceda6f95d35aca1bf37cd02772ed301e7701f7346095908207",
+      "../m1.2b1-full-body-facial-adaptation/b1b/local/wide-permitted.png": "2f8084df08744d894573f4862e430898a0caf4a908a0d05454e0efa7a48c891f",
+      "../m1.2b1-full-body-facial-adaptation/b1a/blink.png": "441082d406d614b7e37c4bc3d522e0df4a0bb92f37580c7823a6b6f4ab1459ae",
+      "../m1.2b1-full-body-facial-adaptation/b1b/mouth-small.png": "a44ba802bc078eac55cbf19135a2a8cb70340da58ecccb6262fe34c5af86fd05",
+      "../m1.2b1-full-body-facial-adaptation/b1b/mouth-wide.png": "2e76770bbff5e7173226f04a4c1960f3ca2721707ef3d5b659cc88e94f9852c4"
+    },
+    "differences": {
+      "open/resting": 0,
+      "closed/resting": 7989,
+      "open/ordinary": 893,
+      "open/expressive": 1184
+    },
+    "overlap": 0,
+    "alphaChanges": 0,
+    "outsideMask": 0,
+    "heights": [
+      299,
+      255,
+      191
+    ],
+    "sole": [
+      509.5,
+      1510
+    ]
+  },
+  "pairedOracleSamples": 85985
+}

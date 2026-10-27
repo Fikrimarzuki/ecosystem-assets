@@ -1,0 +1,139 @@
+{
+  "milestone": "M1.2D3",
+  "scope": "Provisional experimental family, selected by owner. Paths relative to ecosystem-assets repository root.",
+  "characters": {
+    "Dad": {
+      "decision": "Owner-selected experimental reference",
+      "source": {
+        "path": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d2-dad-shape-first-gouache/originals/B.png",
+        "sha256": "7e3b67840702e6fad17e70a5d56c18da90105b284464d2d07066e19589d0b661"
+      },
+      "provenance": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d2-dad-shape-first-gouache/provenance.json",
+      "selectionReason": "Lowered gaze and plain olive jacket distinguish the adult from Boy.",
+      "limitations": "Near eye reads half-closed at small size. Future forward-looking open-eye expression required.",
+      "portraitHeightPx": 388,
+      "worldHeight": 290,
+      "estimatedChinRow": 411,
+      "fallback": {
+        "path": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d2-dad-shape-first-gouache/originals/A.png",
+        "sha256": "e9018698a2d609dc854918eabbc80e0e8c5ef7725edf8aca2a93704fedb3f425",
+        "reason": "Dad A provides direct eye contact and a clearer smile at small size."
+      },
+      "bounds": {
+        "left": 248,
+        "top": 37,
+        "width": 507,
+        "height": 1472
+      },
+      "skyKeyRGB": [
+        171,
+        220,
+        248
+      ]
+    },
+    "Boy": {
+      "decision": "Owner-selected experimental reference",
+      "source": {
+        "path": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d0-first-child-shape-first-gouache/originals/B.png",
+        "sha256": "d3f26d290ff9f66efbc316344b8f5f10b90428cd1eeaf5bf779899c36ac2a580"
+      },
+      "provenance": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d0-first-child-shape-first-gouache/provenance.json",
+      "selectionReason": "Inclined head, open grin and distinct hoodie badge.",
+      "limitations": "Inclined eye line requires individual lid alignment. The smile is already open.",
+      "portraitHeightPx": 249,
+      "worldHeight": 200,
+      "estimatedChinRow": 618,
+      "fallback": {
+        "path": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d0-first-child-shape-first-gouache/originals/A.png",
+        "sha256": "0e5f93dd3ca1469f562892dd5be29e8d68fed61b95761a60f5be93f6e28a66bf",
+        "reason": "Boy A has a level, front-facing gaze."
+      },
+      "bounds": {
+        "left": 172,
+        "top": 31,
+        "width": 647,
+        "height": 1474
+      },
+      "skyKeyRGB": [
+        163,
+        210,
+        235
+      ]
+    },
+    "Girl": {
+      "decision": "Owner-selected experimental reference",
+      "source": {
+        "path": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d1-girl-shape-first-gouache/originals/B.png",
+        "sha256": "3b62e4fd53aa34360abca199553c132a5b8b04e813167fdc3d42b6c5a4d0ad61"
+      },
+      "provenance": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d1-girl-shape-first-gouache/provenance.json",
+      "selectionReason": "Smaller smile, side gaze, dusty rose pinafore and visible hand gaps.",
+      "limitations": "Fringe, back hair and shoulder overlap. Finger detail and hand gaps are small at 132 px.",
+      "portraitHeightPx": 235,
+      "worldHeight": 200,
+      "estimatedChinRow": 637,
+      "fallback": {
+        "path": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d1-girl-shape-first-gouache/originals/A.png",
+        "sha256": "d00a86e0fa4440ab5b0b2ced675fa203799eb77e1c4dd082d8aeccc8864a74a2",
+        "reason": "Girl A preserves the master’s direct open smile."
+      },
+      "bounds": {
+        "left": 136,
+        "top": 111,
+        "width": 737,
+        "height": 1289
+      },
+      "skyKeyRGB": [
+        166,
+        214,
+        242
+      ]
+    },
+    "Mom": {
+      "decision": "Owner-selected experimental reference",
+      "source": {
+        "path": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2a-full-body-mom/selected/B.png",
+        "sha256": "003dd4820d9842cf751013626133706cd1916123d9af999e4c9d0e1b82af45d0"
+      },
+      "provenance": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2a-full-body-mom/provenance.json",
+      "selectionReason": "Standing B carries the original H2-02 face into a registered full-body neutral.",
+      "limitations": "Independent joints lack concealed paint. Continuous arm lift and lowering remain deferred.",
+      "portraitHeightPx": 368,
+      "worldHeight": 290,
+      "estimatedChinRow": 459,
+      "visualAuthority": {
+        "path": "projects/momee/styles/soft-storybook-adventure/experiments/m1.1h-b-distinct-painted-character-generation/originals/H2-02.png",
+        "sha256": "5d0fc4212b8ce3f6e5dee5c70e7f72b9ab990c1102ae1b48be3eb29ae55cb506"
+      },
+      "generatorOriginal": {
+        "path": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2a-full-body-mom/originals/B.png",
+        "sha256": "9480d90bdcb161e340f3cd8ad48668b2e00499398f749bf8641d33c4b886f298"
+      },
+      "reviewDerivative": {
+        "path": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2b0-full-body-layer-preparation/transparent.png",
+        "sha256": "efc169afe117107a5953392aeb84f6d1565d7dbdab0591d75782d81ecafee2c5"
+      },
+      "bounds": {
+        "left": 192,
+        "top": 64,
+        "width": 635,
+        "height": 1446
+      }
+    }
+  },
+  "references": {
+    "familyMaster": {
+      "path": "projects/momee/styles/soft-storybook-adventure/references/momee-soft-storybook-master-reference-v1.png",
+      "sha256": "907a9bd82ed5aec0fe7f50c0494bcdda1d74fddf59a1d51c2b07cd34fb77dd36"
+    },
+    "bedroom": {
+      "path": "projects/momee/review/m1.0h/bedroom-composition-study-v2.room-only.@1x.png",
+      "sha256": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e"
+    }
+  },
+  "cameraZooms": {
+    "desktop": 1.03,
+    "phone-portrait": 0.88,
+    "landscape-dialogue": 0.66
+  }
+}

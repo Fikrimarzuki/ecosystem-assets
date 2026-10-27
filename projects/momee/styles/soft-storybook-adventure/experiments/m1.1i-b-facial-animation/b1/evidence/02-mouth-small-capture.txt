@@ -1,0 +1,2 @@
+7f76453e5cfa9ac35be04197bfe2960ce62f3b520b5fd0fb9319cee79c742d75  /Users/mfm/.codex/generated_images/01a22d2a-77b7-7133-a47b-0d4c75636e98/exec-b9491a6b-9ff5-4ff2-9dc0-70a96cc1b73b.png
+7f76453e5cfa9ac35be04197bfe2960ce62f3b520b5fd0fb9319cee79c742d75  /Users/mfm/code/porto-projects/ecosystem-assets/projects/momee/styles/soft-storybook-adventure/experiments/m1.1i-b-facial-animation/b1/originals/02-mouth-small.png

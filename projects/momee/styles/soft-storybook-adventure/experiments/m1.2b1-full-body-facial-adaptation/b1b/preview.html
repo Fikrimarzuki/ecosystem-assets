@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mom speaking · Momee</title>
+<style>
+*{box-sizing:border-box}body{background:#faf6ef;color:#49382e;font:16px system-ui,sans-serif;margin:0}main{max-width:850px;margin:5vh auto;padding:20px}
+header,footer{border-bottom:1px solid #d6c8b8;padding:12px 0;color:#725847}h1{font:normal clamp(36px,6vw,64px)/1.1 Georgia,serif;margin:.5em 0 .15em}p{margin:.3em 0 1.3em}section{display:flex;justify-content:space-around;flex-wrap:wrap;gap:8px;background:#e4ece9;border-radius:16px;padding:10px}
+figure{margin:0;text-align:center}canvas{display:block}figcaption{font:italic 17px Georgia,serif;margin:0 0 12px}.controls{display:flex;align-items:center;gap:10px;margin:18px 0}
+button{font:inherit;border:1px solid #937f69;color:inherit;border-radius:30px;padding:8px 19px;background:transparent;cursor:pointer}button:first-child{background:#563e33;color:#fff8ef}footer{border-top:1px solid #d6c8b8;border-bottom:0;font-size:13px}
+</style><main><header>Momee · Soft Storybook Adventure</header><h1>Mom speaking</h1><p>Two speaking beats and a blink at three standing heights.</p>
+<section aria-label="Synchronized gameplay sizes"></section><div class="controls"><button disabled id="play">Pause</button><button disabled id="replay">Replay</button><span id="status" role="status">Loading artwork…</span></div><footer>H2-02 · Experimental expression study</footer></main>
+<script src="timeline.js"></script><script>
+(async () => {
+  const files = {neutral:'../../m1.2b0-full-body-layer-preparation/composite.png',small:'mouth-small.png',wide:'mouth-wide.png',blink:'../b1a/blink.png'};
+  const views = [299,255,191].map(height => {
+    const figure = document.createElement('figure'), canvas = document.createElement('canvas'), label = document.createElement('figcaption');
+    canvas.width = 180; canvas.height = 323; label.textContent = height+' px';
+    figure.append(canvas,label); document.querySelector('section').append(figure);
+    return {height,canvas,ctx:canvas.getContext('2d'),frames:{}};
+  });
+  const play = document.querySelector('#play'), replay = document.querySelector('#replay'), status = document.querySelector('#status');
+  try {
+    await Promise.all(Object.entries(files).map(async ([frame,file]) => {
+      const image = new Image(); image.src = file; await image.decode();
+      for (const view of views) {
+        const texture = document.createElement('canvas');
+        texture.height = view.height; texture.width = Math.round(637*view.height/1446);
+        const ctx = texture.getContext('2d'); ctx.imageSmoothingQuality = 'high';
+        ctx.drawImage(image,191,64,637,1446,0,0,texture.width,texture.height);
+        view.frames[frame] = texture;
+      }
+    }));
+    let running = !matchMedia('(prefers-reduced-motion: reduce)').matches, start = performance.now(), offset = 0, last;
+    let hidden = document.hidden;
+    const elapsed = () => offset + (running && !hidden ? performance.now()-start : 0);
+    const update = () => {
+      play.textContent = running ? 'Pause' : 'Play'; status.textContent = running ? 'Playing' : 'Paused';
+    };
+    function draw() {
+      const t = elapsed(),frame = speakingStudy.sample(t);
+      if (last !== frame) {
+        for (const {canvas,ctx,frames} of views) {
+          const art=frames[frame];
+          ctx.fillStyle='#e4ece9';ctx.fillRect(0,0,canvas.width,canvas.height);
+          ctx.drawImage(art, Math.floor((canvas.width-art.width)/2), 312-art.height);
+        }
+        last=frame;
+      }
+      document.querySelector('section').dataset.frame=frame;
+      requestAnimationFrame(draw);
+    }
+    play.onclick=()=>{offset=elapsed(); start=performance.now(); running=!running;update();};
+    replay.onclick=()=>{offset=0; start=performance.now(); running=true;update();};
+    document.addEventListener('visibilitychange',()=>{offset=elapsed();hidden=document.hidden;start=performance.now();});
+    play.disabled=false;replay.disabled=false;update();draw();
+  } catch (e) {status.textContent='Could not load the study. '+e.message;}
+})();
+</script></html>

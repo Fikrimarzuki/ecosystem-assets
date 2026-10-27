@@ -1,0 +1,218 @@
+{
+  "short": {
+    "frames": 84,
+    "disagreements": 0,
+    "transitions": [
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 32
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 316
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 448
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 633
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 816
+      }
+    ]
+  },
+  "long": {
+    "frames": 178,
+    "disagreements": 0,
+    "transitions": [
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 33
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 316
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 466
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 633
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 750
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 950
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 1149
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 1283
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 1416
+      },
+      {
+        "id": "eyes-open/eyes-open",
+        "mediaMs": 1783
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 1966
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 2150
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 2283
+      }
+    ]
+  },
+  "combined": {
+    "frames": 177,
+    "disagreements": 0,
+    "transitions": [
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 33
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 316
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 467
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 633
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 750
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 950
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 1150
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 1283
+      },
+      {
+        "id": "closed-open/closed-small",
+        "mediaMs": 1366
+      },
+      {
+        "id": "closed-rest/closed-rest",
+        "mediaMs": 1417
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 1467
+      },
+      {
+        "id": "eyes-open/eyes-open",
+        "mediaMs": 1783
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 1966
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 2149
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 2283
+      }
+    ]
+  },
+  "slow": {
+    "frames": 518,
+    "disagreements": 0,
+    "transitions": [
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 16
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 1216
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 1833
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 2517
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 2999
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 3766
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 4566
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 5116
+      },
+      {
+        "id": "closed-open/closed-small",
+        "mediaMs": 5416
+      },
+      {
+        "id": "closed-rest/closed-rest",
+        "mediaMs": 5683
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 5866
+      },
+      {
+        "id": "eyes-open/eyes-open",
+        "mediaMs": 7133
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 7816
+      },
+      {
+        "id": "eyes-open/eyes-small",
+        "mediaMs": 8583
+      },
+      {
+        "id": "eyes-rest/eyes-rest",
+        "mediaMs": 9116
+      }
+    ]
+  }
+}

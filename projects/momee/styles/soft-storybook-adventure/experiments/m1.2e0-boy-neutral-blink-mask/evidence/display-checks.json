@@ -1,0 +1,110 @@
+{
+  "desktop": {
+    "standingHeight": 206,
+    "width": 90,
+    "sourceVsRegisteredDifferingRGBA": 0,
+    "registeredVsD3BedroomDifferingRGB": 0,
+    "eyeChecks": [
+      {
+        "eye": "left",
+        "mappedHighlight": [
+          61.71367851622876,
+          54.0282206392281
+        ],
+        "changedBounds": [
+          56,
+          44,
+          75,
+          65
+        ],
+        "visibleChangeAtMappedHighlight": true
+      },
+      {
+        "eye": "right",
+        "mappedHighlight": [
+          39.740926291104834,
+          56.723974173022036
+        ],
+        "changedBounds": [
+          26,
+          47,
+          47,
+          68
+        ],
+        "visibleChangeAtMappedHighlight": true
+      }
+    ]
+  },
+  "phone-portrait": {
+    "standingHeight": 176,
+    "width": 77,
+    "sourceVsRegisteredDifferingRGBA": 0,
+    "registeredVsD3BedroomDifferingRGB": 0,
+    "eyeChecks": [
+      {
+        "eye": "left",
+        "mappedHighlight": [
+          52.79948050832904,
+          46.160033167495854
+        ],
+        "changedBounds": [
+          47,
+          37,
+          65,
+          56
+        ],
+        "visibleChangeAtMappedHighlight": true
+      },
+      {
+        "eye": "right",
+        "mappedHighlight": [
+          34.00057027127858,
+          48.46320123520329
+        ],
+        "changedBounds": [
+          22,
+          40,
+          40,
+          59
+        ],
+        "visibleChangeAtMappedHighlight": true
+      }
+    ]
+  },
+  "landscape-dialogue": {
+    "standingHeight": 132,
+    "width": 58,
+    "sourceVsRegisteredDifferingRGBA": 0,
+    "registeredVsD3BedroomDifferingRGB": 0,
+    "eyeChecks": [
+      {
+        "eye": "left",
+        "mappedHighlight": [
+          39.77103726601408,
+          34.62002487562189
+        ],
+        "changedBounds": [
+          35,
+          27,
+          49,
+          43
+        ],
+        "visibleChangeAtMappedHighlight": true
+      },
+      {
+        "eye": "right",
+        "mappedHighlight": [
+          25.610819165378672,
+          36.34740092640247
+        ],
+        "changedBounds": [
+          16,
+          29,
+          31,
+          45
+        ],
+        "visibleChangeAtMappedHighlight": true
+      }
+    ]
+  }
+}

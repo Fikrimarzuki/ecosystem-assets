@@ -1,0 +1,198 @@
+{
+  "phaser": "4.2.1",
+  "inputs": {
+    "canonical": "3b62e4fd53aa34360abca199553c132a5b8b04e813167fdc3d42b6c5a4d0ad61",
+    "neutral": "d12177246a0de9b5c367fbc00ff3290db6dc34c7934a0eb1e17f231aaba32fc6",
+    "closed": "4deeaa173dc9267a25ce3f29205f523601a02e8fd2a2856b125c20d05cf358de",
+    "mask": "21abb1d2c86129ce7c5e35faae5d9a2bfb415cfa06fb0cb599c8fa2a8deb90db",
+    "metadata": "2457d7e9ac3eb821b9b7167bb763b357e67b3f7a7d0dbd9f633c5cf56b1c15c1",
+    "room": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e"
+  },
+  "packets": {
+    "../m1.2f1-girl-facial-registration": 18,
+    "../m1.2f2-girl-closed-eye-artwork": 12,
+    "../m1.2d3-family-visual-checkpoint": 10,
+    "../m1.2f0-shared-family-facial-animation-contract": 19,
+    "../m1.2e2-boy-blink-animation": 14,
+    "../m1.2d1-girl-shape-first-gouache": 15,
+    "../m1.2e1-boy-closed-eye-artwork": 12,
+    "../m1.2b1-full-body-facial-adaptation/b1a": 18
+  },
+  "changedNativePixels": 13560,
+  "alphaDifferences": 0,
+  "outsideMaskDifferences": 0,
+  "crop": {
+    "left": 136,
+    "top": 111,
+    "width": 737,
+    "height": 1289
+  },
+  "sole": [
+    504.5,
+    1400
+  ],
+  "browser": "156.0.8078.4",
+  "contract": {
+    "supported": [
+      "open/resting",
+      "closed/resting"
+    ],
+    "manual": [
+      "open/resting",
+      "open/resting",
+      "closed/resting",
+      "closed/resting",
+      "open/resting",
+      "open/resting"
+    ],
+    "auto": [
+      1350,
+      5250,
+      10400,
+      14000,
+      18750,
+      22650,
+      27800,
+      31400,
+      36150,
+      40050,
+      45200,
+      48800
+    ],
+    "inputs": [
+      {
+        "path": "../m1.2f1-girl-facial-registration/../m1.2d1-girl-shape-first-gouache/originals/B.png",
+        "sha256": "3b62e4fd53aa34360abca199553c132a5b8b04e813167fdc3d42b6c5a4d0ad61"
+      },
+      {
+        "path": "../m1.2f1-girl-facial-registration/neutral/registered.png",
+        "sha256": "d12177246a0de9b5c367fbc00ff3290db6dc34c7934a0eb1e17f231aaba32fc6"
+      },
+      {
+        "path": "../m1.2f2-girl-closed-eye-artwork/registered-closed.png",
+        "sha256": "4deeaa173dc9267a25ce3f29205f523601a02e8fd2a2856b125c20d05cf358de"
+      },
+      {
+        "path": "../m1.2f1-girl-facial-registration/masks/eyes.png",
+        "sha256": "21abb1d2c86129ce7c5e35faae5d9a2bfb415cfa06fb0cb599c8fa2a8deb90db"
+      },
+      {
+        "path": "../m1.2f1-girl-facial-registration/masks/mouth.png",
+        "sha256": "25e1e835f034dc6282a2b6e2d3adaa573e2475fbebd5c16a860a1a98e17699a7"
+      }
+    ]
+  },
+  "render": {
+    "neutral": 0,
+    "closed": 0,
+    "outsideFilteredEyes": 0,
+    "changedPerCell": [
+      383,
+      383,
+      383,
+      282,
+      282,
+      282,
+      185,
+      185,
+      185
+    ],
+    "reopen": 0,
+    "textureKeys": [
+      "8af3164d-70ff-4d83-af48-401daa06730b",
+      "__DEFAULT",
+      "__MISSING",
+      "__WHITE",
+      "closed132",
+      "closed176",
+      "closed206",
+      "inspection-ground",
+      "neutral132",
+      "neutral176",
+      "neutral206"
+    ],
+    "addedDuring100Blinks": 0,
+    "sameTextureObjects": true,
+    "previousFrame": {
+      "mode": "manual",
+      "elapsed": 263.3333333333333,
+      "speed": 1,
+      "paused": true,
+      "frame": "closed"
+    },
+    "nextFrame": {
+      "mode": "manual",
+      "elapsed": 280,
+      "speed": 1,
+      "paused": true,
+      "frame": "neutral"
+    },
+    "pauseHolds": true
+  },
+  "normal": {
+    "events": [
+      {
+        "frame": "neutral",
+        "wallMs": 0,
+        "timelineMs": 0
+      },
+      {
+        "frame": "closed",
+        "wallMs": 1350,
+        "timelineMs": 1350
+      },
+      {
+        "frame": "neutral",
+        "wallMs": 1466.5999999940395,
+        "timelineMs": 1466.5999999940395
+      },
+      {
+        "frame": "closed",
+        "wallMs": 5266.5,
+        "timelineMs": 5266.4000000059605
+      },
+      {
+        "frame": "neutral",
+        "wallMs": 5366.5999999940395,
+        "timelineMs": 5366.4000000059605
+      }
+    ],
+    "frames": 416,
+    "wallMs": 6916.5,
+    "p50": 16.69999998807907,
+    "p95": 17.30000001192093,
+    "max": 17.80000001192093,
+    "over25": 0,
+    "fps": 60.001445817971515,
+    "textureAdds": 0,
+    "transformDrift": false
+  },
+  "slow": {
+    "events": [
+      {
+        "frame": "neutral",
+        "wallMs": 0,
+        "timelineMs": 0
+      },
+      {
+        "frame": "closed",
+        "wallMs": 616.7999999821186,
+        "timelineMs": 154.17499999701977
+      },
+      {
+        "frame": "neutral",
+        "wallMs": 1066.5999999940395,
+        "timelineMs": 266.625
+      }
+    ],
+    "frames": 233,
+    "wallMs": 3866.5,
+    "p50": 16.69999998807907,
+    "p95": 17.30000001192093,
+    "max": 17.600000023841858,
+    "over25": 0,
+    "fps": 60.00258631837579,
+    "textureAdds": 0,
+    "transformDrift": false
+  }
+}

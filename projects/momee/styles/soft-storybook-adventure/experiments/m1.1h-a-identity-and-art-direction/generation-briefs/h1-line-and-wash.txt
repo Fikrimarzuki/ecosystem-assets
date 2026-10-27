@@ -1,0 +1,16 @@
+Use case: illustration-story
+Asset: one character illustration for a children's storybook game. Art-direction test.
+
+Input images: Image 1 shows who she is (hair, outfit, colours, build); do not copy its pose. Image 2 shows the drawing feel: a soft brown line filled with flat pastel wash.
+
+Subject: Mom, a warm, approachable adult woman. Long wavy reddish-brown hair, side part on the viewer's right, fringe swept to the viewer's left, three or four large waves per side below the jaw. Coral collared blouse with buttons, tucked into cream high-waisted trousers. Brown eyes, peach blush, small closed smile.
+
+Framing: front view, standing, arms at her sides, hands out of frame. Waist-up, centred on a 4:5 portrait canvas with clear space around the hair.
+
+Background: one flat pale sky-blue (#b0cde1), evenly lit, nothing else.
+
+Face: soft rounded face, gently defined chin, slender visible neck, shoulders wider than the face. Open friendly eyes, about two-thirds as tall as wide, with a little white on both sides of the brown iris and one small light. Each upper eyelid is one smooth brown line of even thickness that stops at the eye's outer corner. Nose: one small soft mark. Mouth: one curved line.
+
+Technique, line and wash: every form has a bold, soft, warm-brown outline (#5a2a16), about one-tenth as thick as an eye is wide and heaviest on the outer silhouette, slightly uneven like a brush pen. Colour is flat, light watercolour wash: one wash per area, plus one darker pooled tone only where forms overlap. Hair is five to seven large wave shapes separated by line, light golden red-brown (#b3663d), with one or two small paler patches. Skin #fddebd, blouse #feba9f. Paper shows faintly and evenly through every wash, the face included. Light and airy: more light area than dark.
+
+Keep out: text, borders, extra figures, props.

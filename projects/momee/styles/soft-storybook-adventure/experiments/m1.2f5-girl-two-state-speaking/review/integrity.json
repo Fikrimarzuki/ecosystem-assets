@@ -1,0 +1,259 @@
+{
+  "packets": {
+    "m1.2d1-girl-shape-first-gouache": {
+      "verified": 15,
+      "sha256": "6e9e6f1c9a2a57e903481b1a8f525db752a3c0fa1532c33164612f66f4e37f93"
+    },
+    "m1.2d3-family-visual-checkpoint": {
+      "verified": 10,
+      "sha256": "c55907f1c7c1b6b40097baa4af37959e931bf3420630b436ca459daa2b5113fd"
+    },
+    "m1.2e2-boy-blink-animation": {
+      "verified": 14,
+      "sha256": "475c8e485cb490b249d8a6def46dd269a20d97e8323fdbb53a26fdc9407a231c"
+    },
+    "m1.2e4-boy-speaking-feasibility": {
+      "verified": 17,
+      "sha256": "c114fc28fc916ffad4928fa9559b0cf4b655def702d09317db604554fa55ef35"
+    },
+    "m1.2e6-boy-three-state-speaking": {
+      "verified": 17,
+      "sha256": "b75481a063923b088c4169f5d35402f2cc0fafd9f04c54cad27c7bebe520f7c2"
+    },
+    "m1.2f0-shared-family-facial-animation-contract": {
+      "verified": 19,
+      "sha256": "828283b4af5789076b9001e30e49051b56b99b3ad9b2e251f08b78f259e65eb8"
+    },
+    "m1.2f1-girl-facial-registration": {
+      "verified": 18,
+      "sha256": "ee0422dab311c143c6738b2c0b06236b7acb9520de4b29cc642fbf636b309177"
+    },
+    "m1.2f2-girl-closed-eye-artwork": {
+      "verified": 12,
+      "sha256": "8088daf8872d86ccacab216825660527547798d42db5b40acbb4dbb6d3039d33"
+    },
+    "m1.2f3-girl-blink-animation": {
+      "verified": 18,
+      "sha256": "27afdf5bc2e140af219d8dc2b1922e86a080ef6d0565fcc68b581e74757a099f"
+    },
+    "m1.2f4-girl-resting-mouth-artwork": {
+      "verified": 14,
+      "sha256": "7466057cb16e9ff44b569d887380385e585b0851609393c9eae47a722608de3f"
+    }
+  },
+  "assets": [
+    {
+      "path": "../m1.2f1-girl-facial-registration/../m1.2d1-girl-shape-first-gouache/originals/B.png",
+      "sha256": "3b62e4fd53aa34360abca199553c132a5b8b04e813167fdc3d42b6c5a4d0ad61"
+    },
+    {
+      "path": "../m1.2f4-girl-resting-mouth-artwork/registered-resting-mouth.png",
+      "sha256": "3d3e4263ede9a1bcf8db49311ba721623e176a1ae95db15c1d70fc0395848085"
+    },
+    {
+      "path": "../m1.2f4-girl-resting-mouth-artwork/registered-resting-mouth.png",
+      "sha256": "3d3e4263ede9a1bcf8db49311ba721623e176a1ae95db15c1d70fc0395848085"
+    },
+    {
+      "path": "../m1.2f4-girl-resting-mouth-artwork/registered-blink-resting-mouth.png",
+      "sha256": "5294541259916fcca8af4577ee832722a710c9c3eb6c44e9c0c8f7e17f40767e"
+    },
+    {
+      "path": "../m1.2f1-girl-facial-registration/neutral/registered.png",
+      "sha256": "d12177246a0de9b5c367fbc00ff3290db6dc34c7934a0eb1e17f231aaba32fc6"
+    },
+    {
+      "path": "../m1.2f2-girl-closed-eye-artwork/registered-closed.png",
+      "sha256": "4deeaa173dc9267a25ce3f29205f523601a02e8fd2a2856b125c20d05cf358de"
+    },
+    {
+      "path": "../m1.2f1-girl-facial-registration/masks/eyes.png",
+      "sha256": "21abb1d2c86129ce7c5e35faae5d9a2bfb415cfa06fb0cb599c8fa2a8deb90db"
+    },
+    {
+      "path": "../m1.2f1-girl-facial-registration/masks/mouth.png",
+      "sha256": "25e1e835f034dc6282a2b6e2d3adaa573e2475fbebd5c16a860a1a98e17699a7"
+    }
+  ],
+  "room": {
+    "path": "projects/momee/review/m1.0h/bedroom-composition-study-v2.room-only.@1x.png",
+    "sha256": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e"
+  },
+  "poses": [
+    "open/resting",
+    "open/ordinary",
+    "closed/resting",
+    "closed/ordinary"
+  ],
+  "canvas": [
+    1055,
+    1491
+  ],
+  "bounds": [
+    136,
+    111,
+    873,
+    1400
+  ],
+  "sole": [
+    504.5,
+    1400
+  ],
+  "mouthChanges": 1168,
+  "eyeChanges": 13560,
+  "alphaDifferences": 0,
+  "maskOverlap": 0,
+  "outsideMaskChanges": 0,
+  "schedules": {
+    "rest": [
+      {
+        "t": 0,
+        "frame": "open/resting"
+      }
+    ],
+    "short": [
+      {
+        "t": 0,
+        "frame": "open/resting"
+      },
+      {
+        "t": 300,
+        "frame": "open/ordinary"
+      },
+      {
+        "t": 445,
+        "frame": "open/resting"
+      }
+    ],
+    "long": [
+      {
+        "t": 0,
+        "frame": "open/resting"
+      },
+      {
+        "t": 300,
+        "frame": "open/ordinary"
+      },
+      {
+        "t": 455,
+        "frame": "open/resting"
+      },
+      {
+        "t": 625,
+        "frame": "open/ordinary"
+      },
+      {
+        "t": 745,
+        "frame": "open/resting"
+      },
+      {
+        "t": 940,
+        "frame": "open/ordinary"
+      },
+      {
+        "t": 1140,
+        "frame": "open/resting"
+      },
+      {
+        "t": 1275,
+        "frame": "open/ordinary"
+      },
+      {
+        "t": 1415,
+        "frame": "open/resting"
+      },
+      {
+        "t": 1780,
+        "frame": "open/ordinary"
+      },
+      {
+        "t": 1950,
+        "frame": "open/resting"
+      },
+      {
+        "t": 2145,
+        "frame": "open/ordinary"
+      },
+      {
+        "t": 2275,
+        "frame": "open/resting"
+      }
+    ],
+    "combined": [
+      {
+        "t": 0,
+        "frame": "open/resting"
+      },
+      {
+        "t": 300,
+        "frame": "open/ordinary"
+      },
+      {
+        "t": 455,
+        "frame": "open/resting"
+      },
+      {
+        "t": 625,
+        "frame": "open/ordinary"
+      },
+      {
+        "t": 745,
+        "frame": "open/resting"
+      },
+      {
+        "t": 940,
+        "frame": "open/ordinary"
+      },
+      {
+        "t": 1140,
+        "frame": "open/resting"
+      },
+      {
+        "t": 1275,
+        "frame": "open/ordinary"
+      },
+      {
+        "t": 1350,
+        "frame": "closed/ordinary"
+      },
+      {
+        "t": 1415,
+        "frame": "closed/resting"
+      },
+      {
+        "t": 1465,
+        "frame": "open/resting"
+      },
+      {
+        "t": 1780,
+        "frame": "open/ordinary"
+      },
+      {
+        "t": 1950,
+        "frame": "open/resting"
+      },
+      {
+        "t": 2145,
+        "frame": "open/ordinary"
+      },
+      {
+        "t": 2275,
+        "frame": "open/resting"
+      }
+    ],
+    "blink": [
+      {
+        "t": 0,
+        "frame": "open/resting"
+      },
+      {
+        "t": 150,
+        "frame": "closed/resting"
+      },
+      {
+        "t": 265,
+        "frame": "open/resting"
+      }
+    ]
+  }
+}

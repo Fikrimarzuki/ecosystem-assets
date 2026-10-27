@@ -1,0 +1,321 @@
+{
+  "phaser": "4.2.1",
+  "browser": "156.0.8078.4",
+  "inputs": [
+    [
+      "m1.2a-full-body-mom/selected/B.png",
+      "003dd4820d9842cf751013626133706cd1916123d9af999e4c9d0e1b82af45d0"
+    ],
+    [
+      "m1.2b0-full-body-layer-preparation/composite.png",
+      "efc169afe117107a5953392aeb84f6d1565d7dbdab0591d75782d81ecafee2c5"
+    ],
+    [
+      "m1.2b1-full-body-facial-adaptation/b1a/blink.png",
+      "441082d406d614b7e37c4bc3d522e0df4a0bb92f37580c7823a6b6f4ab1459ae"
+    ],
+    [
+      "m1.2b1-full-body-facial-adaptation/b1b/mouth-small.png",
+      "a44ba802bc078eac55cbf19135a2a8cb70340da58ecccb6262fe34c5af86fd05"
+    ],
+    [
+      "m1.2b1-full-body-facial-adaptation/b1b/mouth-wide.png",
+      "2e76770bbff5e7173226f04a4c1960f3ca2721707ef3d5b659cc88e94f9852c4"
+    ]
+  ],
+  "isolated": {
+    "againstNeutral": {
+      "blink": [
+        {
+          "size": 299,
+          "changed": 393,
+          "outside": 0,
+          "maxDifference": 178
+        },
+        {
+          "size": 255,
+          "changed": 283,
+          "outside": 0,
+          "maxDifference": 181
+        },
+        {
+          "size": 191,
+          "changed": 165,
+          "outside": 0,
+          "maxDifference": 178
+        }
+      ],
+      "mouth-small": [
+        {
+          "size": 299,
+          "changed": 47,
+          "outside": 0,
+          "maxDifference": 86
+        },
+        {
+          "size": 255,
+          "changed": 37,
+          "outside": 0,
+          "maxDifference": 85
+        },
+        {
+          "size": 191,
+          "changed": 23,
+          "outside": 0,
+          "maxDifference": 69
+        }
+      ],
+      "mouth-wide": [
+        {
+          "size": 299,
+          "changed": 68,
+          "outside": 0,
+          "maxDifference": 125
+        },
+        {
+          "size": 255,
+          "changed": 48,
+          "outside": 0,
+          "maxDifference": 121
+        },
+        {
+          "size": 191,
+          "changed": 29,
+          "outside": 0,
+          "maxDifference": 121
+        }
+      ]
+    },
+    "identicalOnReplay": {
+      "blink": true,
+      "mouth-small": true,
+      "mouth-wide": true
+    }
+  },
+  "cadence": {
+    "intervals": 192,
+    "medianMs": 16.700000002980232,
+    "p95Ms": 16.799999997019768,
+    "maxMs": 16.899999991059303
+  },
+  "idleMotion": [
+    {
+      "size": 299,
+      "samples": 62,
+      "crownTravelEstimatePx": 0.5661603428002246,
+      "leftSoleRows": [
+        333,
+        333
+      ],
+      "rightSoleRows": [
+        333,
+        333
+      ]
+    },
+    {
+      "size": 255,
+      "samples": 62,
+      "crownTravelEstimatePx": 0.5069137627305969,
+      "leftSoleRows": [
+        333,
+        333
+      ],
+      "rightSoleRows": [
+        333,
+        333
+      ]
+    },
+    {
+      "size": 191,
+      "samples": 62,
+      "crownTravelEstimatePx": 0.42915993467527924,
+      "leftSoleRows": [
+        333,
+        333
+      ],
+      "rightSoleRows": [
+        333,
+        333
+      ]
+    }
+  ],
+  "liveTransitions": [
+    {
+      "t": 5,
+      "frame": "neutral"
+    },
+    {
+      "t": 904,
+      "frame": "blink"
+    },
+    {
+      "t": 1021,
+      "frame": "neutral"
+    },
+    {
+      "t": 1705,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 1838,
+      "frame": "mouth-wide"
+    },
+    {
+      "t": 2021,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 2121,
+      "frame": "neutral"
+    },
+    {
+      "t": 2504,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 2621,
+      "frame": "mouth-wide"
+    },
+    {
+      "t": 2754,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 2871,
+      "frame": "neutral"
+    },
+    {
+      "t": 5954,
+      "frame": "blink"
+    },
+    {
+      "t": 6054,
+      "frame": "neutral"
+    },
+    {
+      "t": 7104,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 7237,
+      "frame": "mouth-wide"
+    },
+    {
+      "t": 7421,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 7521,
+      "frame": "neutral"
+    },
+    {
+      "t": 7904,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 8021,
+      "frame": "mouth-wide"
+    },
+    {
+      "t": 8154,
+      "frame": "mouth-small"
+    },
+    {
+      "t": 8271,
+      "frame": "neutral"
+    },
+    {
+      "t": 9871,
+      "frame": "blink"
+    },
+    {
+      "t": 10004,
+      "frame": "neutral"
+    }
+  ],
+  "playback": {
+    "presentedFrames": 359,
+    "lastTimestamp": 11.961,
+    "edgeRanges": [
+      {
+        "left": [
+          64,
+          65
+        ],
+        "right": [
+          196,
+          197
+        ],
+        "bottom": [
+          381,
+          381
+        ],
+        "top": [
+          82,
+          82
+        ],
+        "leftSole": [
+          381,
+          381
+        ],
+        "rightSole": [
+          381,
+          381
+        ]
+      },
+      {
+        "left": [
+          336,
+          336
+        ],
+        "right": [
+          447,
+          447
+        ],
+        "bottom": [
+          381,
+          381
+        ],
+        "top": [
+          124,
+          126
+        ],
+        "leftSole": [
+          381,
+          381
+        ],
+        "rightSole": [
+          381,
+          381
+        ]
+      },
+      {
+        "left": [
+          610,
+          611
+        ],
+        "right": [
+          694,
+          695
+        ],
+        "bottom": [
+          381,
+          381
+        ],
+        "top": [
+          190,
+          190
+        ],
+        "leftSole": [
+          381,
+          381
+        ],
+        "rightSole": [
+          381,
+          381
+        ]
+      }
+    ]
+  },
+  "controls": "Pause holds time, resume reaches the end, replay restarts, narrow layout fits, reduced motion starts paused."
+}

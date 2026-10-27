@@ -1,0 +1,164 @@
+{
+  "coordinates": "Native pixel centres, origin at top left. Angles in degrees, clockwise positive in image space. Relative wrist, then elbow, then shoulder transforms.",
+  "anchors": {
+    "shoulder": [
+      658,
+      563
+    ],
+    "elbow": [
+      679,
+      752
+    ],
+    "wrist": [
+      727,
+      968
+    ]
+  },
+  "studies": {
+    "neutral": [
+      0,
+      0,
+      0
+    ],
+    "release": [
+      -7,
+      -14,
+      0
+    ],
+    "raised": [
+      -26,
+      -105,
+      8
+    ]
+  },
+  "drawOrder": [
+    "fixed",
+    "hair",
+    "side",
+    "hip",
+    "contact",
+    "cap",
+    "elbow",
+    "upper",
+    "shirt",
+    "wrist",
+    "hand",
+    "lower"
+  ],
+  "parts": {
+    "upper": {
+      "left": 628,
+      "top": 546,
+      "file": "components/upper-sleeve.png",
+      "width": 94,
+      "height": 207,
+      "pixels": 9757
+    },
+    "lower": {
+      "left": 631,
+      "top": 731,
+      "file": "components/forearm-cuff.png",
+      "width": 138,
+      "height": 246,
+      "pixels": 23411
+    },
+    "hand": {
+      "left": 697,
+      "top": 965,
+      "file": "components/resting-hand.png",
+      "width": 69,
+      "height": 138,
+      "pixels": 7251
+    },
+    "hair": {
+      "left": 628,
+      "top": 546,
+      "file": "hidden/rear-lock.png",
+      "width": 100,
+      "height": 240,
+      "pixels": 13599
+    },
+    "side": {
+      "left": 621,
+      "top": 546,
+      "file": "hidden/blouse-side.png",
+      "width": 65,
+      "height": 272,
+      "pixels": 4091
+    },
+    "hip": {
+      "left": 622,
+      "top": 816,
+      "file": "hidden/hip-edge.png",
+      "width": 39,
+      "height": 95,
+      "pixels": 183
+    },
+    "contact": {
+      "left": 621,
+      "top": 752,
+      "file": "components/neutral-contact-shadow.png",
+      "width": 27,
+      "height": 127,
+      "pixels": 823
+    },
+    "cap": {
+      "left": 628,
+      "top": 543,
+      "file": "hidden/shoulder-cap.png",
+      "width": 41,
+      "height": 61,
+      "pixels": 1618
+    },
+    "elbow": {
+      "left": 633,
+      "top": 731,
+      "file": "hidden/elbow-underlap.png",
+      "width": 93,
+      "height": 68,
+      "pixels": 4975
+    },
+    "wrist": {
+      "left": 702,
+      "top": 945,
+      "file": "hidden/wrist-under-cuff.png",
+      "width": 49,
+      "height": 31,
+      "pixels": 962
+    },
+    "fixed": {
+      "left": 192,
+      "top": 64,
+      "width": 635,
+      "height": 1446,
+      "pixels": 504661
+    },
+    "shirt": {
+      "left": 350,
+      "top": 479,
+      "width": 319,
+      "height": 341,
+      "pixels": 78627
+    }
+  },
+  "sources": {
+    "../m1.2a-full-body-mom/selected/B.png": "003dd4820d9842cf751013626133706cd1916123d9af999e4c9d0e1b82af45d0",
+    "../m1.2b0-full-body-layer-preparation/composite.png": "efc169afe117107a5953392aeb84f6d1565d7dbdab0591d75782d81ecafee2c5"
+  },
+  "stats": {
+    "rgbaPixels": 0,
+    "channels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "maximumDifference": 0,
+    "missingOwnership": 0,
+    "duplicateOwnership": 0,
+    "missingAlpha": 0,
+    "addedAlpha": 0,
+    "visibleHiddenSamples": 0,
+    "visibleSourcePixels": 624530
+  }
+}

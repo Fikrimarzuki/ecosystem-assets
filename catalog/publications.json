@@ -1,0 +1,1082 @@
+{
+  "schemaVersion": 1,
+  "approved": [],
+  "showcases": [
+    {
+      "projectId": "cv",
+      "slug": "icon",
+      "title": "CV Icon",
+      "description": "A mint-to-teal M on a deep navy tile: the identity of the CV site and the first icon of the Group 1 family.",
+      "category": "branding",
+      "tags": [
+        "identity",
+        "icon",
+        "group 1",
+        "mint"
+      ],
+      "stage": "current",
+      "history": [
+        {
+          "label": "Group 1 family",
+          "note": "Drawn from scratch as a clean SVG master for the Group 1 family, then exported to PNG, ICO and PWA sizes."
+        },
+        {
+          "label": "A2.3b.1",
+          "note": "Integrated asymmetric M (variant A) selected over a minimal M with a diagonal slit (variant B)."
+        },
+        {
+          "label": "A2.3b.2",
+          "note": "Variant A refined (wedge trimmed, glyph lifted) and promoted to production."
+        },
+        {
+          "label": "A3.1d",
+          "note": "Optical-balance refinement: the left stem widened by 4 units and promoted as the current production icon."
+        }
+      ],
+      "originals": [
+        {
+          "key": "svg-master",
+          "assetId": "file:projects/cv/branding/source/icon.svg",
+          "label": "SVG master"
+        },
+        {
+          "key": "svg-tile",
+          "assetId": "file:projects/cv/branding/source/tile.svg",
+          "label": "SVG tile"
+        }
+      ],
+      "showcaseApproval": {
+        "approvedBy": "Fikri Marzuki",
+        "approvedOn": "2026-11-22"
+      },
+      "media": [
+        {
+          "key": "contact-sheet",
+          "assetId": "file:projects/cv/branding/previews/contact-sheet-public.png",
+          "caption": "Contact sheet: sizes on light and dark, browser tab, home screen and the Group 1 family",
+          "approval": {
+            "sha256": "06e87960e280777e91abc1e5a0953d24477cd38aa0df412c671b3eb3580ab739",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        }
+      ],
+      "relatedShowcaseIds": [
+        "cv/icon-design-history"
+      ],
+      "downloads": []
+    },
+    {
+      "projectId": "playground",
+      "slug": "icon",
+      "title": "Playground Icon",
+      "description": "A purple play-button P on a dark tile, drawn for the Playground experiments site in the Group 1 family.",
+      "category": "branding",
+      "tags": [
+        "identity",
+        "icon",
+        "group 1",
+        "purple"
+      ],
+      "stage": "current",
+      "history": [
+        {
+          "label": "Group 1 family",
+          "note": "Drawn from scratch as a clean SVG master for the Group 1 family, then exported to PNG, ICO and PWA sizes."
+        }
+      ],
+      "originals": [
+        {
+          "key": "svg-master",
+          "assetId": "file:projects/playground/branding/source/icon.svg",
+          "label": "SVG master"
+        },
+        {
+          "key": "svg-tile",
+          "assetId": "file:projects/playground/branding/source/tile.svg",
+          "label": "SVG tile"
+        }
+      ],
+      "showcaseApproval": {
+        "approvedBy": "Fikri Marzuki",
+        "approvedOn": "2026-11-22"
+      },
+      "media": [
+        {
+          "key": "contact-sheet",
+          "assetId": "file:projects/playground/branding/previews/contact-sheet-public.png",
+          "caption": "Contact sheet: sizes on light and dark, browser tab, home screen and the Group 1 family",
+          "approval": {
+            "sha256": "a1c9f87cd6e260023c129894ebd05318607746fb75df66426e0f5785416ae463",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        }
+      ],
+      "downloads": []
+    },
+    {
+      "projectId": "support",
+      "slug": "icon",
+      "title": "Support Icon",
+      "description": "A blue speech-bubble F on a navy tile for the Support site, part of the Group 1 family.",
+      "category": "branding",
+      "tags": [
+        "identity",
+        "icon",
+        "group 1",
+        "cyan"
+      ],
+      "stage": "current",
+      "history": [
+        {
+          "label": "Group 1 family",
+          "note": "Drawn from scratch as a clean SVG master for the Group 1 family, then exported to PNG, ICO and PWA sizes."
+        }
+      ],
+      "originals": [
+        {
+          "key": "svg-master",
+          "assetId": "file:projects/support/branding/source/icon.svg",
+          "label": "SVG master"
+        },
+        {
+          "key": "svg-tile",
+          "assetId": "file:projects/support/branding/source/tile.svg",
+          "label": "SVG tile"
+        }
+      ],
+      "showcaseApproval": {
+        "approvedBy": "Fikri Marzuki",
+        "approvedOn": "2026-11-22"
+      },
+      "media": [
+        {
+          "key": "contact-sheet",
+          "assetId": "file:projects/support/branding/previews/contact-sheet-public.png",
+          "caption": "Contact sheet: sizes on light and dark, browser tab, home screen and the Group 1 family",
+          "approval": {
+            "sha256": "5cd509a59f5b7b43311b3540ecc0f716b4b4c916ea39e716def90dff6ae5f066",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        }
+      ],
+      "downloads": []
+    },
+    {
+      "projectId": "projects",
+      "slug": "icon",
+      "title": "Projects Icon",
+      "description": "A mint and green faceted P on a dark tile for the Projects index, part of the Group 1 family.",
+      "category": "branding",
+      "tags": [
+        "identity",
+        "icon",
+        "group 1",
+        "green"
+      ],
+      "stage": "current",
+      "history": [
+        {
+          "label": "Group 1 family",
+          "note": "Drawn from scratch as a clean SVG master for the Group 1 family, then exported to PNG, ICO and PWA sizes."
+        }
+      ],
+      "originals": [
+        {
+          "key": "svg-master",
+          "assetId": "file:projects/projects/branding/source/icon.svg",
+          "label": "SVG master"
+        },
+        {
+          "key": "svg-tile",
+          "assetId": "file:projects/projects/branding/source/tile.svg",
+          "label": "SVG tile"
+        }
+      ],
+      "showcaseApproval": {
+        "approvedBy": "Fikri Marzuki",
+        "approvedOn": "2026-11-22"
+      },
+      "media": [
+        {
+          "key": "contact-sheet",
+          "assetId": "file:projects/projects/branding/previews/contact-sheet-public.png",
+          "caption": "Contact sheet: sizes on light and dark, browser tab, home screen and the Group 1 family",
+          "approval": {
+            "sha256": "7a0f8faf6bffb857c22db5e471d04c3d9f83e858f22de4f39076360b869a76bb",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        }
+      ],
+      "downloads": []
+    },
+    {
+      "projectId": "tools",
+      "slug": "icon",
+      "title": "Tools Icon",
+      "description": "A gold T-shaped tool mark on a dark tile for the Tools collection, part of the Group 1 family.",
+      "category": "branding",
+      "tags": [
+        "identity",
+        "icon",
+        "group 1",
+        "gold"
+      ],
+      "stage": "current",
+      "history": [
+        {
+          "label": "Group 1 family",
+          "note": "Drawn from scratch as a clean SVG master for the Group 1 family, then exported to PNG, ICO and PWA sizes."
+        }
+      ],
+      "originals": [
+        {
+          "key": "svg-master",
+          "assetId": "file:projects/tools/branding/source/icon.svg",
+          "label": "SVG master"
+        },
+        {
+          "key": "svg-tile",
+          "assetId": "file:projects/tools/branding/source/tile.svg",
+          "label": "SVG tile"
+        }
+      ],
+      "showcaseApproval": {
+        "approvedBy": "Fikri Marzuki",
+        "approvedOn": "2026-11-22"
+      },
+      "media": [
+        {
+          "key": "contact-sheet",
+          "assetId": "file:projects/tools/branding/previews/contact-sheet-public.png",
+          "caption": "Contact sheet: sizes on light and dark, browser tab, home screen and the Group 1 family",
+          "approval": {
+            "sha256": "5c8f1a4a80b4358e3ace6a219f57b2b7012a45b0cad912d4838d660082dcbca8",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        }
+      ],
+      "downloads": []
+    },
+    {
+      "projectId": "configEcosystem",
+      "slug": "icon",
+      "title": "Config Ecosystem Icon",
+      "description": "A teal hexagonal C mark on a dark tile for the Config Ecosystem registry, part of the Group 1 family.",
+      "category": "branding",
+      "tags": [
+        "identity",
+        "icon",
+        "group 1",
+        "teal"
+      ],
+      "stage": "current",
+      "history": [
+        {
+          "label": "Group 1 family",
+          "note": "Drawn from scratch as a clean SVG master for the Group 1 family, then exported to PNG, ICO and PWA sizes."
+        }
+      ],
+      "originals": [
+        {
+          "key": "svg-master",
+          "assetId": "file:projects/configEcosystem/branding/source/icon.svg",
+          "label": "SVG master"
+        },
+        {
+          "key": "svg-tile",
+          "assetId": "file:projects/configEcosystem/branding/source/tile.svg",
+          "label": "SVG tile"
+        }
+      ],
+      "showcaseApproval": {
+        "approvedBy": "Fikri Marzuki",
+        "approvedOn": "2026-11-22"
+      },
+      "media": [
+        {
+          "key": "contact-sheet",
+          "assetId": "file:projects/configEcosystem/branding/previews/contact-sheet-public.png",
+          "caption": "Contact sheet: sizes on light and dark, browser tab, home screen and the Group 1 family",
+          "approval": {
+            "sha256": "21714608bd62d120d5dd6614373a7bb1db551ee286dd984fe08997d9968fe4bb",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        }
+      ],
+      "downloads": []
+    },
+    {
+      "projectId": "devtools",
+      "slug": "icon",
+      "title": "DevTools Icon",
+      "description": "A blue D with code brackets on a navy tile for DevTools, part of the Group 1 family.",
+      "category": "branding",
+      "tags": [
+        "identity",
+        "icon",
+        "group 1",
+        "blue"
+      ],
+      "stage": "current",
+      "history": [
+        {
+          "label": "Group 1 family",
+          "note": "Drawn from scratch as a clean SVG master for the Group 1 family, then exported to PNG, ICO and PWA sizes."
+        }
+      ],
+      "originals": [
+        {
+          "key": "svg-master",
+          "assetId": "file:projects/devtools/branding/source/icon.svg",
+          "label": "SVG master"
+        },
+        {
+          "key": "svg-tile",
+          "assetId": "file:projects/devtools/branding/source/tile.svg",
+          "label": "SVG tile"
+        }
+      ],
+      "showcaseApproval": {
+        "approvedBy": "Fikri Marzuki",
+        "approvedOn": "2026-11-22"
+      },
+      "media": [
+        {
+          "key": "contact-sheet",
+          "assetId": "file:projects/devtools/branding/previews/contact-sheet-public.png",
+          "caption": "Contact sheet: sizes on light and dark, browser tab, home screen and the Group 1 family",
+          "approval": {
+            "sha256": "7945681cf9c5c426a4f3fb9f21493c45172fb37c9f0d9b6b5d3f9460ee94abc5",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        }
+      ],
+      "downloads": []
+    },
+    {
+      "projectId": "cv",
+      "slug": "icon-design-history",
+      "title": "CV Icon Design History",
+      "category": "branding",
+      "stage": "previous-version",
+      "description": "The decisions behind the CV mark: the reviewed variants and the optical-balance comparison that led to the current production icon.",
+      "tags": [
+        "identity",
+        "design history",
+        "comparison"
+      ],
+      "history": [
+        {
+          "label": "A2.3b.1",
+          "note": "Variant comparison sheet. It shows the pre-refinement icon as the then-current version."
+        },
+        {
+          "label": "A3.1c",
+          "note": "Optical-balance comparison: the production icon of that time (A) beside the approved candidate (B). A static record of the decision."
+        }
+      ],
+      "originals": [
+        {
+          "key": "original-m",
+          "assetId": "file:projects/cv/branding/concepts/original-m/source/icon.svg",
+          "label": "Original M pilot (SVG)"
+        },
+        {
+          "key": "variant-a",
+          "assetId": "file:projects/cv/branding/concepts/variant-a/source/icon.svg",
+          "label": "Variant A (SVG)"
+        },
+        {
+          "key": "variant-b",
+          "assetId": "file:projects/cv/branding/concepts/variant-b/source/icon.svg",
+          "label": "Variant B, rejected (SVG)"
+        },
+        {
+          "key": "pre-optical-balance",
+          "assetId": "file:projects/cv/branding/concepts/pre-optical-balance/source/icon.svg",
+          "label": "Pre-optical-balance production (SVG)"
+        }
+      ],
+      "showcaseApproval": {
+        "approvedBy": "Fikri Marzuki",
+        "approvedOn": "2026-11-22"
+      },
+      "media": [
+        {
+          "key": "variant-comparison",
+          "assetId": "file:projects/cv/branding/previews/variant-comparison.png",
+          "caption": "A2.3b.1 variant comparison",
+          "approval": {
+            "sha256": "f5cc3a90c7ac7e198bdbc996cdba03d9621678bbf3be359d90d129780a20bcb8",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        },
+        {
+          "key": "optical-balance",
+          "assetId": "file:projects/cv/branding/previews/optical-balance-comparison.png",
+          "caption": "A3.1c optical-balance comparison",
+          "approval": {
+            "sha256": "fedec8e17874e132a14fd3b86937abd6c129ea34a162566c8d4001de617cc6ea",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        }
+      ],
+      "relatedShowcaseIds": [
+        "cv/icon"
+      ],
+      "downloads": []
+    },
+    {
+      "projectId": "links",
+      "slug": "brand-identity",
+      "title": "Links Brand Identity",
+      "category": "branding",
+      "description": "A marigold hub joined to three destinations a quarter circle apart, on a Signal blue tile. The silhouette also reads as an L.",
+      "tags": [
+        "identity",
+        "icon",
+        "wordmark"
+      ],
+      "history": [
+        {
+          "label": "M1.5",
+          "note": "Candidate identity prepared: icon set, wordmark, lockups and social image. Recorded as awaiting owner approval.",
+          "date": "2026-10-30"
+        },
+        {
+          "label": "Concepts",
+          "note": "Three directions explored and compared on one sheet: Network hub, chosen; Chain L, rejected; Stacked list, rejected."
+        }
+      ],
+      "originals": [
+        {
+          "key": "svg-master",
+          "assetId": "file:projects/links/branding/source/icon.svg",
+          "label": "SVG master"
+        },
+        {
+          "key": "wordmark",
+          "assetId": "file:projects/links/logo/source/wordmark.svg",
+          "label": "SVG wordmark"
+        },
+        {
+          "key": "concept-network-hub",
+          "assetId": "file:projects/links/branding/concepts/network-hub-v01.svg",
+          "label": "Concept: Network hub, chosen"
+        },
+        {
+          "key": "concept-chain-l",
+          "assetId": "file:projects/links/branding/concepts/chain-l-v01.svg",
+          "label": "Concept: Chain L, rejected"
+        },
+        {
+          "key": "concept-stacked-list",
+          "assetId": "file:projects/links/branding/concepts/stacked-list-v01.svg",
+          "label": "Concept: Stacked list, rejected"
+        }
+      ],
+      "stage": "candidate",
+      "showcaseApproval": {
+        "approvedBy": "Fikri Marzuki",
+        "approvedOn": "2026-11-22"
+      },
+      "media": [
+        {
+          "key": "contact-sheet",
+          "assetId": "file:projects/links/branding/previews/contact-sheet-public.png",
+          "caption": "Contact sheet: sizes on light and dark, browser tab, home screen and the Group 1 family",
+          "approval": {
+            "sha256": "e1b3148ed2aec554344c19685af26a14f58482143ff6f761332bfde889a32ef8",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        },
+        {
+          "key": "concepts",
+          "assetId": "file:projects/links/branding/previews/concepts-v01.png",
+          "caption": "Concept exploration v01",
+          "approval": {
+            "sha256": "0a8e8b65a829fdb87a303fdb5481396a04825c889f068fc3118f21ba60879698",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        }
+      ],
+      "downloads": []
+    },
+    {
+      "projectId": "templates",
+      "slug": "brand-identity",
+      "title": "Templates Brand Identity",
+      "category": "branding",
+      "description": "Five rounded swatch blades fanned from one pivot like a designer's fan deck, on an aubergine tile: the app's own mark made into a production icon.",
+      "tags": [
+        "identity",
+        "icon",
+        "wordmark"
+      ],
+      "history": [
+        {
+          "label": "M1.3",
+          "note": "Candidate identity prepared: icon set, wordmark, lockups and social image. Recorded as awaiting owner approval.",
+          "date": "2026-10-30"
+        },
+        {
+          "label": "Concepts",
+          "note": "Three directions explored and compared on one sheet: Swatch fan, chosen; Layout grid, rejected; Swatch T, rejected."
+        }
+      ],
+      "originals": [
+        {
+          "key": "svg-master",
+          "assetId": "file:projects/templates/branding/source/icon.svg",
+          "label": "SVG master"
+        },
+        {
+          "key": "wordmark",
+          "assetId": "file:projects/templates/logo/source/wordmark.svg",
+          "label": "SVG wordmark"
+        },
+        {
+          "key": "concept-swatch-fan",
+          "assetId": "file:projects/templates/branding/concepts/swatch-fan-v01.svg",
+          "label": "Concept: Swatch fan, chosen"
+        },
+        {
+          "key": "concept-layout-grid",
+          "assetId": "file:projects/templates/branding/concepts/layout-grid-v01.svg",
+          "label": "Concept: Layout grid, rejected"
+        },
+        {
+          "key": "concept-swatch-t",
+          "assetId": "file:projects/templates/branding/concepts/swatch-t-v01.svg",
+          "label": "Concept: Swatch T, rejected"
+        }
+      ],
+      "stage": "candidate",
+      "showcaseApproval": {
+        "approvedBy": "Fikri Marzuki",
+        "approvedOn": "2026-11-22"
+      },
+      "media": [
+        {
+          "key": "contact-sheet",
+          "assetId": "file:projects/templates/branding/previews/contact-sheet-public.png",
+          "caption": "Contact sheet: sizes on light and dark, browser tab, home screen and the Group 1 family",
+          "approval": {
+            "sha256": "0b205fa357249d550edd9f922788f7dbe782b83da58b3caceb50c842fd515f54",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        },
+        {
+          "key": "concepts",
+          "assetId": "file:projects/templates/branding/previews/concepts-v01.png",
+          "caption": "Concept exploration v01",
+          "approval": {
+            "sha256": "aed1ce846927f4d15bbb574d481f4a389547e4377feb8c3e48793b4c36f490fa",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        }
+      ],
+      "downloads": []
+    },
+    {
+      "projectId": "gateway",
+      "slug": "games-planet",
+      "title": "Games Planet: Hybrid Game Kingdom",
+      "category": "environment",
+      "stage": "milestone",
+      "description": "A rounded low-poly fantasy world: a castle crowning the top, an arcade village on the sunny slope, a portal plaza at the front, forests, a winding road, cliffs and floating rocks.",
+      "tags": [
+        "3D",
+        "Blender",
+        "low-poly",
+        "planet",
+        "fantasy"
+      ],
+      "history": [
+        {
+          "label": "M8.9b.3a",
+          "note": "Direction approved: Hybrid Game Kingdom, fantasy adventure with a playful arcade.",
+          "date": "2026-10-23"
+        },
+        {
+          "label": "M8.9b.3b",
+          "note": "v2 refinement: royal-blue castle roofs and banners, a magical glade on the far side, a rune-lit portal plaza and restrained arcade details. v1 is kept as the rollback reference.",
+          "date": "2026-10-23"
+        }
+      ],
+      "originals": [
+        {
+          "key": "blend",
+          "assetId": "file:projects/gateway/planets/games/games-v2.blend",
+          "label": "Blender scene v2"
+        },
+        {
+          "key": "glb",
+          "assetId": "file:projects/gateway/planets/games/exports/games-v2.glb",
+          "label": "glTF binary v2"
+        }
+      ],
+      "showcaseApproval": {
+        "approvedBy": "Fikri Marzuki",
+        "approvedOn": "2026-11-22"
+      },
+      "media": [
+        {
+          "key": "three-quarter",
+          "assetId": "file:projects/gateway/planets/games/references/games-v2-three-quarter.png",
+          "caption": "v2, three-quarter view",
+          "approval": {
+            "sha256": "17d829cf9c4e8b5ee1a16b21c3be052957212467ae5fec27e16386bcb73d7ebf",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        },
+        {
+          "key": "castle",
+          "assetId": "file:projects/gateway/planets/games/references/games-v2-landmark-castle.png",
+          "caption": "v2, the kingdom castle",
+          "approval": {
+            "sha256": "891930a531fb6843a9873aa78d5c2bef46c4ab14be7ccdd62b12122a62f9e1f7",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        },
+        {
+          "key": "opposite",
+          "assetId": "file:projects/gateway/planets/games/references/games-v2-opposite.png",
+          "caption": "v2, the far side",
+          "approval": {
+            "sha256": "a1c1099fd29fae8b8626274bdd51afbf7f8293a5602317183ce2d373dc0f05a8",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        }
+      ],
+      "relatedShowcaseIds": [
+        "gateway/games-planet-v1"
+      ],
+      "downloads": []
+    },
+    {
+      "projectId": "gateway",
+      "slug": "games-planet-v1",
+      "title": "Games Planet v1",
+      "category": "environment",
+      "stage": "previous-version",
+      "description": "The first build of the Hybrid Game Kingdom, kept as the rollback reference for v2.",
+      "tags": [
+        "3D",
+        "Blender",
+        "low-poly",
+        "planet"
+      ],
+      "history": [
+        {
+          "label": "M8.9b.3a",
+          "note": "First Hybrid Game Kingdom build.",
+          "date": "2026-10-23"
+        }
+      ],
+      "originals": [
+        {
+          "key": "blend",
+          "assetId": "file:projects/gateway/planets/games/games-v1.blend",
+          "label": "Blender scene v1"
+        },
+        {
+          "key": "glb",
+          "assetId": "file:projects/gateway/planets/games/exports/games-v1.glb",
+          "label": "glTF binary v1"
+        }
+      ],
+      "showcaseApproval": {
+        "approvedBy": "Fikri Marzuki",
+        "approvedOn": "2026-11-22"
+      },
+      "media": [
+        {
+          "key": "three-quarter",
+          "assetId": "file:projects/gateway/planets/games/references/games-v1-three-quarter.png",
+          "caption": "v1, three-quarter view",
+          "approval": {
+            "sha256": "d0f7c5579f4b07cee665bb9303b222d1a40789e48ca05c416f00690faeaa69d1",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        },
+        {
+          "key": "castle",
+          "assetId": "file:projects/gateway/planets/games/references/games-v1-landmark-castle.png",
+          "caption": "v1, the castle",
+          "approval": {
+            "sha256": "d2a3184f589d607c4460999830371053271bd0c15b725bb21b939adf1d34deef",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        },
+        {
+          "key": "opposite",
+          "assetId": "file:projects/gateway/planets/games/references/games-v1-opposite.png",
+          "caption": "v1, the far side",
+          "approval": {
+            "sha256": "066256e4831014b99017151326223aede03871fe1f7ff706cd9039c8399dd1df",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        }
+      ],
+      "relatedShowcaseIds": [
+        "gateway/games-planet"
+      ],
+      "downloads": []
+    },
+    {
+      "projectId": "gateway",
+      "slug": "products-planet",
+      "title": "Products Planet: Orbital Product City",
+      "category": "environment",
+      "stage": "experimental",
+      "description": "An optimistic futuristic city world: a signature spire, pavilions, an atrium, a card arena, a logistics depot and a tilted orbital ring.",
+      "tags": [
+        "3D",
+        "Blender",
+        "low-poly",
+        "planet",
+        "city"
+      ],
+      "history": [
+        {
+          "label": "M8.9b.5a",
+          "note": "Prototype only. Not staged or integrated; the live Products world was still the procedural island.",
+          "date": "2026-10-23"
+        }
+      ],
+      "originals": [
+        {
+          "key": "blend",
+          "assetId": "file:projects/gateway/planets/products/products-v1.blend",
+          "label": "Blender scene v1"
+        },
+        {
+          "key": "glb",
+          "assetId": "file:projects/gateway/planets/products/exports/products-v1.glb",
+          "label": "glTF binary v1"
+        }
+      ],
+      "showcaseApproval": {
+        "approvedBy": "Fikri Marzuki",
+        "approvedOn": "2026-11-22"
+      },
+      "media": [
+        {
+          "key": "three-quarter",
+          "assetId": "file:projects/gateway/planets/products/references/products-v1-three-quarter.png",
+          "caption": "Three-quarter view",
+          "approval": {
+            "sha256": "2a24027d85c6c40ecd58f470196a42bcdb94a344c2377ad29d2c23c4f392aa04",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        },
+        {
+          "key": "spire",
+          "assetId": "file:projects/gateway/planets/products/references/products-v1-landmark-spire.png",
+          "caption": "The signature spire",
+          "approval": {
+            "sha256": "631501e46e3c78c5579d618c91d72a005ca8d5b0f50c1572f30314f6bca5c42c",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        },
+        {
+          "key": "opposite",
+          "assetId": "file:projects/gateway/planets/products/references/products-v1-opposite.png",
+          "caption": "The far side",
+          "approval": {
+            "sha256": "9794f267f55d9f3d0d65327c1a651095af3f89731332112b29c47977dbbecf73",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        }
+      ],
+      "relatedShowcaseIds": [
+        "gateway/tools-planet"
+      ],
+      "downloads": []
+    },
+    {
+      "projectId": "gateway",
+      "slug": "tools-planet",
+      "title": "Tools Planet: The Mechanical Workshop",
+      "category": "environment",
+      "stage": "experimental",
+      "description": "Floating industrial fantasy: six riveted platforms with a lens-turret workshop, a forge, a replicator bay and a control tower.",
+      "tags": [
+        "3D",
+        "Blender",
+        "low-poly",
+        "planet",
+        "workshop"
+      ],
+      "history": [
+        {
+          "label": "M8.9b.4a",
+          "note": "Prototype only. Not staged or integrated; the live Tools world was still the procedural island.",
+          "date": "2026-10-23"
+        }
+      ],
+      "originals": [
+        {
+          "key": "blend",
+          "assetId": "file:projects/gateway/planets/tools/tools-v1.blend",
+          "label": "Blender scene v1"
+        },
+        {
+          "key": "glb",
+          "assetId": "file:projects/gateway/planets/tools/exports/tools-v1.glb",
+          "label": "glTF binary v1"
+        }
+      ],
+      "showcaseApproval": {
+        "approvedBy": "Fikri Marzuki",
+        "approvedOn": "2026-11-22"
+      },
+      "media": [
+        {
+          "key": "three-quarter",
+          "assetId": "file:projects/gateway/planets/tools/references/tools-v1-three-quarter.png",
+          "caption": "Three-quarter view",
+          "approval": {
+            "sha256": "37c6f4236cdbfc9fd0a1c0f66b8eaf366d82eb2d57ce079450317fd80a60fe6a",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        },
+        {
+          "key": "workshop",
+          "assetId": "file:projects/gateway/planets/tools/references/tools-v1-landmark-workshop.png",
+          "caption": "The workshop landmark",
+          "approval": {
+            "sha256": "7b155f8c97fc543db791a7e7c8d46c342cdd206995183acae0e556bc9570e124",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        },
+        {
+          "key": "opposite",
+          "assetId": "file:projects/gateway/planets/tools/references/tools-v1-opposite.png",
+          "caption": "The far side",
+          "approval": {
+            "sha256": "664ed6f761abde47ee29a2057a2a27aefb1419c3c7dcc0ae786830d4fcfc1c6f",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        }
+      ],
+      "relatedShowcaseIds": [
+        "gateway/products-planet"
+      ],
+      "downloads": []
+    },
+    {
+      "projectId": "gateway",
+      "slug": "learning-planet",
+      "title": "Learning Planet: Academy Town",
+      "category": "environment",
+      "stage": "milestone",
+      "description": "A tidy academy town world, shown in three successive builds from the same Blender workbench camera.",
+      "tags": [
+        "3D",
+        "Blender",
+        "low-poly",
+        "planet",
+        "town"
+      ],
+      "history": [
+        {
+          "label": "Iterations",
+          "note": "Three builds are kept side by side: the first version, v2 and v3, each with its Blender scene and glTF export."
+        }
+      ],
+      "originals": [
+        {
+          "key": "blend-v3",
+          "assetId": "file:projects/gateway/planets/learning/learning-v3.blend",
+          "label": "Blender scene v3"
+        },
+        {
+          "key": "glb-v3",
+          "assetId": "file:projects/gateway/planets/learning/exports/learning-v3.glb",
+          "label": "glTF binary v3"
+        },
+        {
+          "key": "blend-v2",
+          "assetId": "file:projects/gateway/planets/learning/learning-v2.blend",
+          "label": "Blender scene v2"
+        },
+        {
+          "key": "blend-v1",
+          "assetId": "file:projects/gateway/planets/learning/learning.blend",
+          "label": "Blender scene, first version"
+        }
+      ],
+      "showcaseApproval": {
+        "approvedBy": "Fikri Marzuki",
+        "approvedOn": "2026-11-22"
+      },
+      "media": [
+        {
+          "key": "v3",
+          "assetId": "file:projects/gateway/planets/learning/references/blender-workbench-front-v3.png",
+          "caption": "v3, workbench front view",
+          "approval": {
+            "sha256": "e9b75246c910cacd89369137aafb7e9c91a16758034ce285277f5f9930864ba7",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        },
+        {
+          "key": "v2",
+          "assetId": "file:projects/gateway/planets/learning/references/blender-workbench-front-v2.png",
+          "caption": "v2, workbench front view",
+          "approval": {
+            "sha256": "999e41f4efa62c4afa0bc567dad98c36d6632b9b28bdf1e4a30ce85acc126e8c",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        },
+        {
+          "key": "v1",
+          "assetId": "file:projects/gateway/planets/learning/references/blender-workbench-front.png",
+          "caption": "First version, workbench front view",
+          "approval": {
+            "sha256": "ff00e424972f13d1e414e31f94333492a1e9a64ffa47df0ac3f10f12c98aabce",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        }
+      ],
+      "relatedShowcaseIds": [
+        "gateway/games-planet"
+      ],
+      "downloads": []
+    },
+    {
+      "projectId": "gateway",
+      "slug": "explorer-rocket",
+      "title": "Explorer Rocket",
+      "category": "environment",
+      "stage": "milestone",
+      "description": "The small spacecraft that carries visitors between Gateway worlds, modelled in Blender.",
+      "tags": [
+        "3D",
+        "Blender",
+        "spacecraft",
+        "low-poly"
+      ],
+      "history": [
+        {
+          "label": "v1",
+          "note": "First rocket build, rendered from the front three-quarter, side and engine rear."
+        }
+      ],
+      "originals": [
+        {
+          "key": "blend",
+          "assetId": "file:projects/gateway/spacecraft/explorer-rocket/explorer-rocket-v1.blend",
+          "label": "Blender scene v1"
+        },
+        {
+          "key": "glb",
+          "assetId": "file:projects/gateway/spacecraft/explorer-rocket/exports/explorer-rocket-v1.glb",
+          "label": "glTF binary v1"
+        }
+      ],
+      "showcaseApproval": {
+        "approvedBy": "Fikri Marzuki",
+        "approvedOn": "2026-11-22"
+      },
+      "media": [
+        {
+          "key": "front",
+          "assetId": "file:projects/gateway/spacecraft/explorer-rocket/references/explorer-rocket-v1-front-three-quarter.png",
+          "caption": "Front three-quarter",
+          "approval": {
+            "sha256": "cbb8030d209909936be1f10f589d30095810602792a0212c01e959586b61a47c",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        },
+        {
+          "key": "side",
+          "assetId": "file:projects/gateway/spacecraft/explorer-rocket/references/explorer-rocket-v1-side.png",
+          "caption": "Side",
+          "approval": {
+            "sha256": "40a66cf5d3eea3f92ec5ee4bca24aad31fe65f3e34f82ad8ad15754fadea7181",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        },
+        {
+          "key": "rear",
+          "assetId": "file:projects/gateway/spacecraft/explorer-rocket/references/explorer-rocket-v1-engine-rear.png",
+          "caption": "Engine rear",
+          "approval": {
+            "sha256": "0f714fcbff8d3cb1a64c775b23f88b083621b124dd7cc71cd1d7aeffd3f8983e",
+            "rightsStatus": "verified",
+            "approvedBy": "Fikri Marzuki",
+            "approvedOn": "2026-11-22"
+          }
+        }
+      ],
+      "relatedShowcaseIds": [
+        "gateway/games-planet",
+        "gateway/learning-planet"
+      ],
+      "downloads": []
+    }
+  ]
+}

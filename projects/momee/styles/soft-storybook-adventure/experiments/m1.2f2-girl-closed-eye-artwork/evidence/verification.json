@@ -1,0 +1,170 @@
+{
+  "upstreamPacketEntries": {
+    "m1.2d1-girl-shape-first-gouache": 15,
+    "m1.2d3-family-visual-checkpoint": 10,
+    "m1.2e1-boy-closed-eye-artwork": 12,
+    "m1.2f0-shared-family-facial-animation-contract": 19,
+    "m1.2f1-girl-facial-registration": 18
+  },
+  "bedroom": {
+    "path": "projects/momee/review/m1.0h/bedroom-composition-study-v2.room-only.@1x.png",
+    "sha256": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e"
+  },
+  "counts": {
+    "rgbChanged": 13560,
+    "alphaChanged": 0,
+    "outsideEyeMasks": 0,
+    "mouthChanges": 0,
+    "originalBrightCore": 2268,
+    "remainingBrightCore": 0
+  },
+  "changesByAnatomicalSide": {
+    "right": 7859,
+    "left": 5701
+  },
+  "canvas": [
+    1055,
+    1491
+  ],
+  "standing": [
+    136,
+    111,
+    873,
+    1400
+  ],
+  "sole": [
+    504.5,
+    1400
+  ],
+  "weightedDarkLidCenters": {
+    "right": [
+      476.49387755102043,
+      495.6118499012508
+    ],
+    "left": [
+      659.3152593429352,
+      472.31318836486867
+    ]
+  },
+  "measuredRiseDegrees": 7.2625962579606105,
+  "neutralRiseDegrees": 7.25875083647761,
+  "angleMethod": "Centroid weighted by 110 minus green channel for dark pixels below 110 inside each permitted eye. Angle runs from viewer-left to viewer-right.",
+  "sourceFileSHA256": {
+    "../m1.2d3-family-visual-checkpoint/selection.json": "7b7f89c3368321f820f32a421595c848a6a70658eb6568b6f2cdd69643df1bd2",
+    "../m1.2d1-girl-shape-first-gouache/originals/B.png": "3b62e4fd53aa34360abca199553c132a5b8b04e813167fdc3d42b6c5a4d0ad61",
+    "../m1.2f1-girl-facial-registration/neutral/registered.png": "d12177246a0de9b5c367fbc00ff3290db6dc34c7934a0eb1e17f231aaba32fc6",
+    "../m1.2f1-girl-facial-registration/evidence/registration.json": "2457d7e9ac3eb821b9b7167bb763b357e67b3f7a7d0dbd9f633c5cf56b1c15c1",
+    "../m1.2f1-girl-facial-registration/masks/right.png": "2047bbc41d94e2a547c219b14ea311bee592d783ba4a900817a7be15ba4555c0",
+    "../m1.2f1-girl-facial-registration/masks/left.png": "82661bff0400aed435b18c37056cbc2121c3f8c9624e422b48dfc334e883ab9d",
+    "../m1.2f1-girl-facial-registration/masks/eyes.png": "21abb1d2c86129ce7c5e35faae5d9a2bfb415cfa06fb0cb599c8fa2a8deb90db",
+    "../m1.2b1-full-body-facial-adaptation/b1a/local/donor-lids.png": "1c43c5753308741cf780c47326bb370ed1f4b58d6ba9234f5e880cddb8c7ad3e"
+  },
+  "outputSHA256": "4deeaa173dc9267a25ce3f29205f523601a02e8fd2a2856b125c20d05cf358de",
+  "displayChecks": {
+    "132": {
+      "cream": {
+        "changed": 294,
+        "strong": 118,
+        "neutralDifferences": 0,
+        "cellChangeBounds": [
+          62,
+          38,
+          95,
+          55
+        ]
+      },
+      "charcoal": {
+        "changed": 294,
+        "strong": 118,
+        "neutralDifferences": 0,
+        "cellChangeBounds": [
+          62,
+          38,
+          95,
+          55
+        ]
+      },
+      "bedroom": {
+        "changed": 294,
+        "strong": 118,
+        "neutralDifferences": 0,
+        "cellChangeBounds": [
+          62,
+          38,
+          95,
+          55
+        ]
+      }
+    },
+    "176": {
+      "cream": {
+        "changed": 433,
+        "strong": 204,
+        "neutralDifferences": 0,
+        "cellChangeBounds": [
+          59,
+          49,
+          102,
+          69
+        ]
+      },
+      "charcoal": {
+        "changed": 433,
+        "strong": 204,
+        "neutralDifferences": 0,
+        "cellChangeBounds": [
+          59,
+          49,
+          102,
+          69
+        ]
+      },
+      "bedroom": {
+        "changed": 433,
+        "strong": 204,
+        "neutralDifferences": 0,
+        "cellChangeBounds": [
+          59,
+          49,
+          102,
+          69
+        ]
+      }
+    },
+    "206": {
+      "cream": {
+        "changed": 545,
+        "strong": 268,
+        "neutralDifferences": 0,
+        "cellChangeBounds": [
+          57,
+          57,
+          107,
+          79
+        ]
+      },
+      "charcoal": {
+        "changed": 545,
+        "strong": 268,
+        "neutralDifferences": 0,
+        "cellChangeBounds": [
+          57,
+          57,
+          107,
+          79
+        ]
+      },
+      "bedroom": {
+        "changed": 545,
+        "strong": 268,
+        "neutralDifferences": 0,
+        "cellChangeBounds": [
+          57,
+          57,
+          107,
+          79
+        ]
+      }
+    }
+  }
+}

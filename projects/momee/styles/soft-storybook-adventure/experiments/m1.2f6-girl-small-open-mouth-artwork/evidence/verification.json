@@ -1,0 +1,259 @@
+{
+  "upstream": {
+    "m1.2d1-girl-shape-first-gouache": {
+      "entries": 15,
+      "inventorySHA256": "6e9e6f1c9a2a57e903481b1a8f525db752a3c0fa1532c33164612f66f4e37f93"
+    },
+    "m1.2d3-family-visual-checkpoint": {
+      "entries": 10,
+      "inventorySHA256": "c55907f1c7c1b6b40097baa4af37959e931bf3420630b436ca459daa2b5113fd"
+    },
+    "m1.2e5-boy-small-open-mouth-artwork": {
+      "entries": 12,
+      "inventorySHA256": "97857a3b1cc52672d20fedcf34604f6356ffcef1410b5b64bddd17596589cf4e"
+    },
+    "m1.2f0-shared-family-facial-animation-contract": {
+      "entries": 19,
+      "inventorySHA256": "828283b4af5789076b9001e30e49051b56b99b3ad9b2e251f08b78f259e65eb8"
+    },
+    "m1.2f1-girl-facial-registration": {
+      "entries": 18,
+      "inventorySHA256": "ee0422dab311c143c6738b2c0b06236b7acb9520de4b29cc642fbf636b309177"
+    },
+    "m1.2f2-girl-closed-eye-artwork": {
+      "entries": 12,
+      "inventorySHA256": "8088daf8872d86ccacab216825660527547798d42db5b40acbb4dbb6d3039d33"
+    },
+    "m1.2f3-girl-blink-animation": {
+      "entries": 18,
+      "inventorySHA256": "27afdf5bc2e140af219d8dc2b1922e86a080ef6d0565fcc68b581e74757a099f"
+    },
+    "m1.2f4-girl-resting-mouth-artwork": {
+      "entries": 14,
+      "inventorySHA256": "7466057cb16e9ff44b569d887380385e585b0851609393c9eae47a722608de3f"
+    },
+    "m1.2f5-girl-two-state-speaking": {
+      "entries": 19,
+      "inventorySHA256": "6e9902966dbb44f90d53a256b88cfa5fbbb7a84182018d7994f78951ab7840fe"
+    }
+  },
+  "sourceAndOutputHashes": {
+    "../m1.2f4-girl-resting-mouth-artwork/registered-resting-mouth.png": "3d3e4263ede9a1bcf8db49311ba721623e176a1ae95db15c1d70fc0395848085",
+    "registered-small-open.png": "e190b1e125758503e3ab5c4e4be277f4b211d31d528fc6d0186cddfede2baf47",
+    "../m1.2f1-girl-facial-registration/neutral/registered.png": "d12177246a0de9b5c367fbc00ff3290db6dc34c7934a0eb1e17f231aaba32fc6",
+    "../m1.2f4-girl-resting-mouth-artwork/registered-blink-resting-mouth.png": "5294541259916fcca8af4577ee832722a710c9c3eb6c44e9c0c8f7e17f40767e",
+    "registered-blink-small-open.png": "ba5b77ce10817bcb43f4ae0694a3bb84e9b9e7ae4b9954ecfadf3ce8aa8c47c7",
+    "../m1.2f2-girl-closed-eye-artwork/registered-closed.png": "4deeaa173dc9267a25ce3f29205f523601a02e8fd2a2856b125c20d05cf358de"
+  },
+  "room": {
+    "path": "projects/momee/review/m1.0h/bedroom-composition-study-v2.room-only.@1x.png",
+    "sha256": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e"
+  },
+  "canvas": [
+    1055,
+    1491
+  ],
+  "bounds": [
+    136,
+    111,
+    873,
+    1400
+  ],
+  "sole": [
+    504.5,
+    1400
+  ],
+  "counts": {
+    "restToSmall": [
+      633,
+      633
+    ],
+    "originalToSmall": [
+      1260,
+      1260
+    ],
+    "restToOriginal": [
+      1168,
+      1168
+    ],
+    "blinkDifferences": [
+      13560,
+      13560,
+      13560
+    ],
+    "changesOutsideMouth": 0,
+    "changesOutsideEyes": 0,
+    "alphaDifferences": 0,
+    "maskOverlap": 0,
+    "compositionMismatches": 0,
+    "changedRim": 0
+  },
+  "pigment": {
+    "resting": {
+      "bounds": [
+        561,
+        559,
+        611,
+        571
+      ],
+      "area": 183,
+      "centralDepth": 5
+    },
+    "small": {
+      "bounds": [
+        566,
+        560,
+        606,
+        578
+      ],
+      "area": 559,
+      "centralDepth": 18
+    },
+    "original": {
+      "bounds": [
+        552,
+        554,
+        620,
+        579
+      ],
+      "area": 716,
+      "centralDepth": 13
+    }
+  },
+  "smallCenterX": 585.5,
+  "display": {
+    "132": {
+      "cream": {
+        "restToSmall": {
+          "changed": 42,
+          "atLeast40": 5
+        },
+        "smallToOriginal": {
+          "changed": 59,
+          "atLeast40": 7
+        },
+        "restToOriginal": {
+          "changed": 56,
+          "atLeast40": 7
+        }
+      },
+      "charcoal": {
+        "restToSmall": {
+          "changed": 42,
+          "atLeast40": 5
+        },
+        "smallToOriginal": {
+          "changed": 59,
+          "atLeast40": 7
+        },
+        "restToOriginal": {
+          "changed": 56,
+          "atLeast40": 7
+        }
+      },
+      "bedroom": {
+        "restToSmall": {
+          "changed": 42,
+          "atLeast40": 5
+        },
+        "smallToOriginal": {
+          "changed": 59,
+          "atLeast40": 7
+        },
+        "restToOriginal": {
+          "changed": 56,
+          "atLeast40": 7
+        }
+      }
+    },
+    "176": {
+      "cream": {
+        "restToSmall": {
+          "changed": 50,
+          "atLeast40": 12
+        },
+        "smallToOriginal": {
+          "changed": 81,
+          "atLeast40": 13
+        },
+        "restToOriginal": {
+          "changed": 77,
+          "atLeast40": 11
+        }
+      },
+      "charcoal": {
+        "restToSmall": {
+          "changed": 50,
+          "atLeast40": 12
+        },
+        "smallToOriginal": {
+          "changed": 81,
+          "atLeast40": 13
+        },
+        "restToOriginal": {
+          "changed": 77,
+          "atLeast40": 11
+        }
+      },
+      "bedroom": {
+        "restToSmall": {
+          "changed": 50,
+          "atLeast40": 12
+        },
+        "smallToOriginal": {
+          "changed": 81,
+          "atLeast40": 13
+        },
+        "restToOriginal": {
+          "changed": 77,
+          "atLeast40": 11
+        }
+      }
+    },
+    "206": {
+      "cream": {
+        "restToSmall": {
+          "changed": 72,
+          "atLeast40": 13
+        },
+        "smallToOriginal": {
+          "changed": 96,
+          "atLeast40": 15
+        },
+        "restToOriginal": {
+          "changed": 89,
+          "atLeast40": 15
+        }
+      },
+      "charcoal": {
+        "restToSmall": {
+          "changed": 72,
+          "atLeast40": 13
+        },
+        "smallToOriginal": {
+          "changed": 96,
+          "atLeast40": 15
+        },
+        "restToOriginal": {
+          "changed": 89,
+          "atLeast40": 15
+        }
+      },
+      "bedroom": {
+        "restToSmall": {
+          "changed": 72,
+          "atLeast40": 13
+        },
+        "smallToOriginal": {
+          "changed": 96,
+          "atLeast40": 15
+        },
+        "restToOriginal": {
+          "changed": 89,
+          "atLeast40": 15
+        }
+      }
+    }
+  },
+  "measurement": "Threshold R−G > 65 and G < 160 inside F1 mouth mask. Depth at x=585. Bounds are half open. Pair counts are open eyes, then closed eyes."
+}

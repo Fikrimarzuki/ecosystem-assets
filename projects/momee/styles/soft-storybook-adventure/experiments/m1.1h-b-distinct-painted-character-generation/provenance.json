@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-30",
+  "tool": "Codex built-in image_gen.imagegen",
+  "model": null,
+  "seed": null,
+  "transparent_background": false,
+  "rights": "unverified",
+  "call_count": 10,
+  "references": [
+    {
+      "file": "inputs/master-mom.png",
+      "source": "../../references/momee-soft-storybook-master-reference-v1.png",
+      "sha256": "08337eccf9c92f675f77bf5ccd5b05f482dce905823b403cfaa20ff45a68a778",
+      "source_sha256": "907a9bd82ed5aec0fe7f50c0494bcdda1d74fddf59a1d51c2b07cd34fb77dd36",
+      "crop_xywh": [
+        599,
+        27,
+        182,
+        376
+      ],
+      "preparation": "Reference crop. On the master crop only, copy local background [17,212,17,67] to [0,212] to cover the Girl fragment beside the trousers."
+    },
+    {
+      "file": "inputs/candidate-b.png",
+      "source": "../../references/mom-art-direction-exploration-v1.png",
+      "sha256": "2e800d62b0f1f127c032f0ac1ec8d7935edecf965fdb6d350af4ba81ab912a53",
+      "source_sha256": "118eca2c37ebc4db123e512c369998875cd87beffefb0861a206f21825989481",
+      "crop_xywh": [
+        541,
+        191,
+        294,
+        351
+      ],
+      "preparation": "Reference crop. On the master crop only, copy local background [17,212,17,67] to [0,212] to cover the Girl fragment beside the trousers."
+    }
+  ],
+  "generations": [
+    {
+      "id": "H2-03",
+      "cache": "exec-74124e76-a4ab-4136-a4c0-e5c4e46ac6a6.png",
+      "prompt": "prompts/h2-exploratory.txt",
+      "inputs": [],
+      "sha256": "e731d92930bf21984f86030af43d8ed97b115733e67ddc92099d6b087cc243ab",
+      "file": "originals/H2-03.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt_file_sha256": "65097706bd5da843c09c343f25793d981d537b5869c22e0ddca9fb46ba700140"
+    },
+    {
+      "id": "H1-01",
+      "cache": "exec-f46b781f-05db-4c5b-a841-9d48b83cd91a.png",
+      "prompt": "prompts/h1-line-and-wash.txt",
+      "inputs": [
+        "inputs/master-mom.png",
+        "inputs/candidate-b.png"
+      ],
+      "sha256": "e5742667567ddc8753bd6d1cecaee71a33e811177191cd331315b533fb934e49",
+      "file": "originals/H1-01.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt_file_sha256": "758cce414c3d5d6f112c8a70178d4b8ca8aa40c076bf69c5b3f3229cdc6e4f2f"
+    },
+    {
+      "id": "H1-02",
+      "cache": "exec-59f5d126-374e-4c92-8223-14343fc7c12b.png",
+      "prompt": "prompts/h1-line-and-wash.txt",
+      "inputs": [
+        "inputs/master-mom.png",
+        "inputs/candidate-b.png"
+      ],
+      "sha256": "03999372376491dc0bd249625f1f35010183ea2c3daad676a77ea4678633e71d",
+      "file": "originals/H1-02.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt_file_sha256": "758cce414c3d5d6f112c8a70178d4b8ca8aa40c076bf69c5b3f3229cdc6e4f2f"
+    },
+    {
+      "id": "H1-03",
+      "cache": "exec-85f4efc3-dd7a-416c-a126-8cbb31001d05.png",
+      "prompt": "prompts/h1-line-and-wash.txt",
+      "inputs": [
+        "inputs/master-mom.png",
+        "inputs/candidate-b.png"
+      ],
+      "sha256": "191c42f6c6d2f05dd43e01542de14cf29c01417fee5bf9e3a491d1da189ed84d",
+      "file": "originals/H1-03.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt_file_sha256": "758cce414c3d5d6f112c8a70178d4b8ca8aa40c076bf69c5b3f3229cdc6e4f2f"
+    },
+    {
+      "id": "H2-01",
+      "cache": "exec-f017fb74-210d-433b-a015-ce20fa3a6c78.png",
+      "prompt": "prompts/h2-shape-first-gouache.txt",
+      "inputs": [
+        "inputs/master-mom.png"
+      ],
+      "sha256": "51b661b76a45d9a6029caca51a878bdba9d70bcc8d07fce0e148ff984b91919a",
+      "file": "originals/H2-01.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt_file_sha256": "8fa876c2c1e2694585538d811bfbe9cbf8b38cad823aa85b8cf619cff1e694bd"
+    },
+    {
+      "id": "H2-02",
+      "cache": "exec-69457bda-5fa9-4277-b84f-5ff138a21a70.png",
+      "prompt": "prompts/h2-shape-first-gouache.txt",
+      "inputs": [
+        "inputs/master-mom.png"
+      ],
+      "sha256": "5d0fc4212b8ce3f6e5dee5c70e7f72b9ab990c1102ae1b48be3eb29ae55cb506",
+      "file": "originals/H2-02.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt_file_sha256": "8fa876c2c1e2694585538d811bfbe9cbf8b38cad823aa85b8cf619cff1e694bd"
+    },
+    {
+      "id": "H1-01-R1",
+      "cache": "exec-baa0268f-1197-4c0a-8bfb-1a160317d708.png",
+      "prompt": "prompts/H1-01-R1.txt",
+      "inputs": [
+        "originals/H1-01.png"
+      ],
+      "sha256": "fe844ae230760b8bb39f01519158a6e1e632d8e920a4a6ad979f7c3c793aa7f8",
+      "file": "originals/H1-01-R1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt_file_sha256": "36031c5b1cc2acbf2c79d05b4d4b68d28548d4de7377e41411b2b2a3b1eff325"
+    },
+    {
+      "id": "H2-02-R1",
+      "cache": "exec-0398dab8-659d-4e73-a6c3-f07323de53aa.png",
+      "prompt": "prompts/H2-02-R1.txt",
+      "inputs": [
+        "originals/H2-02.png"
+      ],
+      "sha256": "0e3924a4969e0adc2497341867ebd4d0b9898dc0424590d44b9fe6c7a74cd2fb",
+      "file": "originals/H2-02-R1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt_file_sha256": "36031c5b1cc2acbf2c79d05b4d4b68d28548d4de7377e41411b2b2a3b1eff325"
+    },
+    {
+      "id": "H1-01-R2",
+      "cache": "exec-10946385-5bd3-4079-b586-036ff6a298d5.png",
+      "prompt": "prompts/H1-01-R2.txt",
+      "inputs": [
+        "originals/H1-01-R1.png"
+      ],
+      "sha256": "7d9d7349accc5d6c831d05a7f13976090cd80573f009c8c721724e80bcb8488e",
+      "file": "originals/H1-01-R2.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt_file_sha256": "83ecbda1e8e88ae8d1276fcd2910f2a8296eea2bc00b890356595e143b5036ca"
+    },
+    {
+      "id": "H2-02-R2",
+      "cache": "exec-b74c7bcb-961f-4929-b824-84c652dcac3d.png",
+      "prompt": "prompts/H2-02-R2.txt",
+      "inputs": [
+        "originals/H2-02-R1.png"
+      ],
+      "sha256": "78c7765939a05ed0fe4aed13fc6993c7dfa2a48c93ca33f6000db183df1cb10c",
+      "file": "originals/H2-02-R2.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt_file_sha256": "a86582a8a3257d1bd0659b8123f0dc6842617026fe111109b630a7e0616609c0"
+    }
+  ]
+}

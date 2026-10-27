@@ -1,0 +1,171 @@
+{
+  "browser": "156.0.8078.4",
+  "cues": [
+    [
+      "neutral",
+      500
+    ],
+    [
+      "small",
+      125
+    ],
+    [
+      "wide",
+      180
+    ],
+    [
+      "small",
+      115
+    ],
+    [
+      "neutral",
+      380
+    ],
+    [
+      "small",
+      105
+    ],
+    [
+      "wide",
+      145
+    ],
+    [
+      "small",
+      115
+    ],
+    [
+      "neutral",
+      480
+    ],
+    [
+      "blink",
+      115
+    ],
+    [
+      "neutral",
+      740
+    ]
+  ],
+  "events": [
+    {
+      "frame": "neutral",
+      "t": 0,
+      "holdMs": 500
+    },
+    {
+      "frame": "small",
+      "t": 500,
+      "holdMs": 133
+    },
+    {
+      "frame": "wide",
+      "t": 633,
+      "holdMs": 184
+    },
+    {
+      "frame": "small",
+      "t": 817,
+      "holdMs": 100
+    },
+    {
+      "frame": "neutral",
+      "t": 917,
+      "holdMs": 383
+    },
+    {
+      "frame": "small",
+      "t": 1300,
+      "holdMs": 117
+    },
+    {
+      "frame": "wide",
+      "t": 1417,
+      "holdMs": 133
+    },
+    {
+      "frame": "small",
+      "t": 1550,
+      "holdMs": 117
+    },
+    {
+      "frame": "neutral",
+      "t": 1667,
+      "holdMs": 483
+    },
+    {
+      "frame": "blink",
+      "t": 2150,
+      "holdMs": 117
+    },
+    {
+      "frame": "neutral",
+      "t": 2267,
+      "holdMs": null
+    }
+  ],
+  "colours": {
+    "neutral_small": [
+      {
+        "height": 299,
+        "changed": 54,
+        "outside": 0,
+        "maxDelta": 67
+      },
+      {
+        "height": 255,
+        "changed": 39,
+        "outside": 0,
+        "maxDelta": 97
+      },
+      {
+        "height": 191,
+        "changed": 23,
+        "outside": 0,
+        "maxDelta": 83
+      }
+    ],
+    "small_wide": [
+      {
+        "height": 299,
+        "changed": 71,
+        "outside": 0,
+        "maxDelta": 86
+      },
+      {
+        "height": 255,
+        "changed": 52,
+        "outside": 0,
+        "maxDelta": 97
+      },
+      {
+        "height": 191,
+        "changed": 25,
+        "outside": 0,
+        "maxDelta": 77
+      }
+    ],
+    "neutral_blink": [
+      {
+        "height": 299,
+        "changed": 411,
+        "outside": 0,
+        "maxDelta": 177
+      },
+      {
+        "height": 255,
+        "changed": 287,
+        "outside": 0,
+        "maxDelta": 177
+      },
+      {
+        "height": 191,
+        "changed": 164,
+        "outside": 0,
+        "maxDelta": 179
+      }
+    ]
+  },
+  "identicalOnReturn": true,
+  "encodedFramesPixelExact": true,
+  "controls": "Direct file loading, pause and replay passed."
+}

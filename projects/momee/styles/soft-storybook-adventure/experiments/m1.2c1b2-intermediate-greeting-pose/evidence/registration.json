@@ -1,0 +1,67 @@
+{
+  "canvas": [
+    1088,
+    1576
+  ],
+  "sourceCanvas": [
+    1024,
+    1576
+  ],
+  "bounds": [
+    629,
+    541,
+    444,
+    242
+  ],
+  "sourceAnchors": [
+    [
+      166,
+      345
+    ],
+    [
+      336,
+      781
+    ],
+    [
+      853,
+      709
+    ]
+  ],
+  "registeredAnchors": [
+    [
+      658,
+      563
+    ],
+    [
+      730.2819558641175,
+      738.8900760601853
+    ],
+    [
+      951.5415987818719,
+      736.8479164415987
+    ]
+  ],
+  "neutralBoneLengths": [
+    190.16308790088576,
+    221.26906697502932
+  ],
+  "registeredBoneLengths": [
+    190.16308790088576,
+    221.2690669750292
+  ],
+  "forearmDegreesFromHorizontal": -0.528807709151481,
+  "handUniformScale": 0.353,
+  "handRotationDegrees": 3,
+  "outsideArmChangedPixels": 0,
+  "protectedShoulderDifferences": 0,
+  "nontransparentPixelsInRightMargin": 1877,
+  "cutoutReadbackExact": true,
+  "wristSpan": {
+    "x": [
+      928,
+      963
+    ],
+    "min": 37,
+    "max": 45
+  }
+}

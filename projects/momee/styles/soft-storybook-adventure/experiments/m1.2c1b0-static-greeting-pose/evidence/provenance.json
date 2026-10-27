@@ -1,0 +1,24 @@
+{
+  "date_local": "2026-12-02",
+  "tool": "Codex built-in image_gen.imagegen",
+  "calls": 1,
+  "transparent_background": true,
+  "reference": "evidence/arm-guide.png",
+  "prompt": "evidence/prompt.txt",
+  "original": "originals/greeting-arm.png",
+  "cache_basename": "exec-7fa83db2-4d28-4b76-a46a-9d71efce0cbc.png",
+  "model_version": null,
+  "seed": null,
+  "checksums": {
+    "../m1.2a-full-body-mom/selected/B.png": "003dd4820d9842cf751013626133706cd1916123d9af999e4c9d0e1b82af45d0",
+    "../m1.2b0-full-body-layer-preparation/composite.png": "efc169afe117107a5953392aeb84f6d1565d7dbdab0591d75782d81ecafee2c5",
+    "../m1.2c1a-arm-preparation/SHA256SUMS": "d91bb371582cce3797097beb2cb3309d4fcbebd9145ba46bbe5bbc41d90b7e67",
+    "../m1.2c1a-arm-preparation/evidence/measurements.json": "f5e4b97c1f308b174b4639c658a34a78d2b9ab571a772d30af28f72ddf12214b",
+    "../../../../review/m1.0h/bedroom-composition-study-v2.room-only.@1x.png": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e",
+    "evidence/arm-guide.png": "68e824bbbde7df34d012414c3342b7a6c35db95f51ff0c76aa19e496d3d44a45",
+    "evidence/prompt.txt": "3f6bb9bb4999de7de15e0379b1a764e0c81aebd0c7d52679f300e8908737c224",
+    "originals/greeting-arm.png": "f84e70eb0331a3b030e07c013c64caf603f139cb941609f0ea7e69260a00c6b2",
+    "artwork/greeting-arm.png": "f445b1a3c4ee4b60e13d30de4ede091a2864216d506f9bea216f38096b58a885",
+    "artwork/greeting.png": "5e371911e01666038d111d661cd1719137ac7e5b743de0ecab7aede92dea6ec4"
+  }
+}

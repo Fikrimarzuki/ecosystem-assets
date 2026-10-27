@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-02",
+  "generationCalls": 0,
+  "inputs": {
+    "../../m1.2b0-full-body-layer-preparation/composite.png": "efc169afe117107a5953392aeb84f6d1565d7dbdab0591d75782d81ecafee2c5",
+    "../../m1.2a-full-body-mom/selected/B.png": "003dd4820d9842cf751013626133706cd1916123d9af999e4c9d0e1b82af45d0",
+    "../../m1.1i-b-facial-animation/b1/candidates/blink.png": "4ac5f158210b747acbc7e5c6f5affc04de298b8f48a84d6d06eaeb36c70165a6",
+    "../../m1.1i-b-facial-animation/b0/masks/blink.png": "5c569168100807291dd0effe8ed1c9140cb7b69482aaf854477089de53e2c371"
+  },
+  "roi": {
+    "left": 396,
+    "top": 277,
+    "width": 248,
+    "height": 88
+  },
+  "sourceCanvas": [
+    1122,
+    1402
+  ],
+  "placement": {
+    "size": [
+      684,
+      855
+    ],
+    "offset": [
+      170,
+      55
+    ]
+  },
+  "crease": [
+    [
+      567,
+      299
+    ],
+    [
+      571,
+      296
+    ],
+    [
+      576,
+      293
+    ],
+    [
+      581,
+      290
+    ],
+    [
+      586,
+      288.5
+    ],
+    [
+      591,
+      288.5
+    ],
+    [
+      596,
+      289
+    ],
+    [
+      599,
+      289.5
+    ]
+  ],
+  "creaseRadius": 4.1,
+  "textureSourceOffsets": [
+    [
+      77,
+      -9
+    ],
+    [
+      -78,
+      -12
+    ]
+  ],
+  "files": {
+    "blink": "441082d406d614b7e37c4bc3d522e0df4a0bb92f37580c7823a6b6f4ab1459ae",
+    "patch": "8a663fd42c2357b150257bec65b420adff25ed310820bec2429045d1e7d8face"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "../m1.2d3-family-visual-checkpoint/selection.json": "7b7f89c3368321f820f32a421595c848a6a70658eb6568b6f2cdd69643df1bd2",
+    "../m1.2d1-girl-shape-first-gouache/originals/B.png": "3b62e4fd53aa34360abca199553c132a5b8b04e813167fdc3d42b6c5a4d0ad61",
+    "../m1.2f1-girl-facial-registration/neutral/registered.png": "d12177246a0de9b5c367fbc00ff3290db6dc34c7934a0eb1e17f231aaba32fc6",
+    "../m1.2f2-girl-closed-eye-artwork/registered-closed.png": "4deeaa173dc9267a25ce3f29205f523601a02e8fd2a2856b125c20d05cf358de",
+    "../m1.2f1-girl-facial-registration/masks/mouth.png": "25e1e835f034dc6282a2b6e2d3adaa573e2475fbebd5c16a860a1a98e17699a7",
+    "../m1.2f1-girl-facial-registration/masks/eyes.png": "21abb1d2c86129ce7c5e35faae5d9a2bfb415cfa06fb0cb599c8fa2a8deb90db",
+    "../m1.2f1-girl-facial-registration/evidence/registration.json": "2457d7e9ac3eb821b9b7167bb763b357e67b3f7a7d0dbd9f633c5cf56b1c15c1"
+  },
+  "outputs": {
+    "registered-small-open.png": "e190b1e125758503e3ab5c4e4be277f4b211d31d528fc6d0186cddfede2baf47",
+    "registered-blink-small-open.png": "ba5b77ce10817bcb43f4ae0694a3bb84e9b9e7ae4b9954ecfadf3ce8aa8c47c7"
+  },
+  "curve": "M 566.0 565.0 C 566.6 562.6 570.8 561.4 575.2 561.5 C 580.8 561.5 585.8 560.2 590.1 560.2 C 595.5 560.0 599.7 560.8 603.3 560.4 C 606.3 560.3 606.2 562.6 604.7 565.5 C 601.5 571.8 596.2 577.7 586.4 578.1 C 577.2 578.3 570.8 575.3 567.4 570.1 C 566.3 568.3 565.6 566.6 566.0 565.0 Z",
+  "skinDonorOffset": [
+    0,
+    34
+  ],
+  "mouthPivot": [
+    585.5,
+    566
+  ],
+  "method": "F4 column-wise skin repair on F1 with a 34 px donor offset. New Girl-specific contour rasterized at 4x, 0.5 px edge blur, native corner and interior pigment with a soft lower wash, bounded by F1. Closed-eye composition starts from F2.",
+  "generationCalls": 0,
+  "prompts": []
+}

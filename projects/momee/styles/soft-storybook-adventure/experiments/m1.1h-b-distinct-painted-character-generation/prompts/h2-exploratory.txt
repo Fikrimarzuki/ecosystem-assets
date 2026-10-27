@@ -1,0 +1,14 @@
+Use case: illustration-story
+Asset: one character illustration for a children's storybook game. Art-direction test.
+
+Subject: Mom, a warm, approachable adult woman. Long wavy reddish-brown hair, side part on the viewer's right, fringe swept to the viewer's left, three or four large waves per side below the jaw. Coral collared blouse with buttons, tucked into cream high-waisted trousers. Brown eyes, peach blush, small closed smile.
+
+Framing: front view, standing, arms at her sides, hands out of frame. Waist-up, centred on a 4:5 portrait canvas with clear space around the hair.
+
+Background: one flat pale sky-blue (#b0cde1), evenly lit, nothing else.
+
+Face: soft rounded face, gently defined chin, slender visible neck, shoulders wider than the face. Open friendly eyes, about two-thirds as tall as wide: a cream shape, a dark-brown iris leaving a little cream on both sides, one small light dot. Each upper eyelid is one soft dark-brown brushstroke that stops at the eye's outer corner. Brows, nose and mouth are one short stroke each.
+
+Technique, shape-first gouache: flat, opaque, matte paint shapes with no outlines; every edge is where two colours meet. Eight paints only: light peach #fddebd, warm peach #f3a47e, coral #f2957a, deep coral #d9735c, middle red-brown #ae5b3e, dark red-brown #753a25, deepest brown #582615, cream #f8f0e5. Hair is four large masses (crown-and-fringe sweep, left fall, right fall, a deepest-brown mass behind the neck), each flat dark red-brown with one middle red-brown shape on its lit side; their outer edges undulate in big slow waves. Blouse: one coral shape with deep-coral shapes under the collar and arm. Face: one light-peach shape, a warm-peach cheek shape each side and one under the chin. Light from the upper left. Thick, chalky paint: slightly irregular dry-brush edges and two or three visible strokes per large shape, flat inside, on the face as much as the hair.
+
+Keep out: text, borders, extra figures, props.

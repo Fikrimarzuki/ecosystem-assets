@@ -1,0 +1,238 @@
+{
+  "canonical": {
+    "path": "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d2-dad-shape-first-gouache/originals/B.png",
+    "sha256": "7e3b67840702e6fad17e70a5d56c18da90105b284464d2d07066e19589d0b661"
+  },
+  "canvas": [
+    1010,
+    1557
+  ],
+  "coordinateSystem": "Native pixels, x right, y down. Bounds are [left,top,rightExclusive,bottomExclusive]. Centers use pixel indices. Sole uses the lower pixel edge.",
+  "visibleAlpha": {
+    "rect": [
+      248,
+      36,
+      755,
+      1510
+    ],
+    "count": 485867
+  },
+  "standing": [
+    248,
+    37,
+    755,
+    1509
+  ],
+  "crop": {
+    "x": 248,
+    "y": 37,
+    "width": 507,
+    "height": 1472
+  },
+  "sole": [
+    501.5,
+    1509
+  ],
+  "lastSoleRow": 1508,
+  "display": [
+    {
+      "height": 299,
+      "width": 103,
+      "scaleX": 0.20315581854043394,
+      "scaleY": 0.203125,
+      "soleLocal": [
+        51.5,
+        299
+      ]
+    },
+    {
+      "height": 255,
+      "width": 88,
+      "scaleX": 0.17357001972386588,
+      "scaleY": 0.17323369565217392,
+      "soleLocal": [
+        44,
+        255
+      ]
+    },
+    {
+      "height": 191,
+      "width": 66,
+      "scaleX": 0.1301775147928994,
+      "scaleY": 0.1297554347826087,
+      "soleLocal": [
+        33,
+        191
+      ]
+    }
+  ],
+  "headEstimate": [
+    306,
+    37,
+    665,
+    411
+  ],
+  "visibleFaceEstimate": [
+    417,
+    147,
+    628,
+    411
+  ],
+  "boundsMeaning": "Head includes hair and ears down to the chin. Face describes exposed forehead, cheek and chin excluding ears and hair. Both are approximate enclosing rectangles, not cutouts.",
+  "eyes": {
+    "right": {
+      "paint": {
+        "rect": [
+          454,
+          277,
+          516,
+          313
+        ],
+        "count": 1385
+      },
+      "paintBoxCentre": [
+        484.5,
+        294.5
+      ],
+      "catchlight": [
+        495.9583333333333,
+        291.4166666666667
+      ],
+      "segmentationWindow": [
+        449,
+        275,
+        521,
+        316
+      ],
+      "catchlightWindow": [
+        492,
+        288,
+        502,
+        297
+      ],
+      "support": {
+        "rect": [
+          450,
+          272,
+          519,
+          316
+        ],
+        "count": 2263
+      },
+      "solid": {
+        "rect": [
+          453,
+          274,
+          516,
+          314
+        ],
+        "count": 1851
+      }
+    },
+    "left": {
+      "paint": {
+        "rect": [
+          574,
+          253,
+          620,
+          291
+        ],
+        "count": 1082
+      },
+      "paintBoxCentre": [
+        596.5,
+        271.5
+      ],
+      "catchlight": [
+        592.1,
+        270.9
+      ],
+      "segmentationWindow": [
+        571,
+        252,
+        622,
+        293
+      ],
+      "catchlightWindow": [
+        589,
+        267,
+        598,
+        276
+      ],
+      "support": {
+        "rect": [
+          569,
+          248,
+          624,
+          295
+        ],
+        "count": 1932
+      },
+      "solid": {
+        "rect": [
+          571,
+          250,
+          622,
+          293
+        ],
+        "count": 1559
+      }
+    }
+  },
+  "eyeBoxLineDegrees": -11.604762356378805,
+  "orientation": "Three-quarter turn toward viewer-right with gently bowed head. Viewer-left cheek and eye are broader. Downward, viewer-right gaze.",
+  "mouth": {
+    "paint": {
+      "rect": [
+        516,
+        348,
+        584,
+        365
+      ],
+      "count": 226
+    },
+    "centre": [
+      549.5,
+      356
+    ],
+    "support": {
+      "rect": [
+        511,
+        342,
+        589,
+        374
+      ],
+      "count": 1516
+    },
+    "solid": {
+      "rect": [
+        513,
+        344,
+        587,
+        372
+      ],
+      "count": 1100
+    }
+  },
+  "contours": {
+    "right": "M452 293 C460 283 484 275 499 274 C509 273 515 275 517 282 Q518 285 515 287 C519 300 511 311 497 314 Q473 317 461 304 C458 301 451 300 452 293 Z",
+    "left": "M571 271 C574 261 591 251 601 250 Q614 247 622 254 Q623 257 620 262 C619 275 613 289 601 292 Q585 297 576 286 Q571 281 573 276 Q570 275 571 271 Z",
+    "mouth": "M512 357 Q514 351 523 353 C539 358 562 355 576 346 Q582 340 587 346 Q590 352 583 358 C572 371 549 376 531 370 Q515 367 512 361 Z"
+  },
+  "maskMethod": "Native vector paths sampled at 4x, linear reduction, 0.65-pixel Gaussian edge. Ramp reaches full permission at pre-normalization value 215/255. Grayscale permission from 0 to 255. Combined eyes are the pixelwise maximum.",
+  "paintMeasurement": "Eye paint bounds measure dark eyelid/iris or pale sclera in each window. Mouth bounds measure warm coral pigment with G<177 and R-G>60. Soft texture beyond the measured pigment is included in mask margins.",
+  "combinedEyeSupport": {
+    "rect": [
+      450,
+      248,
+      624,
+      316
+    ],
+    "count": 4195
+  },
+  "skyKeyRGB": [
+    171,
+    220,
+    248
+  ]
+}

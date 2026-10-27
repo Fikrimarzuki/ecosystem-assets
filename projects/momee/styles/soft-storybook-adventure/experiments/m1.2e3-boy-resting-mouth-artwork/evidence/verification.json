@@ -1,0 +1,117 @@
+{
+  "hashes": {
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2d0-first-child-shape-first-gouache/originals/B.png": "d3f26d290ff9f66efbc316344b8f5f10b90428cd1eeaf5bf779899c36ac2a580",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2e0-boy-neutral-blink-mask/neutral/registered.png": "d67031ad5f02523d8fd173a0d32b67269eb71d9d58aabed22edff291d3cd1e19",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2e0-boy-neutral-blink-mask/evidence/registration.json": "37934babd1f617ec7dc9164c9148bc54cb2e913c0504fcea2796d0f2f061ceef",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2e0-boy-neutral-blink-mask/masks/combined.png": "34923ebd1706cee09adc6ae81dc2ceea5ad8f186bc64aa318696b969cf8bdc66",
+    "projects/momee/review/m1.0h/bedroom-composition-study-v2.room-only.@1x.png": "93341d6e449cb8097862665357d736631148db3c24df4c0cbb4e0c0dde49778e",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2e3-boy-resting-mouth-artwork/registered-resting-mouth.png": "7751e155c025072c4ccc94b091100bba5dc29fc7717c58e1082de716aa2f5fb8",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2e3-boy-resting-mouth-artwork/mouth-edit-mask.png": "55fb62202a2e2b871cc121db495e51b2905726e53b4dafcedb91654d3b21c689",
+    "projects/momee/styles/soft-storybook-adventure/experiments/m1.2e3-boy-resting-mouth-artwork/evidence/paint.cjs": "378f03889b1aa0807ac8490802eb930258500b233b8750f2b542abbc80de28c4"
+  },
+  "inventory": {
+    "m1.2d3-family-visual-checkpoint": {
+      "verifiedFiles": 10,
+      "listSHA256": "c55907f1c7c1b6b40097baa4af37959e931bf3420630b436ca459daa2b5113fd"
+    },
+    "m1.2e0-boy-neutral-blink-mask": {
+      "verifiedFiles": 14,
+      "listSHA256": "6f549a07cf951ce3152df6c35aa4b623c78f6e9c29f154a684df733edd5dbb98"
+    },
+    "m1.2e1-boy-closed-eye-artwork": {
+      "verifiedFiles": 12,
+      "listSHA256": "454a385031c2a969494ba5a55c975fc49e6061b663bcd90684f5f126b56e904f"
+    },
+    "m1.2e2-boy-blink-animation": {
+      "verifiedFiles": 14,
+      "listSHA256": "475c8e485cb490b249d8a6def46dd269a20d97e8323fdbb53a26fdc9407a231c"
+    }
+  },
+  "canvas": [
+    1010,
+    1557
+  ],
+  "standingBounds": [
+    172,
+    31,
+    819,
+    1505
+  ],
+  "anchor": [
+    495.5,
+    1505
+  ],
+  "changed": 6834,
+  "outside": 0,
+  "alphaChanges": 0,
+  "maskOverlapWithEyes": 0,
+  "rgbaPixelsCompared": 1572570,
+  "maskPixels": 7563,
+  "fullWeight": 5856,
+  "protectedRegionChanges": {
+    "visibleBrow": 0,
+    "nose": 0,
+    "rightCheekInterior": 0,
+    "leftCheekInterior": 0,
+    "forelock": 0
+  },
+  "display": {
+    "132": {
+      "width": 58,
+      "changedPixels": 111,
+      "atLeast40ChannelLevels": 33,
+      "boundsExclusive": [
+        27,
+        41,
+        42,
+        51
+      ]
+    },
+    "176": {
+      "width": 77,
+      "changedPixels": 164,
+      "atLeast40ChannelLevels": 60,
+      "boundsExclusive": [
+        36,
+        55,
+        54,
+        68
+      ]
+    },
+    "206": {
+      "width": 90,
+      "changedPixels": 206,
+      "atLeast40ChannelLevels": 81,
+      "boundsExclusive": [
+        42,
+        64,
+        63,
+        80
+      ]
+    }
+  },
+  "boundary": {
+    "original": {
+      "pairs": 416,
+      "p95": 3,
+      "max": 4
+    },
+    "resting": {
+      "pairs": 416,
+      "p95": 3,
+      "max": 4
+    }
+  },
+  "changedBoundsExclusive": [
+    490,
+    506,
+    610,
+    585
+  ],
+  "maskBoundsExclusive": [
+    488,
+    504,
+    612,
+    586
+  ]
+}

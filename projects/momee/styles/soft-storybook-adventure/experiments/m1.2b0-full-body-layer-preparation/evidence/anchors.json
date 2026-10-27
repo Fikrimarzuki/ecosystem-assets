@@ -1,0 +1,69 @@
+{
+  "canvas": [
+    1024,
+    1576
+  ],
+  "units": "source pixels, top-left origin; L/R are viewer sides; approximate, untested",
+  "anchors": {
+    "ground": [
+      495,
+      1509
+    ],
+    "neck": [
+      514,
+      480
+    ],
+    "shoulderL": [
+      363,
+      558
+    ],
+    "shoulderR": [
+      658,
+      558
+    ],
+    "elbowL": [
+      329,
+      755
+    ],
+    "elbowR": [
+      689,
+      755
+    ],
+    "wristL": [
+      282,
+      968
+    ],
+    "wristR": [
+      727,
+      968
+    ],
+    "hipL": [
+      442,
+      870
+    ],
+    "hipR": [
+      584,
+      870
+    ],
+    "kneeL": [
+      416,
+      1159
+    ],
+    "kneeR": [
+      615,
+      1160
+    ],
+    "ankleL": [
+      380,
+      1425
+    ],
+    "ankleR": [
+      596,
+      1425
+    ],
+    "hairPart": [
+      592,
+      173
+    ]
+  }
+}
